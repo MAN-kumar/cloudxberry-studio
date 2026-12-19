@@ -1,0 +1,17 @@
+{
+  "slug": "demo-three-modes",
+  "title": "Three Visual Storytelling Modes in One Engine",
+  "topic": "Showcase of Living Canvas, Cinematic Story, and Sleep Lecture Modes",
+  "mode": "living_canvas",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "brandName": "CloudXStudio",
+  "voice": "am_adam",
+  "voiceSpeed": 0.98,
+  "scenePauseSec": 0.55,
+  "ambiencePreset": "soft_rain",
+  "ambienceVolumeDb": -30,
+  "showCaptions": true,
+  "masterAudioFile": ""
+}

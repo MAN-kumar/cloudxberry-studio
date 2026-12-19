@@ -1,4 +1,4 @@
-name: CD — Free Cloud Video Render & Release
+name: CD — 5-Hour Parallel Cloud Render & Release
 
 on:
   push:
@@ -7,21 +7,18 @@ on:
       - 'src/data/blueprint.json'
   workflow_dispatch:
     inputs:
-      chunks:
-        description: 'Parallel chunks (auto, or 1-256)'
+      audio_batches:
+        description: 'Parallel TTS runners (auto, or 1-16)'
         required: false
         default: 'auto'
         type: string
-      image_format:
-        description: 'Frame capture format (jpeg is ~30% faster, png is sharpest)'
+      chunks:
+        description: 'Parallel video chunks (auto, or 1-256)'
         required: false
-        default: 'jpeg'
-        type: choice
-        options:
-          - jpeg
-          - png
+        default: 'auto'
+        type: string
       show_captions:
-        description: 'Burn word-synced captions into video'
+        description: 'Burn word-synced captions (auto-hidden in sleep_lecture mode)'
         required: false
         default: true
         type: boolean
@@ -40,109 +37,135 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  prepare:
-    name: 1. Validate, Kokoro TTS & Chunk Plan
+  plan_audio:
+    name: 1. Validate & Plan Parallel TTS
     runs-on: ubuntu-latest
-    timeout-minutes: 360
+    timeout-minutes: 15
     outputs:
-      matrix: ${{ steps.plan.outputs.matrix }}
-      total_frames: ${{ steps.plan.outputs.total_frames }}
-      chunk_count: ${{ steps.plan.outputs.chunk_count }}
+      audio_matrix: ${{ steps.plan.outputs.audio_matrix }}
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm run validate
+      - id: plan
+        run: node scripts/ci-plan-pipeline.mjs --stage=audio --audio-batches="${{ github.event.inputs.audio_batches || 'auto' }}"
 
-      - name: Install Linux audio dependencies (eSpeak-NG & FFmpeg)
+  parallel_tts:
+    name: 2. TTS Batch ${{ matrix.padIndex }} (scenes ${{ matrix.startScene }}-${{ matrix.endScene }})
+    needs: plan_audio
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: true
+      max-parallel: 16
+      matrix: ${{ fromJson(needs.plan_audio.outputs.audio_matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install eSpeak-NG & FFmpeg
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq espeak-ng ffmpeg
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: 20
-          cache: npm
-
-      - name: Install Node dependencies
-        run: npm ci
-
-      - name: Validate blueprint
-        run: npm run validate
-
-      - name: Setup Python 3.11
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
           cache: pip
-
-      - name: Cache HuggingFace models (Kokoro + faster-whisper)
-        uses: actions/cache@v4
+      - uses: actions/cache@v4
         with:
           path: ~/.cache/huggingface
           key: hf-tts-whisper-${{ runner.os }}-v1
-
-      - name: Install CPU PyTorch and TTS/Whisper dependencies
+      - name: Install CPU PyTorch & TTS dependencies
         run: |
           pip install --no-cache-dir "torch<2.16" --index-url https://download.pytorch.org/whl/cpu
           pip install --no-cache-dir -r requirements.txt
-
-      - name: Synthesize Kokoro voiceover & align faster-whisper timestamps
-        run: python scripts/tts_sync.py
-
-      - name: Compress master audio losslessly to FLAC for fast CI transfer
+      - name: Synthesize, Align & Normalize Batch to -14 LUFS FLAC
         run: |
-          mkdir -p out
-          ffmpeg -y -i public/audio/master_vo.wav -c:a flac -compression_level 5 out/master_vo.flac
-
-      - name: Plan parallel frame chunks
-        id: plan
-        run: |
-          CHUNKS="${{ github.event.inputs.chunks || 'auto' }}"
-          node scripts/ci-plan-chunks.mjs --chunks="$CHUNKS"
-
-      - name: Upload synced blueprint & master audio
-        uses: actions/upload-artifact@v4
+          python scripts/tts_sync.py \
+            --batch-index=${{ matrix.batchIndex }} \
+            --start-scene=${{ matrix.startScene }} \
+            --end-scene=${{ matrix.endScene }}
+      - uses: actions/upload-artifact@v4
         with:
-          name: ci-prep
+          name: audio-batch-${{ matrix.padIndex }}
           path: |
-            src/data/blueprint.json
-            out/master_vo.flac
-            out/ci_matrix.json
+            out/audio_batches/batch_${{ matrix.padIndex }}.flac
+            out/audio_batches/batch_${{ matrix.padIndex }}.json
           retention-days: 1
 
-  render_chunks:
-    name: 2. Render Chunk ${{ matrix.padIndex }} (${{ matrix.startFrame }}-${{ matrix.endFrame }})
-    needs: prepare
+  merge_and_bundle:
+    name: 3. Merge Audio, Plan Video & Pre-Bundle Remotion
+    needs: parallel_tts
     runs-on: ubuntu-latest
-    timeout-minutes: 360
-    strategy:
-      fail-fast: true
-      max-parallel: 20
-      matrix: ${{ fromJson(needs.prepare.outputs.matrix) }}
+    timeout-minutes: 45
+    outputs:
+      video_matrix: ${{ steps.plan_v.outputs.video_matrix }}
+      total_frames: ${{ steps.plan_v.outputs.total_frames }}
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+      - uses: actions/setup-node@v4
         with:
           node-version: 20
           cache: npm
-
-      - name: Install Node dependencies
-        run: npm ci
-
-      - name: Download synced blueprint
-        uses: actions/download-artifact@v4
+      - run: npm ci
+      - uses: actions/download-artifact@v4
         with:
-          name: ci-prep
-          path: .
+          pattern: audio-batch-*
+          path: out/audio_batches
+          merge-multiple: true
+      - name: Merge parallel FLAC batches, chapters & SRT
+        run: node scripts/ci-merge-audio.mjs
+      - name: Plan parallel video render chunks
+        id: plan_v
+        run: node scripts/ci-plan-pipeline.mjs --stage=video --chunks="${{ github.event.inputs.chunks || 'auto' }}"
+      - name: Pre-bundle Remotion ONCE for all chunk runners
+        run: npx remotion bundle src/index.ts --out-dir=out/bundle
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ci-prepared-bundle
+          path: |
+            src/data/blueprint.json
+            out/master_vo.flac
+            out/chapters.txt
+            out/subtitles.srt
+            out/bundle
+          retention-days: 1
 
-      - name: Build muted visual-only render props
+  render_chunks:
+    name: 4. Render Chunk ${{ matrix.padIndex }} (${{ matrix.startFrame }}-${{ matrix.endFrame }})
+    needs: merge_and_bundle
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: true
+      max-parallel: 20
+      matrix: ${{ fromJson(needs.merge_and_bundle.outputs.video_matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Cache Remotion Chrome Headless Shell
+        uses: actions/cache@v4
+        with:
+          path: node_modules/.remotion
+          key: remotion-browser-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: ci-prepared-bundle
+          path: .
+      - name: Build muted visual render props
+        env:
+          SHOW_CAPTIONS: ${{ github.event.inputs.show_captions }}
         run: |
           mkdir -p out
-          SHOW_CAPTIONS="${{ github.event.inputs.show_captions }}"
-          if [ -z "$SHOW_CAPTIONS" ]; then SHOW_CAPTIONS="true"; fi
           node -e "
             const fs = require('fs');
             const bp = JSON.parse(fs.readFileSync('src/data/blueprint.json', 'utf8'));
@@ -151,36 +174,25 @@ jobs:
             const showCaptions = process.env.SHOW_CAPTIONS !== 'false';
             fs.writeFileSync('out/render_props.json', JSON.stringify({ blueprint: bp, showCaptions }));
           "
-        env:
-          SHOW_CAPTIONS: ${{ github.event.inputs.show_captions }}
-
-      - name: Render frame range ${{ matrix.startFrame }}-${{ matrix.endFrame }}
+      - name: Render frame slice from pre-built bundle
         run: |
-          IMG_FMT="${{ github.event.inputs.image_format || 'jpeg' }}"
-          EXTRA_FLAGS=""
-          if [ "$IMG_FMT" = "jpeg" ]; then
-            EXTRA_FLAGS="--jpeg-quality=92"
-          fi
-          npx remotion render src/index.ts ExplainerVideo out/chunk_${{ matrix.padIndex }}.mp4 \
+          npx remotion render out/bundle ExplainerVideo out/chunk_${{ matrix.padIndex }}.mp4 \
             --frames=${{ matrix.startFrame }}-${{ matrix.endFrame }} \
             --muted \
             --codec=h264 \
-            --crf=18 \
+            --crf=21 \
             --pixel-format=yuv420p \
-            --image-format="$IMG_FMT" \
-            $EXTRA_FLAGS \
+            --image-format=jpeg \
+            --jpeg-quality=90 \
             --concurrency=4 \
             --props=out/render_props.json
-
-      - name: Render hero preview thumbnail (chunk 000 only)
+      - name: Render preview frame (chunk 000)
         if: matrix.index == 0
         run: |
-          npx remotion still src/index.ts ExplainerVideo out/preview_1080p.png \
-            --frame=45 \
+          npx remotion still out/bundle ExplainerVideo out/preview_1080p.png \
+            --frame=36 \
             --props=out/render_props.json
-
-      - name: Upload rendered video chunk
-        uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v4
         with:
           name: chunk-${{ matrix.padIndex }}
           path: |
@@ -190,69 +202,54 @@ jobs:
           retention-days: 1
 
   assemble_and_release:
-    name: 3. Stitch, Master (-14 LUFS) & Publish Release
-    needs: [prepare, render_chunks]
+    name: 5. Stitch, Mix Ambience & Publish Release
+    needs: [merge_and_bundle, render_chunks]
     runs-on: ubuntu-latest
-    timeout-minutes: 360
+    timeout-minutes: 90
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Install FFmpeg
+      - uses: actions/checkout@v4
+      - name: Free runner disk space for multi-hour assembly
         run: |
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/lib/android || true
+          df -h
+      - run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: 20
-
-      - name: Download synced blueprint & master audio
-        uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v4
         with:
-          name: ci-prep
+          name: ci-prepared-bundle
           path: .
-
-      - name: Download all rendered video chunks
-        uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v4
         with:
           pattern: chunk-*
           path: out/chunks
           merge-multiple: true
-
-      - name: Stitch chunks, master audio to -14 LUFS & build chapters/SRT
+      - name: Stitch chunks & mux ambient soundscape
         run: node scripts/ci-assemble.mjs
-
       - name: Prepare Release assets (auto-split only if > 1.9 GiB)
-        id: assets
         run: |
           mkdir -p out/release_assets
           cp out/chapters.txt out/subtitles.srt out/release_assets/
           if [ -f out/chunks/preview_1080p.png ]; then
             cp out/chunks/preview_1080p.png out/release_assets/preview_1080p.png
           fi
-
           FILE_BYTES=$(stat -c%s out/final_1080p_master.mp4)
           MAX_BYTES=2040109465
           if [ "$FILE_BYTES" -gt "$MAX_BYTES" ]; then
-            echo "Video exceeds 1.9 GiB GitHub Release single-asset limit; splitting into 1.9 GiB parts..."
             split -b 1900M -d -a 2 out/final_1080p_master.mp4 out/release_assets/final_1080p_master.mp4.part
           else
             cp out/final_1080p_master.mp4 out/release_assets/final_1080p_master.mp4
           fi
-
-      - name: Publish GitHub Release (direct free download)
+      - name: Publish GitHub Release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           TAG="${{ github.event.inputs.release_tag }}"
-          if [ -z "$TAG" ]; then
-            TAG="video-$(date -u +%Y%m%d-%H%M%S)"
-          fi
+          if [ -z "$TAG" ]; then TAG="video-$(date -u +%Y%m%d-%H%M%S)"; fi
           TITLE=$(node -e "console.log(JSON.parse(require('fs').readFileSync('src/data/blueprint.json','utf8')).meta.title)")
           gh release create "$TAG" out/release_assets/* \
             --title "$TITLE ($TAG)" \
             --notes-file out/release_notes.md
-          echo "### Download Ready" >> "$GITHUB_STEP_SUMMARY"
-          echo "Published GitHub Release **$TAG** with mastered 1080p MP4, chapters, and SRT captions." >> "$GITHUB_STEP_SUMMARY"

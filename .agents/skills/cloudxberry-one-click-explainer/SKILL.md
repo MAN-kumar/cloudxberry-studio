@@ -1,40 +1,34 @@
 ---
 name: cloudxberry-one-click-explainer
-description: Generate a complete, unlimited-length 1080p 2D technical explainer video (CloudXBerry white-canvas style) from a single topic prompt and trigger automatic parallel cloud rendering via GitHub Actions.
+description: Build context-adaptive, beat-synced animated explainer, story, or multi-hour sleep videos (up to 5+ hours) using custom scenes and motion primitives, verified locally and rendered in parallel on free GitHub Actions.
 ---
 
-# CloudXBerry 1-Click Unlimited-Length Cloud Explainer Pipeline
+# CloudXBerry Studio v2 — Context-Adaptive Unlimited-Length Video Skill
 
-## Objective
-Given a topic from the user, generate a complete, validated `src/data/blueprint.json` with **no fixed time limit**—scale the chapter count, scene count, and total runtime naturally to cover the topic thoroughly (or match whatever length the user specifies). Verify locally with `npm run validate` and `npx tsc --noEmit`, then push `src/data/blueprint.json` to `main` so GitHub Actions synthesizes voiceover, renders across parallel cloud runners, masters audio to `-14 LUFS`, and publishes the final MP4, chapters, and SRT captions to GitHub Releases.
+## Core Philosophy (NO FIXED TEMPLATES)
+Never force a topic into a rigid software-UI template. Every video adapts its visual world, color palette, typography, camera pacing, voice speed, and ambient soundscape to the topic:
 
-## Hard Visual Rules (CloudXBerry Style)
-1. **Canvas:** Pure `#FFFFFF` background. Never use dark full-screen backgrounds, 3D renders, or stock video.
-2. **Typography & Title Bar:** Every scene MUST have a top-left bold heading (`4–7 words max`) with exactly ONE `accentWord` (verbatim substring of `title`) highlighted in `#7C3AED`, and a top-right chapter progress pill (`01` through `chapterTotal`).
-3. **Single Running Example:** Anchor all chapters around ONE concrete software system (e.g., an online store `shop.dev`) so concepts escalate cleanly end-to-end.
-4. **7-Component Visual Grammar:** Every scene uses ONLY these panel kinds:
-   - `code_editor` (macOS window, max 14 lines, `language` in `ts | js | py | sql | json | bash`, `highlightLines` synced to concept)
-   - `terminal` (dark console logs, max 10 lines)
-   - `architecture` (flat vector nodes + animated SVG connectors; `x` in `[90..810]`, `y` in `[80..440]`, `>= 160px` spacing; `icon` in `laptop | mobile | server | database | redis | queue | cdn | load_balancer | cloud | worker | gateway`)
-   - `data_card` (elevated white card showing live DB rows, cache keys, or crossed-out stale values)
-   - `metric_card` (dark telemetry card; `status` in `healthy | warning | critical`, `chartType` in `bar | sparkline | gauge`)
-   - `browser_mock` (`device` in `desktop | mobile`)
-5. **Anti-Monotony & Pacing Rules:**
-   - Never repeat the same `layout` in two consecutive scenes.
-   - Exact panel counts: `hero` / `single` = 1 panel, `split_left_right` = 2 panels, `split_top_bottom` = 2 panels, `tri_stage` = 3 panels.
-   - Keep individual scenes tight (~60–110 spoken words / ~25–45s per scene) so visuals stay dynamic regardless of total video length.
-   - Set `chapterTotal` on every scene to the actual total number of chapters in the video.
+1. **`living_canvas`** (`@TheCloudXBerry` style): Crisp bright canvas, progressive spatial diagrams where the camera pans/zooms to the active node on spoken beats, showing the problem breaking first and the fix snapping into place.
+2. **`cinematic_story`** (`@OneYearInside` style): Atmospheric dark/moody storytelling, `milestone_card` day/chapter dividers, `story_stage` scenes (procedural animated SVG worlds or optional illustrated `imageSrc` layers in `public/scenes/` with parallax & flashlight/rain/dust atmosphere), shifting visual beats every 4–7 seconds.
+3. **`sleep_lecture`** (`@Pillowacademy42` style): Low-glare dark canvas, slow voice (`voiceSpeed: 0.86`, `scenePauseSec: 0.75`), `ambiencePreset: "soft_rain"` or `"deep_night"` at `-28 dB`, `showCaptions: false`, worked mental-math reveals (`data_story` with `variant: "worked_math"`), gentle `dip_black` dissolves, and zero harsh flashes.
+4. **`editorial_hybrid`** (Psychology, Science, History, Finance): Warm editorial canvas, `kinetic_statement` typography, `data_story` comparison bars & reality-gap drops, `story_stage` metaphors, and custom TSX visuals.
 
-## Narration Style Rules
-- Spoken, punchy, engineer-to-engineer voice. Short sentences. Active verbs.
-- Explain failure first, then mechanism, then trade-off.
-- Zero markdown symbols (`*`, `#`, backticks) inside `narration`.
+## Beat-Synced Animation Rule (Zero Frozen Slides)
+- Every scene longer than 12 seconds MUST define **at least 2–5 `beats`** anchored via `triggerPhrase` (exact 2–3 word phrase from that scene's `narration`) + fallback `atSec`.
+- `faster-whisper` automatically aligns every spoken word so animations fire on the exact syllable.
+- When a topic needs a unique visual metaphor (e.g., an ECG heartbeat, a fracturing bridge, a rotating planet, or custom characters), write a custom TSX scene inside `src/scenes/<YourScene>.tsx`, register it in `src/scenes/registry.ts`, and reference it with `{ "kind": "custom_tsx", "data": { "componentName": "<YourScene>", "props": {...}, "beats": [...] } }`.
+- **CPU Render Rule:** Avoid CSS `filter: blur()`, `drop-shadow()`, and heavy `box-shadow` so GitHub Actions CPU runners render fast.
 
-## Cloud Execution Protocol (Never Render Locally Unless Explicitly Asked)
-1. To prevent JSON truncation on long videos, write a temporary Node script (`scripts/_build_blueprint.mjs`) that constructs and writes `src/data/blueprint.json` (`meta.fps = 30`, `meta.width = 1920`, `meta.height = 1080`, `meta.voice = "am_adam"`, `meta.masterAudioFile = ""`), run it, then delete the temporary script.
-2. Run `npm run validate` and `npx tsc --noEmit`. Fix any errors and re-run until both pass with exit code 0.
-3. Commit and push `src/data/blueprint.json` to trigger the free GitHub Actions cloud render farm:
-   - `git add src/data/blueprint.json`
-   - `git commit -m "video: <short topic title>"`
+## Modular Authoring Protocol (Scales Smoothly to 5+ Hours)
+1. Create a modular folder: `episodes/<slug>/meta.json` and `episodes/<slug>/chapters/ch01.json`, `ch02.json`, ... (1 chapter per file so long 3–5 hour episodes never hit JSON truncation).
+2. Set `fps: 24`, `width: 1920`, `height: 1080`, `masterAudioFile: ""`. Zero markdown symbols (`*`, `#`, backticks) in `narration`.
+3. Compile chapters into `src/data/blueprint.json`:
+   `node scripts/compile-episode.mjs --episode=episodes/<slug>`
+4. Run Tier 1 local checks before pushing:
+   - `npx tsc --noEmit`
+   - `npm run validate`
+   - `npm run test:unit`
+5. DO NOT render long videos locally. Commit and push to trigger the free parallel GitHub Actions farm (up to 16 parallel TTS runners + 20 concurrent video chunk runners):
+   - `git add src/ episodes/ project.json`
+   - `git commit -m "video: <short title>"`
    - `git push origin main`
-4. Do NOT run `npm run one-click` locally unless the user explicitly asks for a local render.

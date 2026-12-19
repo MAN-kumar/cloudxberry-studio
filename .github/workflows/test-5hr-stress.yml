@@ -1,0 +1,124 @@
+name: Test Tier 3 — 5-Hour Pipeline Boundary Stress Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  plan_5hr:
+    name: 1. Generate 5-Hr (432k Frame) Manifest & Plan Matrices
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    outputs:
+      video_matrix: ${{ steps.plan_v.outputs.video_matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install --no-cache-dir numpy soundfile
+      - name: Generate exact 5-hour synthetic blueprint (300 scenes / 432,000 frames)
+        run: |
+          node scripts/test-5hr-plan.mjs --write-blueprint
+          npm run validate
+      - name: Verify 16-batch parallel audio plan + compact 15s boundary audio
+        run: |
+          node scripts/ci-plan-pipeline.mjs --stage=audio --audio-batches=16
+          mkdir -p out
+          ffmpeg -y -f lavfi -i anullsrc=r=48000:cl=mono -t 15 -c:a flac out/master_vo.flac
+          echo "00:00 Chapter 1" > out/chapters.txt
+          echo "1" > out/subtitles.srt
+      - name: Plan 80-chunk video matrix (boundary-only: 00:00, 02:30, 05:00)
+        id: plan_v
+        run: node scripts/ci-plan-pipeline.mjs --stage=video --boundary-only
+      - name: Pre-bundle Remotion for 5-hour composition
+        run: npx remotion bundle src/index.ts --out-dir=out/bundle
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stress-5hr-bundle
+          path: |
+            src/data/blueprint.json
+            out/master_vo.flac
+            out/chapters.txt
+            out/subtitles.srt
+            out/bundle
+          retention-days: 1
+
+  render_boundary_chunks:
+    name: 2. Render 5-Hr Boundary Chunk ${{ matrix.padIndex }} (frames ${{ matrix.startFrame }}-${{ matrix.endFrame }})
+    needs: plan_5hr
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: true
+      matrix: ${{ fromJson(needs.plan_5hr.outputs.video_matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - uses: actions/cache@v4
+        with:
+          path: node_modules/.remotion
+          key: remotion-browser-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: stress-5hr-bundle
+          path: .
+      - name: Render 5-second boundary slice at hour 0, hour 2.5, and hour 5
+        run: |
+          node -e "
+            const fs = require('fs');
+            const bp = JSON.parse(fs.readFileSync('src/data/blueprint.json', 'utf8'));
+            fs.writeFileSync('out/render_props.json', JSON.stringify({ blueprint: bp, showCaptions: false }));
+          "
+          npx remotion render out/bundle ExplainerVideo out/chunk_${{ matrix.padIndex }}.mp4 \
+            --frames=${{ matrix.startFrame }}-${{ matrix.endFrame }} \
+            --muted --codec=h264 --crf=21 --pixel-format=yuv420p \
+            --image-format=jpeg --jpeg-quality=90 --concurrency=4 \
+            --props=out/render_props.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stress-chunk-${{ matrix.padIndex }}
+          path: out/chunk_${{ matrix.padIndex }}.mp4
+          retention-days: 1
+
+  verify_assembly:
+    name: 3. Stitch Boundary Chunks + Rain Ambience & Verify
+    needs: [plan_5hr, render_boundary_chunks]
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: actions/download-artifact@v4
+        with:
+          name: stress-5hr-bundle
+          path: .
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: stress-chunk-*
+          path: out/chunks
+          merge-multiple: true
+      - name: Assemble 5-hr boundary sample + procedural soft_rain bed
+        run: node scripts/ci-assemble.mjs
+      - name: Upload 5-Hour Boundary Proof Clip
+        uses: actions/upload-artifact@v4
+        with:
+          name: stress-5hr-proof-video
+          path: out/final_1080p_master.mp4
+          retention-days: 3

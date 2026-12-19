@@ -1,15 +1,18 @@
 {
-  "name": "cloudxberry-one-click-explainer",
-  "version": "1.0.0",
+  "name": "cloudxberry-studio-v2",
+  "version": "2.0.0",
   "private": true,
   "scripts": {
     "studio": "remotion studio src/index.ts",
-    "validate": "tsx scripts/validate-blueprint.ts",
+    "build:episode": "node scripts/compile-episode.mjs",
+    "validate": "tsx scripts/validate-v2.ts",
+    "test:unit": "tsx scripts/test-unit.ts",
+    "test:visual": "node scripts/test-visual-strip.mjs",
+    "test:5hr-plan": "node scripts/test-5hr-plan.mjs",
     "tts": "python scripts/tts_sync.py",
-    "render": "remotion render src/index.ts ExplainerVideo out/raw_video.mp4 --codec=h264 --crf=18 --concurrency=1",
+    "render": "remotion render src/index.ts ExplainerVideo out/raw_video.mp4 --codec=h264 --crf=21 --image-format=jpeg --jpeg-quality=90 --concurrency=1",
     "one-click": "node scripts/one-click.mjs",
-    "one-click:fast": "node scripts/one-click.mjs --skip-qa",
-    "one-click:visual-only": "node scripts/one-click.mjs --skip-tts"
+    "one-click:fast": "node scripts/one-click.mjs --skip-qa"
   },
   "dependencies": {
     "react": "^18.3.1",

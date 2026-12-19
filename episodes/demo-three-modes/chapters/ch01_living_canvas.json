@@ -1,0 +1,120 @@
+{
+  "chapterIndex": 1,
+  "chapterTitle": "Living Canvas (CloudXBerry Mode)",
+  "scenes": [
+    {
+      "id": "S01_living_canvas_flow",
+      "mode": "living_canvas",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1.0,
+        "endScale": 1.02
+      },
+      "narration": "When ten thousand shoppers hit checkout at once, a single database buckles under the load. Watch what happens when we place a fast memory cache directly in front of storage, cutting response times from four hundred milliseconds down to two.",
+      "durationInSeconds": 16,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "How one cache saves checkout",
+          "accentWord": "cache",
+          "nodes": [
+            {
+              "id": "users",
+              "label": "10k Shoppers",
+              "sublabel": "POST /checkout",
+              "x": 260,
+              "y": 410,
+              "shape": "pill",
+              "initialState": "active"
+            },
+            {
+              "id": "api",
+              "label": "Store API",
+              "sublabel": "Node Cluster",
+              "x": 660,
+              "y": 410,
+              "initialState": "idle",
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "db",
+              "label": "PostgreSQL",
+              "sublabel": "420 ms CPU 99%",
+              "x": 1220,
+              "y": 560,
+              "initialState": "idle",
+              "revealBeatId": "b1",
+              "dangerBeatId": "b2",
+              "fixBeatId": "b3"
+            },
+            {
+              "id": "redis",
+              "label": "Redis Cache",
+              "sublabel": "1.8 ms HIT",
+              "x": 1220,
+              "y": 240,
+              "initialState": "success",
+              "revealBeatId": "b3"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "users",
+              "to": "api",
+              "label": "HTTPS",
+              "animated": true,
+              "revealBeatId": "b1",
+              "status": "active"
+            },
+            {
+              "id": "e2",
+              "from": "api",
+              "to": "db",
+              "label": "Full Scan",
+              "animated": true,
+              "revealBeatId": "b2",
+              "status": "danger"
+            },
+            {
+              "id": "e3",
+              "from": "api",
+              "to": "redis",
+              "label": "0.8 ms Read",
+              "animated": true,
+              "revealBeatId": "b3",
+              "status": "success"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "ten thousand shoppers",
+              "atSec": 0.4,
+              "label": "Traffic surge hits Store API",
+              "focusNodeId": "api",
+              "status": "accent"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "database buckles",
+              "atSec": 4.2,
+              "label": "Bottleneck: DB saturates at 99% CPU",
+              "focusNodeId": "db",
+              "status": "danger"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "fast memory cache",
+              "atSec": 9.2,
+              "label": "Fix: Redis absorbs 98% of reads",
+              "focusNodeId": "redis",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

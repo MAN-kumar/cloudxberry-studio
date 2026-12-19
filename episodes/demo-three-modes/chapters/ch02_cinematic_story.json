@@ -1,0 +1,78 @@
+{
+  "chapterIndex": 2,
+  "chapterTitle": "Cinematic Story (One Year Inside Mode)",
+  "scenes": [
+    {
+      "id": "S02_story_milestone",
+      "mode": "cinematic_story",
+      "atmosphere": "dust",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1.0,
+        "endScale": 1.06
+      },
+      "narration": "Day thirty. At three in the morning, the store lights finally cut out.",
+      "durationInSeconds": 7,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "DAY 30",
+          "timestampTag": "03:00 AM",
+          "headline": "The lights go dark",
+          "accentWord": "dark",
+          "subline": "For the first time in a month, every aisle falls completely silent."
+        }
+      }
+    },
+    {
+      "id": "S03_story_aisle",
+      "mode": "cinematic_story",
+      "atmosphere": "flashlight",
+      "transitionIn": "zoom_push",
+      "camera": {
+        "startScale": 1.02,
+        "endScale": 1.11,
+        "startX": -18,
+        "endX": 18,
+        "shake": 1.5
+      },
+      "narration": "You sweep your flashlight down aisle twelve. The glass front doors are still barricaded with shopping carts, yet somewhere near the stockroom, a metal door clicks shut.",
+      "durationInSeconds": 14,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "dark_aisle",
+          "locationTag": "AISLE 12 \u00b7 EMERGENCY POWER",
+          "headline": "Nobody else was supposed to be inside",
+          "accentWord": "inside",
+          "beats": [
+            {
+              "id": "s1",
+              "triggerPhrase": "sweep your flashlight",
+              "atSec": 0.4,
+              "label": "Aisle 12 \u2014 total blackout",
+              "sublabel": "Battery remaining: 41%",
+              "status": "accent"
+            },
+            {
+              "id": "s2",
+              "triggerPhrase": "front doors",
+              "atSec": 4.5,
+              "label": "Front barricade intact",
+              "sublabel": "Nothing entered from the parking lot",
+              "status": "neutral"
+            },
+            {
+              "id": "s3",
+              "triggerPhrase": "clicks shut",
+              "atSec": 9.2,
+              "label": "Sound detected: Back Stockroom",
+              "sublabel": "Rule 5: Never go looking for it",
+              "status": "danger"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

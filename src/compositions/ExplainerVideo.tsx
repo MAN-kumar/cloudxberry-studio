@@ -7,23 +7,23 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from 'remotion';
-import { VideoBlueprint } from '../types/blueprint';
-import { THEME } from '../styles/theme';
-import { SceneRenderer } from '../components/SceneRenderer';
+import { EpisodeBlueprint } from '../types/episode';
+import { resolvePalette } from '../engine/palettes';
+import { SceneHost } from '../engine/SceneHost';
 
 export type ExplainerVideoProps = {
-  blueprint: VideoBlueprint;
+  blueprint: EpisodeBlueprint;
   showCaptions?: boolean;
 };
 
-interface ScheduledScene {
+export interface ScheduledScene {
   index: number;
   from: number;
   durationInFrames: number;
 }
 
 export const computeSceneSchedule = (
-  blueprint: VideoBlueprint,
+  blueprint: EpisodeBlueprint,
   fps: number,
 ): { schedule: ScheduledScene[]; totalFrames: number } => {
   const schedule: ScheduledScene[] = [];
@@ -35,20 +35,12 @@ export const computeSceneSchedule = (
       typeof scene.startInSeconds === 'number'
         ? Math.max(cursor, Math.round(scene.startInSeconds * fps))
         : cursor;
-    const durationInFrames = Math.max(15, Math.round(scene.durationInSeconds * fps));
-
-    schedule.push({
-      index: i,
-      from,
-      durationInFrames,
-    });
+    const durationInFrames = Math.max(12, Math.round(scene.durationInSeconds * fps));
+    schedule.push({ index: i, from, durationInFrames });
     cursor = from + durationInFrames;
   }
 
-  return {
-    schedule,
-    totalFrames: Math.max(30, cursor),
-  };
+  return { schedule, totalFrames: Math.max(24, cursor) };
 };
 
 const resolveMasterAudio = (filePath: string): string => {
@@ -60,7 +52,7 @@ const resolveMasterAudio = (filePath: string): string => {
 
 export const ExplainerVideo: React.FC<ExplainerVideoProps> = ({
   blueprint,
-  showCaptions = true,
+  showCaptions,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -70,19 +62,15 @@ export const ExplainerVideo: React.FC<ExplainerVideoProps> = ({
     [blueprint, fps],
   );
 
+  const effectiveCaptions = showCaptions ?? blueprint.meta.showCaptions ?? true;
   const hasMasterAudio = Boolean(
     blueprint.meta.masterAudioFile && blueprint.meta.masterAudioFile.trim().length > 0,
   );
-
+  const rootPalette = resolvePalette(blueprint.meta.mode, blueprint.meta.paletteOverride);
   const progressPct = Math.min(100, Math.max(0, (frame / Math.max(1, totalFrames - 1)) * 100));
 
   return (
-    <AbsoluteFill
-      style={{
-        backgroundColor: THEME.colors.canvas,
-        fontFamily: THEME.fonts.sans,
-      }}
-    >
+    <AbsoluteFill style={{ backgroundColor: rootPalette.canvas }}>
       {hasMasterAudio && blueprint.meta.masterAudioFile ? (
         <Audio src={resolveMasterAudio(blueprint.meta.masterAudioFile)} />
       ) : null}
@@ -94,13 +82,14 @@ export const ExplainerVideo: React.FC<ExplainerVideoProps> = ({
             key={scene.id}
             from={slot.from}
             durationInFrames={slot.durationInFrames}
-            name={`${scene.chapterLabel} - ${scene.id}`}
+            name={`Ch${String(scene.chapterIndex).padStart(2, '0')} - ${scene.id}`}
           >
-            <SceneRenderer
+            <SceneHost
+              meta={blueprint.meta}
               scene={scene}
               sceneDurationInFrames={slot.durationInFrames}
               useSceneAudio={!hasMasterAudio}
-              showCaptions={showCaptions}
+              showCaptions={effectiveCaptions}
             />
           </Sequence>
         );
@@ -109,35 +98,21 @@ export const ExplainerVideo: React.FC<ExplainerVideoProps> = ({
       <div
         style={{
           position: 'absolute',
-          right: THEME.layout.paddingX,
-          bottom: 16,
-          fontFamily: THEME.fonts.mono,
-          fontSize: 13,
-          fontWeight: 700,
-          letterSpacing: '0.02em',
-          color: THEME.colors.inkMuted,
-          opacity: 0.75,
-          pointerEvents: 'none',
-        }}
-      >
-        {blueprint.meta.brandName}
-      </div>
-
-      <div
-        style={{
-          position: 'absolute',
           left: 0,
           right: 0,
           bottom: 0,
-          height: 5,
-          backgroundColor: THEME.colors.borderLight,
+          height: 4,
+          backgroundColor: rootPalette.isDark
+            ? 'rgba(255,255,255,0.08)'
+            : 'rgba(15,23,42,0.08)',
         }}
       >
         <div
           style={{
             width: `${progressPct}%`,
             height: '100%',
-            backgroundColor: THEME.colors.accentPurple,
+            backgroundColor: rootPalette.accent,
+            opacity: blueprint.meta.mode === 'sleep_lecture' ? 0.45 : 0.9,
           }}
         />
       </div>

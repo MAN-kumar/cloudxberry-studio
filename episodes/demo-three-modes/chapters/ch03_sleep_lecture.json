@@ -1,0 +1,64 @@
+{
+  "chapterIndex": 3,
+  "chapterTitle": "Sleep Lecture (Pillow Academy Mode)",
+  "scenes": [
+    {
+      "id": "S04_sleep_math",
+      "mode": "sleep_lecture",
+      "atmosphere": "rain",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1.0,
+        "endScale": 1.03
+      },
+      "narration": "Let us work out one gentle number on the back of an envelope. Imagine one hundred million new short links every month for ten years. Multiply by five hundred bytes per link, and ten years of a global service fits on a single six terabyte drive.",
+      "durationInSeconds": 18,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "worked_math",
+          "title": "Ten years of links on one quiet drive",
+          "accentWord": "quiet",
+          "subtitle": "Back-of-the-envelope storage estimate",
+          "mathSteps": [
+            {
+              "expression": "100,000,000 links/mo \u00d7 120 months",
+              "result": "12 Billion Links",
+              "note": "Ten full years of traffic",
+              "beatId": "m1"
+            },
+            {
+              "expression": "12,000,000,000 \u00d7 500 bytes",
+              "result": "6 Terabytes",
+              "note": "URL, short key, and timestamp",
+              "beatId": "m2"
+            },
+            {
+              "expression": "6 TB on modern hardware",
+              "result": "1 Pocket Drive",
+              "note": "Storage is easy \u2014 fast reads are the real craft",
+              "beatId": "m3"
+            }
+          ],
+          "beats": [
+            {
+              "id": "m1",
+              "triggerPhrase": "hundred million",
+              "atSec": 2.2
+            },
+            {
+              "id": "m2",
+              "triggerPhrase": "five hundred bytes",
+              "atSec": 8.0
+            },
+            {
+              "id": "m3",
+              "triggerPhrase": "six terabyte",
+              "atSec": 13.0
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

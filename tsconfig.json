@@ -8,11 +8,9 @@
     "esModuleInterop": true,
     "resolveJsonModule": true,
     "skipLibCheck": true,
-    "forceConsistentCasingInFileNames": true,
     "noEmit": true,
-    "lib": [
-      "ES2022",
-      "DOM"
+    "types": [
+      "node"
     ]
   },
   "include": [
