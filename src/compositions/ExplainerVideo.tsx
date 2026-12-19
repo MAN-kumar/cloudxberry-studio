@@ -11,10 +11,10 @@ import { VideoBlueprint } from '../types/blueprint';
 import { THEME } from '../styles/theme';
 import { SceneRenderer } from '../components/SceneRenderer';
 
-export interface ExplainerVideoProps {
+export type ExplainerVideoProps = {
   blueprint: VideoBlueprint;
   showCaptions?: boolean;
-}
+};
 
 interface ScheduledScene {
   index: number;

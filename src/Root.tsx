@@ -4,19 +4,18 @@ import rawBlueprint from './data/blueprint.json';
 import { VideoBlueprint } from './types/blueprint';
 import {
   ExplainerVideo,
-  ExplainerVideoProps,
   computeSceneSchedule,
 } from './compositions/ExplainerVideo';
-import { ScenePreview, ScenePreviewProps } from './compositions/ScenePreview';
+import { ScenePreview } from './compositions/ScenePreview';
 
-const defaultBlueprint = rawBlueprint as VideoBlueprint;
+const defaultBlueprint = rawBlueprint as unknown as VideoBlueprint;
 
 export const RemotionRoot: React.FC = () => {
   const initialSchedule = computeSceneSchedule(defaultBlueprint, defaultBlueprint.meta.fps);
 
   return (
     <>
-      <Composition<ExplainerVideoProps>
+      <Composition
         id="ExplainerVideo"
         component={ExplainerVideo}
         width={defaultBlueprint.meta.width}
@@ -40,7 +39,7 @@ export const RemotionRoot: React.FC = () => {
         }}
       />
 
-      <Composition<ScenePreviewProps>
+      <Composition
         id="ScenePreview"
         component={ScenePreview}
         width={defaultBlueprint.meta.width}
@@ -60,7 +59,10 @@ export const RemotionRoot: React.FC = () => {
         calculateMetadata={({ props }) => {
           const bp = props.blueprint ?? defaultBlueprint;
           const fps = bp.meta.fps || 30;
-          const idx = Math.min(Math.max(0, props.sceneIndex ?? 0), Math.max(0, bp.scenes.length - 1));
+          const idx = Math.min(
+            Math.max(0, props.sceneIndex ?? 0),
+            Math.max(0, bp.scenes.length - 1),
+          );
           const scene = bp.scenes[idx];
           return {
             fps,
