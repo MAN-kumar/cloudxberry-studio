@@ -1,0 +1,10 @@
+node_modules/
+.venv/
+out/
+public/audio/*.wav
+public/audio/*.flac
+public/audio/*.mp3
+.remotion/
+*.log
+.DS_Store
+Thumbs.db

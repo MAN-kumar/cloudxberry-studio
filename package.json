@@ -1,0 +1,26 @@
+{
+  "name": "cloudxberry-one-click-explainer",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "validate": "tsx scripts/validate-blueprint.ts",
+    "tts": "python scripts/tts_sync.py",
+    "render": "remotion render src/index.ts ExplainerVideo out/raw_video.mp4 --codec=h264 --crf=18 --concurrency=1",
+    "one-click": "node scripts/one-click.mjs",
+    "one-click:fast": "node scripts/one-click.mjs --skip-qa",
+    "one-click:visual-only": "node scripts/one-click.mjs --skip-tts"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.286"
+  },
+  "devDependencies": {
+    "@remotion/cli": "^4.0.286",
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

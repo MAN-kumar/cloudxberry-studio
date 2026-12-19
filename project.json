@@ -1,0 +1,38 @@
+{
+  "name": "cloudxberry-one-click-explainer",
+  "compositionId": "ExplainerVideo",
+  "entryPoint": "src/index.ts",
+  "blueprintPath": "src/data/blueprint.json",
+  "outputDir": "out",
+  "rawVideoPath": "out/raw_video.mp4",
+  "finalVideoPath": "out/final_1080p_master.mp4",
+  "audioDir": "public/audio",
+  "masterAudioRelPath": "audio/master_vo.wav",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "codec": "h264",
+    "crf": 18,
+    "concurrency": 1
+  },
+  "tts": {
+    "engine": "kokoro",
+    "voice": "am_adam",
+    "speed": 1.02,
+    "sampleRate": 24000,
+    "scenePauseSec": 0.45
+  },
+  "alignment": {
+    "engine": "faster-whisper",
+    "model": "base.en",
+    "device": "cpu",
+    "computeType": "int8"
+  },
+  "mastering": {
+    "targetLUFS": -14,
+    "truePeakDB": -1.5,
+    "lra": 11,
+    "audioBitrate": "192k"
+  }
+}

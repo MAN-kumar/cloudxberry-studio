@@ -1,0 +1,4 @@
+kokoro>=0.9.4
+faster-whisper>=1.1.0
+soundfile>=0.13.1
+numpy>=1.26.4

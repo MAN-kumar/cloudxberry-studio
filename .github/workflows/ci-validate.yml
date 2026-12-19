@@ -1,0 +1,55 @@
+name: CI — Validate Blueprint & Frame Smoke Check
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+    paths:
+      - 'src/**'
+      - 'scripts/**'
+      - 'package.json'
+      - 'project.json'
+      - 'remotion.config.ts'
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: TypeScript type check
+        run: npx tsc --noEmit
+
+      - name: Validate blueprint schema
+        run: npm run validate
+
+      - name: Render 1-frame visual smoke test
+        run: |
+          mkdir -p out/qa
+          node -e "
+            const fs = require('fs');
+            const bp = JSON.parse(fs.readFileSync('src/data/blueprint.json', 'utf8'));
+            bp.meta.masterAudioFile = '';
+            bp.scenes.forEach(s => { s.audioFile = ''; });
+            fs.writeFileSync('out/ci_smoke_props.json', JSON.stringify({ blueprint: bp, showCaptions: false }));
+          "
+          npx remotion still src/index.ts ExplainerVideo out/qa/ci_smoke.png --frame=30 --props=out/ci_smoke_props.json
+
+      - name: Upload smoke QA frame
+        uses: actions/upload-artifact@v4
+        with:
+          name: ci-smoke-frame
+          path: out/qa/ci_smoke.png
+          retention-days: 3
