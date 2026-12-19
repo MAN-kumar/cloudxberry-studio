@@ -35,7 +35,7 @@ jobs:
           ffmpeg -y -f lavfi -i anullsrc=r=48000:cl=mono -t 15 -c:a flac out/master_vo.flac
           echo "00:00 Chapter 1" > out/chapters.txt
           echo "1" > out/subtitles.srt
-      - name: Plan 80-chunk video matrix (boundary-only: 00:00, 02:30, 05:00)
+      - name: Plan 80-chunk video matrix (start, midpoint, and end)
         id: plan_v
         run: node scripts/ci-plan-pipeline.mjs --stage=video --boundary-only
       - name: Pre-bundle Remotion for 5-hour composition
