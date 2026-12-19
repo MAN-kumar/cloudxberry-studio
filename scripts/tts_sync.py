@@ -103,60 +103,62 @@ def main() -> None:
         compute_type=align_cfg["computeType"],
     )
 
-    master_segments: List[np.ndarray] = []
     cursor_frames = 0
     scenes = blueprint["scenes"]
 
-    for idx, scene in enumerate(scenes):
-        scene_id = scene["id"]
-        narration = clean_narration(scene["narration"])
-        scene_wav_path = audio_dir / f"{scene_id}.wav"
-
-        print(f"[{idx + 1}/{len(scenes)}] Synthesizing {scene_id}...")
-        raw_audio = synthesize_kokoro(tts_pipeline, narration, voice=voice, speed=speed)
-
-        raw_duration_sec = len(raw_audio) / float(sample_rate)
-        target_duration_sec = max(2.0, raw_duration_sec + scene_pause_sec)
-        duration_frames = max(15, round(target_duration_sec * fps))
-        exact_duration_sec = duration_frames / float(fps)
-        exact_samples = int(round(exact_duration_sec * sample_rate))
-
-        if len(raw_audio) < exact_samples:
-            padded = np.concatenate(
-                [raw_audio, np.zeros(exact_samples - len(raw_audio), dtype=np.float32)],
-                axis=0,
-            )
+    with sf.SoundFile(
+        str(master_wav_path),
+        mode="w",
+        samplerate=sample_rate,
+        channels=1,
+        subtype="PCM_16",
+    ) as master_sf:
+        if not scenes:
+            master_sf.write(np.zeros(sample_rate, dtype=np.float32))
         else:
-            padded = raw_audio[:exact_samples]
+            for idx, scene in enumerate(scenes):
+                scene_id = scene["id"]
+                narration = clean_narration(scene["narration"])
+                scene_wav_path = audio_dir / f"{scene_id}.wav"
 
-        sf.write(str(scene_wav_path), padded, sample_rate, subtype="PCM_16")
+                print(f"[{idx + 1}/{len(scenes)}] Synthesizing {scene_id}...")
+                raw_audio = synthesize_kokoro(tts_pipeline, narration, voice=voice, speed=speed)
 
-        words = align_words(whisper_model, scene_wav_path)
+                raw_duration_sec = len(raw_audio) / float(sample_rate)
+                target_duration_sec = max(2.0, raw_duration_sec + scene_pause_sec)
+                duration_frames = max(15, round(target_duration_sec * fps))
+                exact_duration_sec = duration_frames / float(fps)
+                exact_samples = int(round(exact_duration_sec * sample_rate))
 
-        scene["startInSeconds"] = round(cursor_frames / float(fps), 6)
-        scene["durationInSeconds"] = round(exact_duration_sec, 6)
-        scene["audioFile"] = f"audio/{scene_id}.wav"
-        scene["words"] = words
+                if len(raw_audio) < exact_samples:
+                    padded = np.concatenate(
+                        [raw_audio, np.zeros(exact_samples - len(raw_audio), dtype=np.float32)],
+                        axis=0,
+                    )
+                else:
+                    padded = raw_audio[:exact_samples]
 
-        master_segments.append(padded)
-        cursor_frames += duration_frames
-        print(
-            f"    -> {exact_duration_sec:.2f}s ({duration_frames} frames, {len(words)} synced words)"
-        )
+                sf.write(str(scene_wav_path), padded, sample_rate, subtype="PCM_16")
+                master_sf.write(padded)
 
-    master_audio = (
-        np.concatenate(master_segments, axis=0)
-        if master_segments
-        else np.zeros(sample_rate, dtype=np.float32)
-    )
-    sf.write(str(master_wav_path), master_audio, sample_rate, subtype="PCM_16")
+                words = align_words(whisper_model, scene_wav_path)
+
+                scene["startInSeconds"] = round(cursor_frames / float(fps), 6)
+                scene["durationInSeconds"] = round(exact_duration_sec, 6)
+                scene["audioFile"] = f"audio/{scene_id}.wav"
+                scene["words"] = words
+
+                cursor_frames += duration_frames
+                print(
+                    f"    -> {exact_duration_sec:.2f}s ({duration_frames} frames, {len(words)} synced words)"
+                )
 
     blueprint["meta"]["masterAudioFile"] = master_rel
     blueprint_path.write_text(json.dumps(blueprint, indent=2, ensure_ascii=False), encoding="utf-8")
 
     total_sec = cursor_frames / float(fps)
     print(
-        f"[OK] Master voiceover written to {master_wav_path} | Total: {total_sec / 60:.2f} min ({cursor_frames} frames)"
+        f"[OK] Master voiceover streamed to {master_wav_path} | Total: {total_sec / 60:.2f} min ({cursor_frames} frames)"
     )
 
 

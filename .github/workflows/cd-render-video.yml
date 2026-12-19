@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       chunks:
-        description: 'Parallel runners (auto, or 1-16)'
+        description: 'Parallel chunks (auto, or 1-256)'
         required: false
         default: 'auto'
         type: string
@@ -43,7 +43,7 @@ jobs:
   prepare:
     name: 1. Validate, Kokoro TTS & Chunk Plan
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 360
     outputs:
       matrix: ${{ steps.plan.outputs.matrix }}
       total_frames: ${{ steps.plan.outputs.total_frames }}
@@ -114,9 +114,10 @@ jobs:
     name: 2. Render Chunk ${{ matrix.padIndex }} (${{ matrix.startFrame }}-${{ matrix.endFrame }})
     needs: prepare
     runs-on: ubuntu-latest
-    timeout-minutes: 330
+    timeout-minutes: 360
     strategy:
       fail-fast: true
+      max-parallel: 20
       matrix: ${{ fromJson(needs.prepare.outputs.matrix) }}
     steps:
       - name: Checkout repository
@@ -192,7 +193,7 @@ jobs:
     name: 3. Stitch, Master (-14 LUFS) & Publish Release
     needs: [prepare, render_chunks]
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 360
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4

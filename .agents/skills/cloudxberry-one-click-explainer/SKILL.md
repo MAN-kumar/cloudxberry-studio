@@ -1,46 +1,40 @@
 ---
 name: cloudxberry-one-click-explainer
-description: Generate a complete 24-minute, 1080p 2D technical explainer video (CloudXBerry white-canvas style) from a single topic prompt in one command with zero manual chunking.
+description: Generate a complete, unlimited-length 1080p 2D technical explainer video (CloudXBerry white-canvas style) from a single topic prompt and trigger automatic parallel cloud rendering via GitHub Actions.
 ---
 
-# CloudXBerry 1-Click 24-Minute Explainer Pipeline
+# CloudXBerry 1-Click Unlimited-Length Cloud Explainer Pipeline
 
 ## Objective
-Given a single topic from the user, produce a complete, production-ready `src/data/blueprint.json` covering ~24 minutes (~3,400–3,600 spoken words at ~145 WPM across 20 chapters / 40–48 scenes), then immediately trigger `npm run one-click` to synthesize local voiceover, align word timestamps, render `1920x1080` MP4 via Remotion, and master audio to `-14 LUFS` via FFmpeg.
+Given a topic from the user, generate a complete, validated `src/data/blueprint.json` with **no fixed time limit**—scale the chapter count, scene count, and total runtime naturally to cover the topic thoroughly (or match whatever length the user specifies). Verify locally with `npm run validate` and `npx tsc --noEmit`, then push `src/data/blueprint.json` to `main` so GitHub Actions synthesizes voiceover, renders across parallel cloud runners, masters audio to `-14 LUFS`, and publishes the final MP4, chapters, and SRT captions to GitHub Releases.
 
 ## Hard Visual Rules (CloudXBerry Style)
 1. **Canvas:** Pure `#FFFFFF` background. Never use dark full-screen backgrounds, 3D renders, or stock video.
-2. **Typography & Title Bar:** Every non-hero scene MUST have a top-left bold heading (`4–7 words max`) with exactly ONE `accentWord` highlighted in `#7C3AED`, and a top-right chapter progress pill (`01` through `20`).
-3. **Single Running Example:** Anchor all 20 chapters around ONE concrete software product (e.g., an online store `shop.dev`, a ride-sharing app, or a streaming backend) so concepts escalate naturally from 1 user to 1,000,000 users.
+2. **Typography & Title Bar:** Every scene MUST have a top-left bold heading (`4–7 words max`) with exactly ONE `accentWord` (verbatim substring of `title`) highlighted in `#7C3AED`, and a top-right chapter progress pill (`01` through `chapterTotal`).
+3. **Single Running Example:** Anchor all chapters around ONE concrete software system (e.g., an online store `shop.dev`) so concepts escalate cleanly end-to-end.
 4. **7-Component Visual Grammar:** Every scene uses ONLY these panel kinds:
-   - `code_editor` (macOS window, max 14 lines, concise readable code, `highlightLines` synced to concept)
-   - `terminal` (dark console logs, CLI commands, status outputs, max 10 lines)
-   - `architecture` (flat vector nodes + animated SVG connectors on a 900x520 coordinate space)
-   - `data_card` (clean white elevated card showing live DB rows, cache keys, or crossed-out stale values)
-   - `metric_card` (dark telemetry card with CPU, latency, error rate, or throughput bars/sparklines)
-   - `browser_mock` (minimalist desktop or mobile app UI showing the user-facing symptom or fix)
-5. **Anti-Monotony Rule:**
+   - `code_editor` (macOS window, max 14 lines, `language` in `ts | js | py | sql | json | bash`, `highlightLines` synced to concept)
+   - `terminal` (dark console logs, max 10 lines)
+   - `architecture` (flat vector nodes + animated SVG connectors; `x` in `[90..810]`, `y` in `[80..440]`, `>= 160px` spacing; `icon` in `laptop | mobile | server | database | redis | queue | cdn | load_balancer | cloud | worker | gateway`)
+   - `data_card` (elevated white card showing live DB rows, cache keys, or crossed-out stale values)
+   - `metric_card` (dark telemetry card; `status` in `healthy | warning | critical`, `chartType` in `bar | sparkline | gauge`)
+   - `browser_mock` (`device` in `desktop | mobile`)
+5. **Anti-Monotony & Pacing Rules:**
    - Never repeat the same `layout` in two consecutive scenes.
-   - Never exceed 50 seconds per scene (target 25–42 seconds / 60–100 words per scene).
-   - Every scene must visually demonstrate the exact concrete claim in its `narration` (no generic filler slides).
+   - Exact panel counts: `hero` / `single` = 1 panel, `split_left_right` = 2 panels, `split_top_bottom` = 2 panels, `tri_stage` = 3 panels.
+   - Keep individual scenes tight (~60–110 spoken words / ~25–45s per scene) so visuals stay dynamic regardless of total video length.
+   - Set `chapterTotal` on every scene to the actual total number of chapters in the video.
 
 ## Narration Style Rules
 - Spoken, punchy, engineer-to-engineer voice. Short sentences. Active verbs.
 - Explain failure first, then mechanism, then trade-off.
-- Avoid filler phrases ("In this video we will...", "Let's dive in", "As you can see").
-- No markdown symbols (`**`, `` ` ``, `#`) inside `narration` strings because TTS reads them aloud.
+- Zero markdown symbols (`*`, `#`, backticks) inside `narration`.
 
-## Schema Compliance
-Output MUST strictly conform to `src/types/blueprint.ts`.
-- `meta.fps`: `30`
-- `meta.width`: `1920`
-- `meta.height`: `1080`
-- `meta.targetMinutes`: `24`
-- `scenes`: Array of 40–48 `SceneSpec` objects.
-- `architecture` node coordinates: `x` in `[90, 810]`, `y` in `[80, 440]`, minimum `180px` horizontal spacing and `120px` vertical spacing between nodes to prevent overlap.
-
-## Execution Protocol (Zero Manual Chunking)
-1. Write the complete validated JSON directly to `src/data/blueprint.json`.
-2. Run TypeScript schema validation: `npx tsx scripts/validate-blueprint.ts`
-3. If validation fails, fix `src/data/blueprint.json` immediately and re-validate.
-4. Execute the single-pass pipeline: `npm run one-click`
+## Cloud Execution Protocol (Never Render Locally Unless Explicitly Asked)
+1. To prevent JSON truncation on long videos, write a temporary Node script (`scripts/_build_blueprint.mjs`) that constructs and writes `src/data/blueprint.json` (`meta.fps = 30`, `meta.width = 1920`, `meta.height = 1080`, `meta.voice = "am_adam"`, `meta.masterAudioFile = ""`), run it, then delete the temporary script.
+2. Run `npm run validate` and `npx tsc --noEmit`. Fix any errors and re-run until both pass with exit code 0.
+3. Commit and push `src/data/blueprint.json` to trigger the free GitHub Actions cloud render farm:
+   - `git add src/data/blueprint.json`
+   - `git commit -m "video: <short topic title>"`
+   - `git push origin main`
+4. Do NOT run `npm run one-click` locally unless the user explicitly asks for a local render.

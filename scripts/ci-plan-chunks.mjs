@@ -6,6 +6,9 @@ const PROJECT = JSON.parse(fs.readFileSync(path.join(ROOT, 'project.json'), 'utf
 const blueprintPath = path.resolve(ROOT, PROJECT.blueprintPath);
 const blueprint = JSON.parse(fs.readFileSync(blueprintPath, 'utf8'));
 
+const MAX_MATRIX_CHUNKS = 256;
+const TARGET_FRAMES_PER_CHUNK = 6000;
+
 function parseArg(name, fallback) {
   const prefix = `--${name}=`;
   const hit = process.argv.find((a) => a.startsWith(prefix));
@@ -34,10 +37,12 @@ function main() {
 
   let chunkCount;
   if (chunksArg === 'auto' || chunksArg === '' || Number(chunksArg) <= 0) {
-    // ~8,000 frames (~4.4 min @ 30fps) per runner; capped at 16 parallel free runners
-    chunkCount = Math.min(16, Math.max(1, Math.ceil(totalFrames / 8000)));
+    chunkCount = Math.min(
+      MAX_MATRIX_CHUNKS,
+      Math.max(1, Math.ceil(totalFrames / TARGET_FRAMES_PER_CHUNK)),
+    );
   } else {
-    chunkCount = Math.min(16, Math.max(1, Math.floor(Number(chunksArg))));
+    chunkCount = Math.min(MAX_MATRIX_CHUNKS, Math.max(1, Math.floor(Number(chunksArg))));
   }
 
   if (chunkCount > totalFrames) {
@@ -79,14 +84,17 @@ function main() {
     fs.appendFileSync(ghOutput, `matrix=${JSON.stringify(matrixObj)}\n`);
   }
 
+  const fps = blueprint.meta?.fps || PROJECT.video?.fps || 30;
   console.log(
     `[CI-PLAN] Planned ${chunkCount} parallel chunk(s) for ${totalFrames} frames (~${(
       totalFrames /
-      ((blueprint.meta?.fps || 30) * 60)
+      (fps * 60)
     ).toFixed(2)} min)`,
   );
   for (const c of include) {
-    console.log(`  - chunk_${c.padIndex}: frames ${c.startFrame}-${c.endFrame} (${c.frameCount} frames)`);
+    console.log(
+      `  - chunk_${c.padIndex}: frames ${c.startFrame}-${c.endFrame} (${c.frameCount} frames)`,
+    );
   }
 }
 
