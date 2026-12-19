@@ -1,0 +1,1058 @@
+{
+  "chapterIndex": 20,
+  "chapterTitle": "Why Songs Outlive Empires — Synthesis & Quiet Goodnight",
+  "scenes": [
+    {
+      "id": "ch20_s01",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Walk quietly through any ancient hillside ruin at dusk, where broken marble columns cast long pale shadows over wild thyme and dry grass. Once, emperors believed those carved walls, gilded banners, and iron decrees would stand untouched for ten thousand winters. Today, their borders have melted back into dust, their coinage lies buried beneath roots, and hardly anyone alive remembers the exact names of their kings. Yet somewhere down the hill in a lit kitchen window, a grandmother rocks a sleepy infant and hums a gentle four-note lullaby whose shape is older than the stone pillars on the ridge. Nobody built a fortress to guard that melody. It survived simply because one human voice breathed it into another human ear, carried softly across generations by memory, warmth, and quiet love. In our final chapter together, let us gently ask why fragile air always outlives heavy stone across every century we know and every kingdom remembered.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "CHAPTER 20 · SYNTHESIS & QUIET GOODNIGHT",
+          "headline": "Why Songs Outlive Empires",
+          "accentWord": "Outlive",
+          "subline": "Four chords, human memory, and a calm return from bone flutes to quiet bedrooms",
+          "timestampTag": "40,000 BCE — Tonight"
+        }
+      }
+    },
+    {
+      "id": "ch20_s02",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Think about what makes a melody mysteriously harder to destroy than a monument. A marble statue sits anchored in a single square; if an earthquake shakes the valley or a conquering army arrives, the stone shatters once and forever. A song weighs nothing at all. It folds neatly inside the breath of a sailor climbing a mast, a weaver humming beside a wooden loom, or a traveler trudging down an autumn lane with empty pockets. Because it costs nothing to carry, millions of ordinary people become its invisible library, quietly copying the melody without ever touching parchment or ink. Whenever someone changes a lyric to fit their own tongue or slows the tempo beside a cradle, the song does not break; it grows roots in new soil. That weightless endurance is why a tiny tune can cross wide oceans and quietly survive mighty kingdoms without ever lifting a single sword or building a heavy stone wall around itself.",
+      "durationInSeconds": 73.5,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "horizon_minimal",
+          "locationTag": "FRAGILE AIR · ENDURING MEMORY",
+          "headline": "Weightless Libraries Carried in Breath",
+          "accentWord": "Weightless",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "marble statue sits",
+              "atSec": 6,
+              "label": "Stone Is Fragile",
+              "sublabel": "Tied to one place, broken once"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "weighs nothing at",
+              "atSec": 18,
+              "label": "Zero Weight",
+              "sublabel": "Travels inside ordinary voices"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "its invisible library",
+              "atSec": 36,
+              "label": "Living Copies",
+              "sublabel": "Every listener preserves the song"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "grows roots in",
+              "atSec": 58,
+              "label": "Adaptive Survival",
+              "sublabel": "Songs bend instead of breaking"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch20_s03",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Even harmony carries its own timeless compass, four gentle steps that human ears never seem to tire of walking. You have probably felt it inside a hundred different songs from doo-wop street corners to cathedral pop anthems, folk ballads, and late-night piano pieces: the classic four-chord progression, one, five, six minor, and four. The first chord, one, feels like standing peacefully on your front porch at home. Stepping to five opens a bright window toward the horizon, building a calm sense of forward hope. Dropping softly into six minor introduces a tender shadow of bittersweet memory, the gentle ache that makes a melody feel deeply human. Finally, four turns softly down the garden path, easing the heart back toward home again. Rotate those four shapes in any order and they carry endless emotions, because departure, longing, and peaceful return remain the very oldest story any beating human heart truly knows and longs to hear again before sleep.",
+      "durationInSeconds": 73.1,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "The Timeless Four-Chord Circle (I – V – vi – IV)",
+          "accentWord": "Four-Chord",
+          "nodes": [
+            {
+              "id": "i",
+              "label": "I · Home (Tonic)",
+              "sublabel": "Warmth, ground & rest",
+              "x": 380,
+              "y": 240,
+              "shape": "circle",
+              "revealBeatId": "b1",
+              "fixBeatId": "b1"
+            },
+            {
+              "id": "v",
+              "label": "V · Horizon (Dominant)",
+              "sublabel": "Open light & anticipation",
+              "x": 1180,
+              "y": 240,
+              "shape": "circle",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "vi",
+              "label": "vi · Shadow (Minor)",
+              "sublabel": "Tenderness & bittersweet ache",
+              "x": 1180,
+              "y": 500,
+              "shape": "circle",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "iv",
+              "label": "IV · Return (Subdominant)",
+              "sublabel": "Soft turn back toward home",
+              "x": 380,
+              "y": 500,
+              "shape": "circle",
+              "revealBeatId": "b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "i",
+              "to": "v",
+              "label": "departure",
+              "animated": true,
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "e2",
+              "from": "v",
+              "to": "vi",
+              "label": "longing",
+              "animated": true,
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "e3",
+              "from": "vi",
+              "to": "iv",
+              "label": "release",
+              "animated": true,
+              "revealBeatId": "b4"
+            },
+            {
+              "id": "e4",
+              "from": "iv",
+              "to": "i",
+              "label": "homecoming",
+              "status": "success",
+              "animated": true,
+              "revealBeatId": "b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "front porch at",
+              "atSec": 26,
+              "label": "I · Resting Home",
+              "sublabel": "Stable center where tension settles"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "opens a bright",
+              "atSec": 33,
+              "label": "V · Open Horizon",
+              "sublabel": "Creates calm forward motion"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "six minor introduces",
+              "atSec": 42,
+              "label": "vi · Bittersweet Minor",
+              "sublabel": "Adds warmth and human nostalgia"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "down the garden",
+              "atSec": 53,
+              "label": "IV · Gentle Return",
+              "sublabel": "Guides the ear back to peace"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch20_s04",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Pause and notice something quietly extraordinary inside your own mind tonight. You probably cannot recite the front-page headline from three Tuesdays ago, or remember the exact words you spoke over lunch last month. Yet if someone hums the opening three notes of a song from your teenage bedroom, entire seasons come rushing softly back in full color: the smell of rain on a warm jacket, the pale streetlight buzzing outside a window, the exact laughter of dear friends you have not seen in many years. Why does melody cling so gently and stubbornly to human memory? Because a plain sentence only lights up a narrow strip of language tissue, whereas a song weaves itself across nearly the whole living house of the brain at once, gently linking rhythm, pitch, emotion, movement, and personal identity together into one unbreakable braided cord that time struggles to unwind. Even silent humming keeps those quiet lanterns warmly lit inside memory long after the room grows dark.",
+      "durationInSeconds": 75.4,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "THE BRAIDED MEMORY",
+          "lines": [
+            {
+              "text": "Facts live in a single room",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "text": "of the waking mind.",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "text": "Songs illuminate the entire house",
+              "accentWord": "entire",
+              "size": "hero",
+              "tone": "ink",
+              "beatId": "b2"
+            },
+            {
+              "text": "and keep the porch light burning.",
+              "accentWord": "porch",
+              "size": "hero",
+              "tone": "accent",
+              "beatId": "b3"
+            }
+          ],
+          "footerNote": "Rhythm, contour, language, and emotion anchor melody deeply in memory",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "opening three notes",
+              "atSec": 18,
+              "label": "Instant Recall",
+              "sublabel": "Tiny cues unlock whole seasons"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "lights up a",
+              "atSec": 45,
+              "label": "Wide Neural Map",
+              "sublabel": "More regions store each song"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "one unbreakable braided",
+              "atSec": 64,
+              "label": "Braided Cord",
+              "sublabel": "Emotion and rhythm protect memory"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch20_s05",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Neuroscientists peeking gently inside the listening brain have discovered a deeply tender reason we feel chills during a beloved chorus. Moments before the favorite chord arrives, our brain's prediction networks lean quietly forward, releasing a delicate whisper of dopamine simply from anticipating beauty. When the melody finally resolves right on schedule, or surprises us by one bittersweet semitone, the reward circuits glow warmly like embers stirred by evening wind. Even more moving, the regions of the medial prefrontal cortex where personal memories weave alongside music remain remarkably resilient across a lifetime. Caregivers in quiet nursing homes watch elders who can no longer recall ordinary names suddenly sit upright, brighten, and sing every syllable of a childhood ballad from sixty years ago. Music often appears to be both the very first language a wooden cradle learns and the very last doorway to close when evening settles gently over a long and storied human life lived in song.",
+      "durationInSeconds": 72.6,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "neural_waves",
+          "locationTag": "NEUROSCIENCE OF MELODY",
+          "headline": "Prediction, Warmth & Resilient Memory",
+          "accentWord": "Resilient",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "brain's prediction networks",
+              "atSec": 12,
+              "label": "Anticipation",
+              "sublabel": "Dopamine rises before the chorus"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "finally resolves right",
+              "atSec": 25,
+              "label": "Emotional Reward",
+              "sublabel": "Tension melts into calm relief"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "medial prefrontal cortex",
+              "atSec": 39,
+              "label": "Memory Sanctuary",
+              "sublabel": "Song hubs endure late into life"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "very last doorway",
+              "atSec": 66,
+              "label": "First & Last Language",
+              "sublabel": "Cradle songs outlast ordinary facts"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch20_s06",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Gather every single chapter of our long journey down to three quiet pillars that keep a song alive across millennia. The first pillar is rhythm for the body: a steady pulse echoing a mother's heartbeat, guiding marching feet, paddling oars, harvest drums, and dancing crowds into shared time. The second pillar is contour for memory: simple rising and falling melodic arcs built from human-scaled intervals that let voices lock together easily around a fire or beneath a vaulted stone roof. The third pillar is story for meaning: words that dare to whisper what ordinary speech feels too shy to admit, naming grief, wonder, protest, home, and unguarded tenderness. Whenever all three pillars lean gently together inside one fragile three-minute shape, a song ceases to be mere entertainment. It becomes a tiny portable shelter where quiet strangers discover they were never truly alone in the dark, sharing one calm pulse beneath the stars with every voice that sang before them.",
+      "durationInSeconds": 74,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "The Three Pillars of an Enduring Song",
+          "accentWord": "Pillars",
+          "nodes": [
+            {
+              "id": "rhythm",
+              "label": "1 · Rhythm (Body)",
+              "sublabel": "Heartbeat & shared motion",
+              "x": 290,
+              "y": 230,
+              "shape": "box",
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "contour",
+              "label": "2 · Contour (Memory)",
+              "sublabel": "Singable arcs & intervals",
+              "x": 290,
+              "y": 390,
+              "shape": "box",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "story",
+              "label": "3 · Story (Meaning)",
+              "sublabel": "Words for love, grief & home",
+              "x": 290,
+              "y": 550,
+              "shape": "box",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "song",
+              "label": "The Living Song",
+              "sublabel": "Portable emotional shelter",
+              "x": 890,
+              "y": 390,
+              "shape": "circle",
+              "revealBeatId": "b4",
+              "fixBeatId": "b4"
+            },
+            {
+              "id": "time",
+              "label": "Generations",
+              "sublabel": "Outlives kings & formats",
+              "x": 1310,
+              "y": 390,
+              "shape": "pill",
+              "revealBeatId": "b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "rhythm",
+              "to": "song",
+              "label": "pulse",
+              "animated": true,
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "e2",
+              "from": "contour",
+              "to": "song",
+              "label": "melody",
+              "animated": true,
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "e3",
+              "from": "story",
+              "to": "song",
+              "label": "truth",
+              "animated": true,
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "e4",
+              "from": "song",
+              "to": "time",
+              "status": "success",
+              "animated": true,
+              "revealBeatId": "b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "rhythm for the",
+              "atSec": 12,
+              "label": "Shared Pulse",
+              "sublabel": "Synchronizes bodies in time"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "contour for memory",
+              "atSec": 26,
+              "label": "Singable Shape",
+              "sublabel": "Easy to recall and pass along"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "story for meaning",
+              "atSec": 39,
+              "label": "Emotional Honesty",
+              "sublabel": "Holds feelings words alone miss"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "tiny portable shelter",
+              "atSec": 62,
+              "label": "Enduring Shelter",
+              "sublabel": "Carried gently across centuries"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch20_s07",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "none",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Look back across forty thousand years of inventions and hold one calm truth gently in your palms. Every single technology we met tonight, from bone flutes and taut gut strings to inked parchment neumes, wooden printing presses, wax cylinders, shellac discs, glowing radio tubes, magnetic tape, silver compact discs, weightless MP3s, and quiet streaming clouds, changed the vessel. None of them ever changed the longing inside the vessel. Whether a song is etched into spinning plastic by a sapphire needle or whispered directly from a glowing cloud server into tired headphones at two in the morning, it arrives to perform the exact same ancient kindness. It slows a racing pulse. It gives shape to an unnamed ache. It turns an empty room into good company. The container always grows old and fades back into museum glass; the quiet human need to sing never ages a single day or loses its warm glow inside the chest.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "THE QUIET TRUTH",
+          "lines": [
+            {
+              "text": "Every century invented",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "text": "a brand-new vessel.",
+              "accentWord": "vessel.",
+              "size": "hero",
+              "tone": "ink",
+              "beatId": "b2"
+            },
+            {
+              "text": "Not one ever changed",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b3"
+            },
+            {
+              "text": "the human need to sing.",
+              "accentWord": "sing.",
+              "size": "hero",
+              "tone": "accent",
+              "beatId": "b4"
+            }
+          ],
+          "footerNote": "Bone, parchment, wax, vinyl, tape, light, cloud — one unbroken river",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "forty thousand years",
+              "atSec": 3,
+              "label": "Long Horizon",
+              "sublabel": "Tools evolve across millennia"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "changed the vessel",
+              "atSec": 26,
+              "label": "Temporary Vessels",
+              "sublabel": "Formats rise, peak, and retire"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "exact same ancient",
+              "atSec": 45,
+              "label": "Unchanged Kindness",
+              "sublabel": "Comfort, rhythm, and companionship"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "never ages a",
+              "atSec": 66,
+              "label": "Timeless Human Need",
+              "sublabel": "Every song answers the dark"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch20_s08",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "none",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Smile gently at how brief each prized music container actually turned out to be when set beside the song itself. Wax cylinders enjoyed roughly twenty-five proud years inside Victorian parlors before shellac platters quietly pushed them aside. Shellac seventy-eight records reigned for nearly half a century, warming dance halls through depression and war. Vinyl long-playing albums held center stage for roughly thirty-five glorious years before sparkling compact discs arrived, claiming about twenty-five dominant seasons of their own. Portable MP3 files flashed brilliantly for barely twelve short years before cloud streaming took the baton. Now set every single one of those fleeting physical containers against an ordinary lullaby or folk tune, breathing softly for thousands of continuous years without needing electricity, firmware updates, or a single factory. Formats are merely autumn leaves passing briefly across the quiet surface of a much deeper, slower, and far older river flowing calmly toward tomorrow beneath every bright passing season.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "comparison_bars",
+          "title": "Approximate Dominant Years of Each Vessel",
+          "accentWord": "Vessel",
+          "subtitle": "Peak commercial era in years before the next format arrived",
+          "bars": [
+            {
+              "label": "MP3 Download Era",
+              "value": 12,
+              "displayValue": "~12 yrs",
+              "tone": "danger",
+              "beatId": "b1"
+            },
+            {
+              "label": "Wax Cylinders",
+              "value": 25,
+              "displayValue": "~25 yrs",
+              "tone": "secondary",
+              "beatId": "b2"
+            },
+            {
+              "label": "Compact Discs (CD)",
+              "value": 25,
+              "displayValue": "~25 yrs",
+              "tone": "accent",
+              "beatId": "b2"
+            },
+            {
+              "label": "Vinyl LPs (First Wave)",
+              "value": 35,
+              "displayValue": "~35 yrs",
+              "tone": "accent",
+              "beatId": "b3"
+            },
+            {
+              "label": "78 RPM Shellac",
+              "value": 48,
+              "displayValue": "~48 yrs",
+              "tone": "success",
+              "beatId": "b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "Wax cylinders enjoyed",
+              "atSec": 12,
+              "label": "Brief Parlors",
+              "sublabel": "Every format feels permanent once"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "Shellac seventy-eight records",
+              "atSec": 21,
+              "label": "Wax & Shellac",
+              "sublabel": "First mechanical capture eras"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "Vinyl long-playing albums",
+              "atSec": 29,
+              "label": "LP & CD Waves",
+              "sublabel": "Decades pass before light takes over"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "merely autumn leaves",
+              "atSec": 65,
+              "label": "The Deeper River",
+              "sublabel": "Melody outlives every container"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch20_s09",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Let us trace the entire shimmering constellation we traveled together, connecting twenty chapters into one peaceful unbroken arc across human time. It began in dark Ice Age caves with vulture-bone flutes, then crossed to glowing mathematical ratios plucked on stretched strings. Medieval monks lifted ink onto parchment staves so melodies could sleep safely inside libraries. Gutenberg's press and Tin Pan Alley carried printed sheet music onto family pianos across oceans. Edison and Berliner trapped sound inside spinning wax and black shellac, while glowing radio valves turned every quiet kitchen into a concert hall. Vinyl albums, multitrack tape, and roaring stadiums made recorded songs feel larger than life. Global cities from Mumbai to Kingston, San Juan, and Seoul wove brand-new rhythmic engines. Finally, silver laser discs, psychoacoustic compression, and algorithmic clouds brought the whole history of song safely home into your quiet room tonight, resting gently right beside your pillow until soft morning light slowly returns.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "The Unbroken Circle of Twenty Chapters",
+          "accentWord": "Circle",
+          "nodes": [
+            {
+              "id": "ancient",
+              "label": "Bone Flute & String",
+              "sublabel": "40,000 BCE – 500 BCE",
+              "x": 260,
+              "y": 240,
+              "shape": "pill",
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "ink",
+              "label": "Neumes & Print",
+              "sublabel": "1000 – 1900",
+              "x": 790,
+              "y": 235,
+              "shape": "box",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "shellac",
+              "label": "Wax, Shellac & Radio",
+              "sublabel": "1877 – 1950",
+              "x": 1310,
+              "y": 240,
+              "shape": "box",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "global",
+              "label": "Tape, Vinyl & Global Pop",
+              "sublabel": "1950 – 1995",
+              "x": 1140,
+              "y": 500,
+              "shape": "box",
+              "revealBeatId": "b4"
+            },
+            {
+              "id": "quiet",
+              "label": "Digital & Quiet Room",
+              "sublabel": "1982 – Tonight",
+              "x": 460,
+              "y": 500,
+              "shape": "circle",
+              "revealBeatId": "b4",
+              "fixBeatId": "b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "ancient",
+              "to": "ink",
+              "label": "notation",
+              "animated": true,
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "e2",
+              "from": "ink",
+              "to": "shellac",
+              "label": "capture",
+              "animated": true,
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "e3",
+              "from": "shellac",
+              "to": "global",
+              "label": "amplify",
+              "animated": true,
+              "revealBeatId": "b4"
+            },
+            {
+              "id": "e4",
+              "from": "global",
+              "to": "quiet",
+              "label": "compress",
+              "animated": true,
+              "revealBeatId": "b4"
+            },
+            {
+              "id": "e5",
+              "from": "quiet",
+              "to": "ancient",
+              "label": "stillness",
+              "status": "success",
+              "animated": true,
+              "revealBeatId": "b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "Ice Age caves",
+              "atSec": 12,
+              "label": "First Breath",
+              "sublabel": "Hollow bone meets harmonic math"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "ink onto parchment",
+              "atSec": 21,
+              "label": "Written Memory",
+              "sublabel": "Songs preserved outside live voice"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "spinning wax and",
+              "atSec": 35,
+              "label": "Captured Sound",
+              "sublabel": "Radio unites distant living rooms"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "whole history of",
+              "atSec": 66,
+              "label": "Full Circle",
+              "sublabel": "Every era rests softly beside you"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch20_s10",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Now there is nothing left to measure, nothing left to analyze, and nothing more you need to remember. Let the dates drift downward like dry snow settling calmly across a dark wooden porch. Let the diagrams gently dissolve back into plain night sky. Notice how your own breath rises and falls in the oldest rhythm that ever existed, soft inhale on the upbeat, unhurried exhale settling gently onto the resting note. You do not need to hurry toward any chorus tonight. The whole vast story of human singing already belongs to you simply by being alive and listening. Every warm chord that ever eased a heavy heart is already resting quietly in the cool night air around this bed, asking nothing from you tonight except gentle stillness, quiet warmth, and an easy, unhurried closing of your tired eyes. Let the last soft note drift peacefully away while your shoulders grow heavy, warm, and completely rested tonight.",
+      "durationInSeconds": 72.6,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "LETTING THE CENTURY REST",
+          "lines": [
+            {
+              "text": "Nothing left to measure.",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "text": "Nothing left to remember.",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b2"
+            },
+            {
+              "text": "Only one slow breath,",
+              "accentWord": "breath,",
+              "size": "hero",
+              "tone": "ink",
+              "beatId": "b3"
+            },
+            {
+              "text": "resting gently on the final chord.",
+              "accentWord": "final",
+              "size": "hero",
+              "tone": "accent",
+              "beatId": "b4"
+            }
+          ],
+          "footerNote": "Set down the story and let quiet take over",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "nothing left to",
+              "atSec": 2,
+              "label": "Release Analysis",
+              "sublabel": "Dates fade peacefully away"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "dark wooden porch",
+              "atSec": 14,
+              "label": "Soft Quiet",
+              "sublabel": "Stillness returns to the room"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "oldest rhythm that",
+              "atSec": 25,
+              "label": "Natural Pulse",
+              "sublabel": "Follow one easy breath at a time"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "gentle stillness, quiet",
+              "atSec": 58,
+              "label": "Rest",
+              "sublabel": "Nothing asked except closing your eyes"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch20_s11",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Outside, a gentle rain touches the dark windowpane in uneven, unhurried syllables, sliding slowly downward toward the wooden sill while high above the drifting clouds, pale stars keep their patient watch. Across the sleeping city, thousands of quiet windows have dimmed one by one into amber shadows. Somewhere beyond the rooftops, a distant train hums low like a cello string stretched softly between two quiet towns. Somewhere else, a soft felt piano repeats two warm notes over and over, waiting patiently for the morning light. Notice how peaceful the dark feels once you stop treating silence as empty. Silence is only the deep velvet cushion that every song rests upon before its first note is born, and where every melody returns once its last whisper fades. Let the room grow soft around you, heavy and calm, safe until dawn. You are home, you are unhurried, and the quiet night holds you gently until the pale morning sky wakes.",
+      "durationInSeconds": 73.5,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "rain_window",
+          "locationTag": "AFTER MIDNIGHT · QUIET WINDOW",
+          "headline": "Silence Is the Velvet Cushion",
+          "accentWord": "Velvet",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "dark windowpane in",
+              "atSec": 3,
+              "label": "Soft Rain",
+              "sublabel": "Unhurried rhythm outside the glass"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "distant train hums",
+              "atSec": 25,
+              "label": "Night Drone",
+              "sublabel": "Low comforting hum across the valley"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "deep velvet cushion",
+              "atSec": 48,
+              "label": "Friendly Silence",
+              "sublabel": "Where every melody sleeps and wakes"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch20_s12",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "So let every single era we visited tonight drift gently past your pillow one final time like lanterns floating across calm black water. First, a hollow bone flute breathing softly inside an ancient cave, beside Pythagorean strings glowing with clean ratios. Then carved hymns, wandering troubadours, medieval parchment staves, and printed parlor sheets carried home through rain. Next, spinning wax cylinders, warm shellac platters, glowing radio crooners, and blue notes drifting from wooden porches. Then vinyl long-players, tape loops, British guitars, smoky soul rooms, booming Bronx turntables, and quiet global engines glowing in Mumbai, Kingston, San Juan, and Seoul. Finally, sparkling silver discs, weightless compressed songs, and quiet streaming rooms lit softly after midnight. Every empire faded away, yet the melody stayed faithfully to keep you warm. Let the last echo settle slowly into peaceful dark. Thank you for listening across forty thousand years of human song. Close your eyes now. Sleep softly, sleep well, good night.",
+      "durationInSeconds": 73.1,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "QUIET GOODNIGHT",
+          "headline": "Sleep Well, Good Night",
+          "accentWord": "Sleep",
+          "subline": "Thank you for drifting through forty thousand years of human song",
+          "timestampTag": "END · FIN"
+        }
+      }
+    }
+  ]
+}

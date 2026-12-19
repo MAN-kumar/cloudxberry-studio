@@ -1,0 +1,968 @@
+{
+  "chapterIndex": 8,
+  "chapterTitle": "Wax, Shellac & The 3-Minute Rule",
+  "scenes": [
+    {
+      "id": "ch08_s01",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Picture a chilly wooden laboratory in Menlo Park, New Jersey, late in the autumn of eighteen seventy-seven. Gas lamps hiss softly above scarred workbenches crowded with copper wire coils, brass gears, and curls of silver shaving. Thomas Edison leans close over a small hand cranked brass drum wrapped snugly in gleaming tinfoil. He turns the handle steadily and speaks four ordinary lines of a nursery rhyme straight into a narrow mouthpiece: Mary had a little lamb. A tiny steel needle trembles down onto the soft foil, carving an invisible ditch of human breath. Then Edison resets the arm, cranks the handle a second time, and stands completely still as the workshop falls dead silent. Out from the cold metal leaps his own familiar voice, scratchy, ghostly, and unmistakably alive. For the first time in all human history, sound refused to vanish into thin air. A fleeting spoken moment could now be lifted out of silence and held gently inside the palm of a human hand, ready to speak again whenever the brass crank turned.",
+      "durationInSeconds": 80.9,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "CHAPTER 08 · 1877 – 1925",
+          "headline": "Wax, Shellac & The 3-Minute Rule",
+          "accentWord": "3-Minute Rule",
+          "subline": "How Edison's foil cylinder and Berliner's ten-inch platter shaped the length of modern songs",
+          "timestampTag": "MENLO PARK · 1877"
+        }
+      }
+    },
+    {
+      "id": "ch08_s02",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Pause a quiet moment to feel how uncanny that discovery struck nineteenth century nerves. Every generation before eighteen seventy-seven understood sound as a purely living ghost: when a singer closed her lips, that exact performance vanished forever, surviving only as fragile memory inside the listener's head. Even sheet music remained merely a silent recipe, never the meal itself. Edison's early talking machine tore a tiny doorway straight through time. Within a decade, fragile tinfoil gave way to smoother hollow tubes coated in brown wax, turning novelty into something parlor audiences paid a nickel to hear through rubber ear tubes inside bright arcades. Amazingly, Edison himself barely guessed music would dominate his invention; he imagined dictating business letters, preserving grandparents' bedtime stories, and teaching spelling aloud. Yet listeners crowding around wooden cabinets cared far less about office memos than hearing a lively brass march or a trembling tenor song replay cleanly on command whenever they wished, filling quiet wooden parlors with distant voices.",
+      "durationInSeconds": 75.4,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "warm_desk",
+          "locationTag": "PARLORS & ARCADES · 1880S",
+          "headline": "Capturing Sound Out of Vanishing Air",
+          "accentWord": "Vanishing Air",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "purely living ghost",
+              "atSec": 10.6,
+              "label": "Before Recording",
+              "sublabel": "Every performance dissolved the instant the last note faded",
+              "status": "neutral"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "smoother hollow tubes",
+              "atSec": 35.5,
+              "label": "Brown Wax Cylinders",
+              "sublabel": "Early machines moved from lab curiosities to nickel arcades",
+              "status": "accent"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "dictating business letters",
+              "atSec": 52.5,
+              "label": "The Surprise Winner",
+              "sublabel": "Edison expected office dictation; audiences wanted songs",
+              "status": "success"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "replay cleanly on",
+              "atSec": 68.2,
+              "label": "On-Demand Performance",
+              "sublabel": "Listeners no longer waited for a musician in the room",
+              "status": "accent"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch08_s03",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Almost immediately, two rival physical geometries collided over how recorded music ought to live inside our homes. Edison clung proudly to his spinning wax cylinder, where the needle vibrated up and down like a tiny boat riding vertical hills and valleys. Cylinders sounded pleasantly even from start to finish, yet they were bulky to stack inside wooden cupboards and frustratingly awkward to copy quickly. In Washington during eighteen eighty-seven, a quiet German born inventor named Emile Berliner offered a sleeker alternative: the flat round disc played on a gramophone. Instead of digging vertically downward, Berliner's stylus swayed side to side horizontally inside a continuous spiral trench. That single geometric twist unlocked industrial magic. A flat metal master stamper could smash heated biscuits of dark shellac like hot waffles, stamping identical copies in mere seconds and stacking fifty treasured songs effortlessly inside a single thin wooden bookshelf drawer, turning bulky novelty tubes into compact everyday treasures.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "Two Rival Formats: Cylinder vs. Flat Disc",
+          "accentWord": "Flat Disc",
+          "nodes": [
+            {
+              "id": "cyl",
+              "label": "Edison Cylinder",
+              "sublabel": "Vertical hill-and-dale groove",
+              "x": 300,
+              "y": 290,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b1",
+              "dangerBeatId": "b2"
+            },
+            {
+              "id": "bottleneck",
+              "label": "Storage & Molding",
+              "sublabel": "Bulky tubes, slower copies",
+              "x": 800,
+              "y": 290,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "b2",
+              "dangerBeatId": "b2"
+            },
+            {
+              "id": "disc",
+              "label": "Berliner Flat Disc",
+              "sublabel": "Lateral side-to-side spiral",
+              "x": 300,
+              "y": 510,
+              "shape": "box",
+              "initialState": "active",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "stamp",
+              "label": "Metal Stamper",
+              "sublabel": "Presses flat shellac fast",
+              "x": 800,
+              "y": 510,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b4"
+            },
+            {
+              "id": "shelf",
+              "label": "Living Room Shelf",
+              "sublabel": "50 discs fit one drawer",
+              "x": 1290,
+              "y": 400,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b4",
+              "fixBeatId": "b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "cyl",
+              "to": "bottleneck",
+              "label": "hard to stack",
+              "animated": true,
+              "revealBeatId": "b2",
+              "status": "danger"
+            },
+            {
+              "id": "e2",
+              "from": "disc",
+              "to": "stamp",
+              "label": "single master",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "active"
+            },
+            {
+              "id": "e3",
+              "from": "stamp",
+              "to": "shelf",
+              "label": "mass copies",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "success"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "wax cylinder",
+              "atSec": 10.6,
+              "label": "Vertical Recording",
+              "focusNodeId": "cyl",
+              "status": "neutral"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "bulky to stack",
+              "atSec": 24,
+              "label": "Physical Bottleneck",
+              "focusNodeId": "bottleneck",
+              "status": "danger"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "Emile Berliner",
+              "atSec": 34.6,
+              "label": "Lateral Flat Disc",
+              "focusNodeId": "disc",
+              "status": "accent"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "metal master stamper",
+              "atSec": 53,
+              "label": "Waffle-Iron Scaling",
+              "focusNodeId": "shelf",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch08_s04",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "none",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Once factories began stamping flat shellac discs instead of pouring brittle wax tubes, economics quietly crowned the winner long before sound fidelity alone could decide. Early cylinder studios had once hired exhausted singers to repeat the exact same song dozens of times in a single sweaty afternoon, recording onto banks of spinning horns simultaneously just to produce a modest shelf of stock. Even after gold molding improved cylinder duplication around nineteen oh two, flat shellac pressing ran circles around it in cost, durability, and shipping weight. Made from natural resin secreted by tiny lac beetles in India, blended with fine slate powder and lampblack, a single pressed biscuit cooled stiff in seconds inside a hydraulic clamp. Wooden crates bound for rural general stores could carry far more flat discs than round fragile cylinders. Just as Renaissance printing once favored flat rag paper over rolled parchment scrolls, recorded music calmly chose flat spinning space to conquer every parlor, shipping music lightly across oceans and dusty rails.",
+      "durationInSeconds": 76.7,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "comparison_bars",
+          "title": "Why Flat Shellac Beat the Wax Cylinder",
+          "accentWord": "Flat Shellac",
+          "subtitle": "Relative practical efficiency across manufacturing, shipping, and home shelf storage",
+          "bars": [
+            {
+              "label": "Multi-Horn Live Cylinder Takes (1890s)",
+              "value": 12,
+              "displayValue": "Dozens / session",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "label": "Gold-Molded Wax Cylinders (1902)",
+              "value": 46,
+              "displayValue": "Faster, still bulky",
+              "tone": "secondary",
+              "beatId": "b2"
+            },
+            {
+              "label": "Hydraulic-Pressed Flat Shellac Discs (1905)",
+              "value": 94,
+              "displayValue": "Thousands / master",
+              "tone": "success",
+              "beatId": "b3"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "banks of spinning",
+              "atSec": 22.6,
+              "label": "Exhausting Repeat Takes"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "gold molding",
+              "atSec": 29.5,
+              "label": "Cylinders Improved"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "hydraulic clamp",
+              "atSec": 52.5,
+              "label": "Flat Discs Won Logistics"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch08_s05",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.02
+      },
+      "narration": "Here sits the quiet physical secret that reshaped popular music for over a century, hidden right inside the spinning black platter itself. Around the turn of the century, the Victor Talking Machine Company settled on a sturdy household standard: a ten-inch shellac disc spinning briskly at seventy-eight revolutions per minute. Watch the outer rim as the heavy steel needle drops gently down into the lead-in groove. Because the groove had to be cut wide and sturdy enough to carry a hefty unamplified tonearm without crumbling, you could only fit so many spiral loops between the outer edge and the printed paper center label. As the platter spins faithfully beneath that drifting needle, you can literally watch time running out in real inches of black resin. One crisp side of a ten-inch disc held roughly three glorious minutes of music, and then the inner run-out circle clicked softly into gentle evening silence, leaving listeners eager to flip the disc or wind the cabinet spring again.",
+      "durationInSeconds": 76.3,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "VinylThreeMinuteTimer",
+          "props": {
+            "title": "How a Ten-Inch Platter Invented the Three-Minute Song",
+            "rpm": 78,
+            "diameterInch": 10,
+            "maxMinutes": "3:00",
+            "labelText": "10\" SHELLAC"
+          },
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "seventy-eight revolutions",
+              "atSec": 21.2,
+              "label": "Outer Rim Starts Fast",
+              "sublabel": "78 RPM kept pitch bright and consistent under heavy steel needles"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "wide and sturdy",
+              "atSec": 33.6,
+              "label": "Wide Coarse Grooves",
+              "sublabel": "Heavy unamplified tonearms needed thick walls to survive playback"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "three glorious minutes",
+              "atSec": 61.8,
+              "label": "The 3-Minute Hard Wall",
+              "sublabel": "Label radius ended the song before it could overstay its side"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch08_s06",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "none",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "We can even trace that famous three minute ceiling on the back of an envelope using nothing more than plain division. A standard ten-inch disc measures five inches from the dead center spindle to the outer edge. Subtract roughly half an inch for the smooth lead-in rim and nearly two inches claimed by the center paper label and inner run-out zone, leaving only about two and a half radial inches of playable sound. Because acoustic shellac grooves required wide walls to withstand a heavy steel stylus, cutting engineers typically spaced around ninety to one hundred grooves inside each inch of radius. Two and a half inches multiplied by ninety-five grooves equals roughly two hundred thirty-seven full revolutions of the platter. Divide those two hundred thirty-seven spins by seventy-eight revolutions every single minute, and you land almost straight on three point zero four minutes. Simple geometry quietly wrote the enduring pop song clock, one careful spiral groove at a time across black resin.",
+      "durationInSeconds": 75.4,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "worked_math",
+          "title": "Groove Density Math: The 10-Inch 78 RPM Disc",
+          "accentWord": "Groove Density",
+          "subtitle": "Why physical radius and groove spacing locked a single side right around three minutes",
+          "mathSteps": [
+            {
+              "expression": "5.0 in radius − 0.5 in rim − 2.0 in label",
+              "result": "2.5 in",
+              "note": "Playable radial band between outer edge and center paper label",
+              "beatId": "b1"
+            },
+            {
+              "expression": "2.5 in × ~95 grooves per inch",
+              "result": "237.5 loops",
+              "note": "Coarse groove pitch needed for heavy steel needles on shellac",
+              "beatId": "b2"
+            },
+            {
+              "expression": "237.5 revolutions ÷ 78 RPM",
+              "result": "~3.04 min",
+              "note": "Hard physical ceiling before the stylus reached the center click",
+              "beatId": "b3"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "two and a half radial",
+              "atSec": 29.5,
+              "label": "Usable Surface Band"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "ninety-five grooves",
+              "atSec": 49.8,
+              "label": "Total Spiral Turns"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "seventy-eight revolutions",
+              "atSec": 58.5,
+              "label": "3 Minutes Flat"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch08_s07",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Step briefly inside a sweltering acoustic recording studio around nineteen twelve to witness how raw human sweat fed that spinning wax. There were no glowing condenser microphones, no electric mixing consoles, and certainly no second chances once the wax master began turning. Sound energy had to physically push a thin mica diaphragm using air pressure alone. Singers therefore stood practically nose first inside the wide bell of a giant wooden or brass funnel poking straight through a felt curtain. Violinists swapped soft bows for bizarre Stroh violins bolted to little metal horns aimed directly at the hole. Meanwhile, booming tubas and drummers got banished to the far back wall so their giant bass waves would not bounce the cutting needle clean off the soft warm disc. One whispered cough, one stumbled lyric, or one lingering final chord drifting past three minutes meant melting the entire warm wax master and starting all over again under scorching lamps while exhausted musicians wiped foreheads with damp cotton handkerchiefs.",
+      "durationInSeconds": 76.7,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "dark_aisle",
+          "locationTag": "ACOUSTIC RECORDING ROOM · 1910S",
+          "headline": "Singing Headfirst Into a Giant Brass Horn",
+          "accentWord": "Brass Horn",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "air pressure alone",
+              "atSec": 24.4,
+              "label": "Zero Electricity",
+              "sublabel": "Human lungs literally carved the wax groove directly",
+              "status": "accent"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "Stroh violins",
+              "atSec": 39.2,
+              "label": "Horn-Mounted Strings",
+              "sublabel": "Quiet instruments needed directional metal bells to register",
+              "status": "neutral"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "far back wall",
+              "atSec": 48.8,
+              "label": "Mixing by Footsteps",
+              "sublabel": "Volume balance meant physically walking closer or farther away",
+              "status": "accent"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "starting all over",
+              "atSec": 68.7,
+              "label": "One Unforgiving Take",
+              "sublabel": "Past 3 minutes meant melting the wax and cutting again",
+              "status": "danger"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch08_s08",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Think quietly about what happens to human storytelling whenever an engineer taps a pocket watch beside a spinning wax slab. Long wandering folk ballads with twelve mournful stanzas suddenly had to choose their sharpest three verses and leave the rest silently on the floor. Jazz orchestras that ordinarily stretched happily across twenty swinging minutes inside smoky dance halls trimmed their glorious improvisations down to tight dazzling thirty-two bar flashes. Slow sweeping introductions vanished, because wasting twenty precious seconds before the singer opened her mouth meant starving the final chorus. Even classical stars who wished to preserve grand opera arias were forced either to speed up their tempos slightly or split one continuous drama awkwardly across two flip sides. The ten-inch disc never asked musicians what felt natural. Like a ruthless quiet editor holding a crimson pencil, ten-inch shellac taught every genre on earth how to bloom cleanly inside one hundred eighty crisp seconds, rewarding unforgettable hooks while gently pruning anything that wandered too long.",
+      "durationInSeconds": 76.3,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "THE FORMAT SHAPES THE ART",
+          "lines": [
+            {
+              "text": "Twelve folk verses shrank to three.",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "text": "Long jazz jams became bright bursts.",
+              "accentWord": "bright bursts",
+              "size": "large",
+              "tone": "ink",
+              "beatId": "b2"
+            },
+            {
+              "text": "Shellac edited music to 180 seconds.",
+              "accentWord": "180 seconds",
+              "size": "hero",
+              "tone": "accent",
+              "beatId": "b3"
+            }
+          ],
+          "footerNote": "A physical radius became the invisible metronome behind a century of songwriting.",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "sharpest three verses",
+              "atSec": 15.2,
+              "label": "Folk Compressed"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "dazzling thirty-two bar",
+              "atSec": 30,
+              "label": "Jazz Tightened"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "ruthless quiet editor",
+              "atSec": 59.4,
+              "label": "The 180-Second Standard"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch08_s09",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Step back and watch the astonishing chain that replaced Petrucci's wooden printing press four centuries later. Everything begins with one live afternoon performance sung eagerly toward the mouth of an acoustic brass horn. Air vibrations nudge a delicate cutting stylus straight into a thick soft wax master disc cooled flat on a heavy stone slab. Inside an electroplating tank overnight, copper coats that delicate groove to form a rugged negative metal stamper. Next, factory presses clamp hot doughy biscuits of dark shellac beneath the stamper, hardening identical copies within seconds. Crated records roll out by freight train toward furniture shops and department stores everywhere. Finally, inside a quiet family parlor after supper, someone winds a spring crank beside a polished oak Victrola, lowers a fresh steel needle, and resurrects that exact rainy Tuesday afternoon note for note, sigh for sigh, across thousands of distant quiet living rooms long after the studio lamps went dark and the singers packed their coats into the autumn wind.",
+      "durationInSeconds": 76.3,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "The New Acoustic Recording Chain",
+          "accentWord": "Recording Chain",
+          "nodes": [
+            {
+              "id": "live",
+              "label": "Live Take & Horn",
+              "sublabel": "Air pressure drives stylus",
+              "x": 240,
+              "y": 400,
+              "shape": "box",
+              "initialState": "active",
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "wax",
+              "label": "Wax Master",
+              "sublabel": "Soft one-shot groove",
+              "x": 520,
+              "y": 280,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "stamper",
+              "label": "Metal Stamper",
+              "sublabel": "Electroplated copper negative",
+              "x": 800,
+              "y": 510,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "biscuit",
+              "label": "Shellac Biscuits",
+              "sublabel": "Hot-pressed identical discs",
+              "x": 1090,
+              "y": 280,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b4"
+            },
+            {
+              "id": "victrola",
+              "label": "Home Victrola",
+              "sublabel": "Tuesday resurrected at dusk",
+              "x": 1350,
+              "y": 460,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b4",
+              "fixBeatId": "b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "live",
+              "to": "wax",
+              "label": "cut groove",
+              "animated": true,
+              "revealBeatId": "b2",
+              "status": "active"
+            },
+            {
+              "id": "e2",
+              "from": "wax",
+              "to": "stamper",
+              "label": "copper bath",
+              "animated": true,
+              "revealBeatId": "b3",
+              "status": "active"
+            },
+            {
+              "id": "e3",
+              "from": "stamper",
+              "to": "biscuit",
+              "label": "steam press",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "active"
+            },
+            {
+              "id": "e4",
+              "from": "biscuit",
+              "to": "victrola",
+              "label": "freight train",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "success"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "live afternoon performance",
+              "atSec": 9.2,
+              "label": "Sound Enters the Horn",
+              "focusNodeId": "live",
+              "status": "accent"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "wax master disc",
+              "atSec": 20.7,
+              "label": "Frozen Moment",
+              "focusNodeId": "wax",
+              "status": "neutral"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "electroplating tank",
+              "atSec": 26.3,
+              "label": "Negative Mold",
+              "focusNodeId": "stamper",
+              "status": "accent"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "polished oak Victrola",
+              "atSec": 54.8,
+              "label": "Time Travel in Parlors",
+              "focusNodeId": "victrola",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch08_s10",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "rain",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Even the emotional warmth people still associate with antique records grew directly out of subtle imperfections spinning beneath a rainy window. As a flat disc turns steadily at seventy-eight revolutions per minute, the outer rim races swiftly past the needle tip, packing wide bright sound waves with sparkling clarity. Closer toward the paper label, the circle shrinks dramatically, forcing the exact same second of music into half as much physical space. That geometric squeeze created inner groove distortion, softening crisp high consonants and lending the closing measures a slightly hushed, dusty halo. Meanwhile, listeners dutifully swapped soft steel needles every single play, because a worn point literally shaved away tiny ribbons of brittle shellac. Engineers discovered that loud shimmering cymbals sounded jagged, while smooth resonant tenors, warm cellos, and tender parlor ballads traveled through narrow grooves like pure dark velvet, quietly deciding which human voices became early global superstars cherished beside glowing parlor lamps across continents.",
+      "durationInSeconds": 72.6,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "rain_window",
+          "locationTag": "PHYSICS OF THE NEEDLE · 1900 – 1925",
+          "headline": "Why Antique Records Sounded Like Warm Velvet",
+          "accentWord": "Warm Velvet",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "outer rim races",
+              "atSec": 15.2,
+              "label": "Fast Outer Groove",
+              "sublabel": "Wide linear speed captured brighter detail at the start",
+              "status": "accent"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "inner groove distortion",
+              "atSec": 34.6,
+              "label": "Inner Circle Squeeze",
+              "sublabel": "Tighter turns softened high tones near the center label",
+              "status": "danger"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "soft steel needles",
+              "atSec": 44.2,
+              "label": "Change After Every Play",
+              "sublabel": "Blunt tips physically carved fragile shellac walls away",
+              "status": "neutral"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "early global superstars",
+              "atSec": 67.3,
+              "label": "Voices Built for Wax",
+              "sublabel": "Smooth tenors like Enrico Caruso became recording icons",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch08_s11",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Here is the most haunting part of the entire story: the three minute rule stubbornly outlived the very plastic disc that invented it. In nineteen twenty-five, electric microphones finally rescued musicians from leaning headfirst into giant brass horns, unlocking intimate whispered crooning right beside the ribbon. In nineteen forty-eight, Columbia unveiled fine microgroove vinyl long-playing albums capable of stretching smoothly past twenty-two glorious minutes per side without stopping. Decades later came magnetic cassettes, laser compact discs, and bottomless digital servers holding oceans of music with zero physical edge whatsoever. Yet pop singles, radio playlists, and even modern streaming hits still orbit magically near three minutes. Human habit proved far heavier than hardware physics. We inherited our comfortable breathing rhythm for a single song directly from a humble ten-inch shellac platter designed before most automobiles even carried a wooden steering wheel or glass headlights, reminding us how quietly physical limits shape lasting art long after machines disappear.",
+      "durationInSeconds": 72.6,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "THE GHOST OF THE 78 RPM CLOCK",
+          "lines": [
+            {
+              "text": "1925: Microphones freed the studio.",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "text": "1948: Vinyl LPs broke the 3-minute wall.",
+              "accentWord": "broke the 3-minute wall",
+              "size": "large",
+              "tone": "ink",
+              "beatId": "b2"
+            },
+            {
+              "text": "Yet our ears still keep shellac time.",
+              "accentWord": "shellac time",
+              "size": "hero",
+              "tone": "accent",
+              "beatId": "b3"
+            }
+          ],
+          "footerNote": "Physical constraints vanish quickly; the habits they teach last generations.",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "electric microphones",
+              "atSec": 12,
+              "label": "Intimate Crooning Arrives"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "microgroove vinyl",
+              "atSec": 24,
+              "label": "22-Minute Sides Unlocked"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "far heavier than",
+              "atSec": 49.8,
+              "label": "Habit Outlives Hardware"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch08_s12",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "So look out across the quiet midnight rooftops as the first half of our long journey settles calmly into stillness. In four chapters, we have watched human songs pass from guarded monastery calfskin to Venetian printed rag paper, from Bach's glowing candlelit clockwork to Schubert's aching spinning wheel, from Manhattan brownstone pianos humming thirty-two bar bridges to spinning ten-inch platters of warm black shellac. Notice how every physical vessel left its permanent fingerprint inside our musical memory. Paper gave us permanence; equal temperament gave us wandering keys; the parlor piano gave us singable hooks; and the seventy-eight RPM disc carved the timeless three minute clock. Already, just beyond the dark horizon of nineteen twenty, invisible electric waves are waiting patiently to lift that frozen wax straight off the needle and carry living songs quietly through the open night sky, reaching millions of softly glowing bedroom windows all at once, carrying calm melodies directly into the sleeping dark.",
+      "durationInSeconds": 73.1,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "night_rooftop",
+          "locationTag": "CHAPTER 08 · REFLECTION",
+          "headline": "From Frozen Shellac to the Open Night Sky",
+          "accentWord": "Open Night Sky",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "Venetian printed rag",
+              "atSec": 15.7,
+              "label": "Four Centuries of Vessels",
+              "sublabel": "Paper, keyboards, parlors, and spinning black resin",
+              "status": "neutral"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "permanent fingerprint",
+              "atSec": 32.7,
+              "label": "Tools Shape Imagination",
+              "sublabel": "Every medium quietly taught songwriters a new grammar",
+              "status": "accent"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "three minute clock",
+              "atSec": 47,
+              "label": "The Lasting Frame",
+              "sublabel": "78 RPM shellac defined the modern pop duration",
+              "status": "success"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "invisible electric waves",
+              "atSec": 52.5,
+              "label": "Next: Radio & Electric Sound",
+              "sublabel": "Songs leap off the platter straight into the midnight air",
+              "status": "accent"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

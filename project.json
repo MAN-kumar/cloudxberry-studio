@@ -2,7 +2,7 @@
   "name": "cloudxberry-studio-v2",
   "compositionId": "ExplainerVideo",
   "entryPoint": "src/index.ts",
-  "activeEpisode": "episodes/demo-three-modes",
+  "activeEpisode": "episodes/history-of-songs-5hr",
   "blueprintPath": "src/data/blueprint.json",
   "outputDir": "out",
   "rawVideoPath": "out/raw_video.mp4",

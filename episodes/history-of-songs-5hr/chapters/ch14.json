@@ -1,0 +1,999 @@
+{
+  "chapterIndex": 14,
+  "chapterTitle": "Soul, Funk & The Gravity of the Groove",
+  "scenes": [
+    {
+      "id": "ch14_s01",
+      "moodOverride": {
+        "canvas": "#080D14",
+        "surface": "#101A26",
+        "surfaceBorder": "#20334A",
+        "ink": "#E2EBF2",
+        "muted": "#859DB0",
+        "accent": "#6EC6D9",
+        "secondary": "#9BA8E8",
+        "danger": "#EB9494",
+        "success": "#7FD4B0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Step inside a small wooden church in the American South on a humid Sunday morning around nineteen fifty-four. Sunlight slips quietly through tall amber panes and settles across varnished oak pews. Before a single lyric is sung, you hear the low hum of a Hammond organ breathing warm air through spinning wooden baffles, and beneath it the slow, comforting creak of floorboards shifting in unison. A soloist lifts her chin slightly, waits half a beat longer than the printed sheet music suggests, and bends a simple single word upward until the entire room leans forward in stillness. That tender conversation between one searching voice and a room full of answering breaths carried generations through sorrow and hope. Soon, those same vocal prayers stepped out onto neighborhood streets, through glowing jukeboxes and late-night studio doors, carrying raw gospel fire straight into secular radio. This is where songs stopped explaining feelings and began carrying them inside rhythm.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "CHAPTER FOURTEEN · 1955 – 1978",
+          "headline": "Soul, Funk & The Gravity of the Groove",
+          "accentWord": "Groove",
+          "subline": "From Sunday gospel breath to the unshakable pull of beat one",
+          "timestampTag": "ERA IV · RHYTHMIC EMBODIMENT"
+        }
+      }
+    },
+    {
+      "id": "ch14_s02",
+      "moodOverride": {
+        "canvas": "#080D14",
+        "surface": "#101A26",
+        "surfaceBorder": "#20334A",
+        "ink": "#E2EBF2",
+        "muted": "#859DB0",
+        "accent": "#6EC6D9",
+        "secondary": "#9BA8E8",
+        "danger": "#EB9494",
+        "success": "#7FD4B0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Crossing the bridge between sacred sanctuaries and Saturday night dance halls took both courage and deep musical tenderness. In nineteen fifty-four, Ray Charles took the bright gospel jubilee hymn It Must Be Jesus, kept its jubilant call-and-response pulse intact, and gently swapped the lyrics into a tender love confession called I Got a Woman. Some listeners gasped at blending Sunday devotion with everyday romance, yet millions more felt an immediate shock of recognition. Three years later, Sam Cooke left behind his gleaming fame with the gospel quartet the Soul Stirrers to step into pop recording studios. Cooke sang with effortless silk, letting each syllable float gently behind the beat like warm honey drifting off a wooden spoon. He proved that secular songs did not need to hide the vulnerability learned in choir lofts. By inviting the whole heart into the microphone, Ray Charles and Sam Cooke quietly invented the language of modern soul and changed American singing forever.",
+      "durationInSeconds": 73.5,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "warm_desk",
+          "locationTag": "ATLANTA & LOS ANGELES · 1954–1957",
+          "headline": "Bridging Sunday Sanctuary and Saturday Night",
+          "accentWord": "Bridging",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "jubilant call-and-response",
+              "atSec": 16.4,
+              "label": "Gospel Harmony Meets Pop",
+              "sublabel": "Ray Charles kept church phrasing and changed the story"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "shock of recognition",
+              "atSec": 32.6,
+              "label": "Shared Emotional Grammar",
+              "sublabel": "Audiences recognized the honesty instantly"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "warm honey drifting",
+              "atSec": 51,
+              "label": "Sam Cooke’s Phrasing",
+              "sublabel": "Effortless glides carried deep longing without shouting",
+              "status": "accent"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "language of modern",
+              "atSec": 69,
+              "label": "Birth of Soul Music",
+              "sublabel": "Sacred vocal conviction entered everyday songs"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch14_s03",
+      "moodOverride": {
+        "canvas": "#080D14",
+        "surface": "#101A26",
+        "surfaceBorder": "#20334A",
+        "ink": "#E2EBF2",
+        "muted": "#859DB0",
+        "accent": "#6EC6D9",
+        "secondary": "#9BA8E8",
+        "danger": "#EB9494",
+        "success": "#7FD4B0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "grid_dots",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Pause and trace the great branching river feeding soul and funk across more than a century of listening. Every branch carries memory from earlier rooms. Deep at the roots lie African polyrhythms, work songs, and spirituals shaped around call and response, where one leader calls into the air and a community catches the line together. Out of those shared circles grew the aching blue notes of rural blues and the ecstatic rising harmonies of gospel quartets. When electric amplifiers arrived in the nineteen forties, rhythm and blues fused gospel passion with swinging urban horns and sturdy backbeats. From that rich confluence, two twin currents opened during the nineteen sixties. Soul placed the human voice directly at the center of confession, while funk peeled away ornamental chords to elevate interlocking rhythm into its own dazzling architecture. Nothing appeared out of thin air. Every shimmering horn stab remembered a field song hummed decades earlier under open skies.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "GenreFamilyTreeCanvas",
+          "props": {
+            "title": "From Polyrhythm and Gospel to Soul and Funk",
+            "nodes": [
+              {
+                "id": "poly",
+                "label": "Work Songs & Polyrhythm",
+                "era": "1700s–1800s",
+                "x": 145,
+                "y": 240,
+                "stage": 0
+              },
+              {
+                "id": "spirit",
+                "label": "Spirituals & Gospel",
+                "era": "1870s–1930s",
+                "x": 405,
+                "y": 145,
+                "stage": 1
+              },
+              {
+                "id": "blues",
+                "label": "Delta & Urban Blues",
+                "era": "1890s–1930s",
+                "x": 405,
+                "y": 335,
+                "stage": 1
+              },
+              {
+                "id": "rnb",
+                "label": "Electric R&B",
+                "era": "1940s–1950s",
+                "x": 675,
+                "y": 240,
+                "stage": 2
+              },
+              {
+                "id": "soul",
+                "label": "Southern & Sweet Soul",
+                "era": "1960s",
+                "x": 935,
+                "y": 150,
+                "stage": 3
+              },
+              {
+                "id": "motown",
+                "label": "Motown Pop-Soul",
+                "era": "1960s",
+                "x": 935,
+                "y": 330,
+                "stage": 3
+              },
+              {
+                "id": "funk",
+                "label": "Funk & The One",
+                "era": "1965–1975",
+                "x": 1140,
+                "y": 240,
+                "stage": 4
+              }
+            ],
+            "edges": [
+              {
+                "from": "poly",
+                "to": "spirit",
+                "stage": 1
+              },
+              {
+                "from": "poly",
+                "to": "blues",
+                "stage": 1
+              },
+              {
+                "from": "spirit",
+                "to": "rnb",
+                "stage": 2
+              },
+              {
+                "from": "blues",
+                "to": "rnb",
+                "stage": 2
+              },
+              {
+                "from": "rnb",
+                "to": "soul",
+                "stage": 3
+              },
+              {
+                "from": "rnb",
+                "to": "motown",
+                "stage": 3
+              },
+              {
+                "from": "soul",
+                "to": "funk",
+                "stage": 4
+              },
+              {
+                "from": "motown",
+                "to": "funk",
+                "stage": 4
+              }
+            ]
+          },
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "call and response",
+              "atSec": 17.8,
+              "label": "Community Foundations",
+              "sublabel": "Polyrhythms and shared singing built living pulse"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "aching blue notes",
+              "atSec": 28.9,
+              "label": "Blues & Gospel Roots",
+              "sublabel": "Bent pitches joined ecstatic Sunday harmony"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "rhythm and blues",
+              "atSec": 39,
+              "label": "Electric R&B Confluence",
+              "sublabel": "Amplified guitars and horn sections locked the backbeat"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "Soul placed the",
+              "atSec": 50.5,
+              "label": "Twin Sixties Currents",
+              "sublabel": "Soul elevated voice; Motown polished pop craft"
+            },
+            {
+              "id": "b5",
+              "triggerPhrase": "interlocking rhythm",
+              "atSec": 59.3,
+              "label": "Funk Arrives",
+              "sublabel": "Percussive bass and horns became the song itself",
+              "status": "accent"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch14_s04",
+      "moodOverride": {
+        "canvas": "#080D14",
+        "surface": "#101A26",
+        "surfaceBorder": "#20334A",
+        "ink": "#E2EBF2",
+        "muted": "#859DB0",
+        "accent": "#6EC6D9",
+        "secondary": "#9BA8E8",
+        "danger": "#EB9494",
+        "success": "#7FD4B0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "If one human voice revealed the full majesty of soul, it belonged to Aretha Franklin. Daughter of a celebrated Detroit minister, Aretha grew up hearing piano chords echo through living rooms where giants of gospel gathered around dinner tables. When she traveled south to Muscle Shoals and later stepped into New York studios with producer Jerry Wexler, something unforgettable unfolded around her upright piano. She did not merely sing lyrics printed on paper. She inhabited every vowel until a tiny syllable widened like sunlight filling a quiet courtyard. Listen to her turn Otis Redding's Respect inside out in nineteen sixty-seven. With the simple addition of spelled letters and a soaring call-and-response bridge sung beside her sisters, a plea from a tired husband transformed into an anthem of dignity and personal authority. Aretha proved that phrasing, timing, and sheer honesty of breath could rewrite the meaning of an entire song and lift a whole generation upward.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "ARETHA FRANKLIN · 1967",
+          "lines": [
+            {
+              "text": "The notes on the page stay identical.",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "text": "One fearless breath bends the vowel.",
+              "size": "large",
+              "tone": "ink",
+              "beatId": "b2"
+            },
+            {
+              "text": "And a song becomes conviction.",
+              "accentWord": "conviction",
+              "size": "hero",
+              "tone": "accent",
+              "beatId": "b3"
+            }
+          ],
+          "footerNote": "Respect transformed a simple plea into an anthem of dignity through phrasing alone.",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "giants of gospel",
+              "atSec": 15,
+              "label": "Detroit Choir Roots",
+              "sublabel": "Piano touch and phrasing shaped from childhood"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "tiny syllable widened",
+              "atSec": 36.7,
+              "label": "The Weight of a Vowel",
+              "sublabel": "Micro-timing carries more truth than volume"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "anthem of dignity",
+              "atSec": 57.9,
+              "label": "Rewriting Through Voice",
+              "sublabel": "Vocal arrangement redefined the entire lyric",
+              "status": "accent"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch14_s05",
+      "moodOverride": {
+        "canvas": "#080D14",
+        "surface": "#101A26",
+        "surfaceBorder": "#20334A",
+        "ink": "#E2EBF2",
+        "muted": "#859DB0",
+        "accent": "#6EC6D9",
+        "secondary": "#9BA8E8",
+        "danger": "#EB9494",
+        "success": "#7FD4B0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Travel down McLemore Avenue in Memphis, Tennessee, and you arrive at a converted neighborhood movie theater bearing a glowing marquee painted with a single bright word: Stax. Because the wooden floor still sloped gently downward toward where the silver screen once hung, sound bounced through that long room with a warm, dry honesty you could practically touch. Inside sat Booker T. and the M.G.'s, an integrated quartet who played together with telepathic calm. Al Jackson Jr. hit his snare drum slightly behind the exact center of the beat, leaving generous pockets of quiet air between every stroke. Steve Cropper answered with spare, stinging guitar chimes rather than busy chords. Unlike glossy pop factories packed with thirty orchestral strings, Stax trusted emptiness. Every pause allowed the horn section to step forward like golden brass sunlight, framing voices like Otis Redding and Isaac Hayes with breathtaking, unhurried intimacy that felt close enough to whisper right beside your chair.",
+      "durationInSeconds": 72.6,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "dark_aisle",
+          "locationTag": "STAX RECORDS · MEMPHIS, TENNESSEE",
+          "headline": "The Warm Geometry of Empty Space",
+          "accentWord": "Empty Space",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "sloped gently downward",
+              "atSec": 15,
+              "label": "A Slanted Movie Theater",
+              "sublabel": "Unique room acoustics softened bright harshness"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "telepathic calm",
+              "atSec": 33,
+              "label": "Booker T. & The M.G.’s",
+              "sublabel": "Four players listening to air between notes"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "generous pockets of",
+              "atSec": 41.3,
+              "label": "Behind the Beat",
+              "sublabel": "Micro-delayed snare lent unmistakable warmth",
+              "status": "accent"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "golden brass sunlight",
+              "atSec": 60.7,
+              "label": "Trusting Silence",
+              "sublabel": "Sparse chords let horns and vocals breathe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch14_s06",
+      "moodOverride": {
+        "canvas": "#080D14",
+        "surface": "#101A26",
+        "surfaceBorder": "#20334A",
+        "ink": "#E2EBF2",
+        "muted": "#859DB0",
+        "accent": "#6EC6D9",
+        "secondary": "#9BA8E8",
+        "danger": "#EB9494",
+        "success": "#7FD4B0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "To understand what happened next inside rhythm itself, notice where musicians place the heaviest weight inside a four-beat bar. Count quietly out loud: one, two, three, four. In much of early rock and roll and urban rhythm and blues, the heaviest emotional snap fell politely onto beats two and four, creating that familiar head-nodding backbeat that lifts shoulders gently side to side. Then, around nineteen sixty-five, James Brown turned that entire compass ninety degrees. He began leaning fiercely onto beat one, turning the opening downbeat of every single bar into an immovable magnetic anchor. Meanwhile, hi-hat cymbals, scratchy guitar strings, and crisp horn pops filled the delicate sixteenth-note spaces rippling between beats. Nothing sounded rushed, yet the center of gravity dropped straight from the chin down to the hips and heels. Placing maximum energy on one turned repetition into a gentle, hypnotic tidal pull that kept crowded rooms moving effortlessly hour after hour, carried strictly by deep gravity.",
+      "durationInSeconds": 73.5,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "comparison_bars",
+          "title": "Where Rhythmic Gravity Lives in a Four-Beat Bar",
+          "accentWord": "Rhythmic Gravity",
+          "subtitle": "Conceptual accent emphasis comparing classic backbeat vs. funk downbeat weight",
+          "bars": [
+            {
+              "label": "R&B / Rock · Beat 1 (Downbeat)",
+              "value": 42,
+              "displayValue": "Anchor",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "label": "R&B / Rock · Beats 2 & 4 (Backbeat)",
+              "value": 88,
+              "displayValue": "Heavy snap",
+              "tone": "secondary",
+              "beatId": "b1"
+            },
+            {
+              "label": "Funk · Beat 1 (“The One”)",
+              "value": 100,
+              "displayValue": "Maximum gravity",
+              "tone": "accent",
+              "beatId": "b2"
+            },
+            {
+              "label": "Funk · 16th-Note Interlock",
+              "value": 74,
+              "displayValue": "Crisp ripple",
+              "tone": "success",
+              "beatId": "b3"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "beats two and",
+              "atSec": 21.5,
+              "label": "Classic Backbeat",
+              "sublabel": "Weight lands on two and four for buoyant swing"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "immovable magnetic anchor",
+              "atSec": 42.2,
+              "label": "James Brown’s Shift to One",
+              "sublabel": "Every musician strikes the opening downbeat together",
+              "status": "accent"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "delicate sixteenth-note spaces",
+              "atSec": 49.1,
+              "label": "Micro-Subdivision Groove",
+              "sublabel": "Guitars and hats weave intricate lacework around one"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch14_s07",
+      "moodOverride": {
+        "canvas": "#080D14",
+        "surface": "#101A26",
+        "surfaceBorder": "#20334A",
+        "ink": "#E2EBF2",
+        "muted": "#859DB0",
+        "accent": "#6EC6D9",
+        "secondary": "#9BA8E8",
+        "danger": "#EB9494",
+        "success": "#7FD4B0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "grid_dots",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Think of James Brown's classic band not as a soloist backed by polite accompaniment, but as a single living clock built from interlocking human hands. Every single instrument abandoned its traditional role to behave like a tuned percussion drum. When the downbeat arrives, kick drum, bass guitar, and shouted vocal strike The One simultaneously, dropping a warm anchor straight through the wooden floorboards. Immediately afterward, the bass slips sideways across open eighth and sixteenth notes, tracing elastic spaces instead of marching down long chords. Jimmy Nolen's electric guitar stops strumming dreamy harmony altogether, tightening into crisp muted scrapes fondly nicknamed chicken scratch that dance like wooden shakers against the snare. Overhead, the horn section forgets sweeping orchestral swells and fires sharp, joyful stabs between breaths. Because every piece honors its own narrow lane, the groove never crowds itself. Instead, it spins quietly like a balanced flywheel with boundless momentum and effortless late-night swing, asking nobody to rush.",
+      "durationInSeconds": 73.1,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "The One: Interlocking Funk Engine",
+          "accentWord": "Interlocking",
+          "nodes": [
+            {
+              "id": "one",
+              "label": "Beat One Anchor",
+              "sublabel": "Kick · Vocal hit · Downbeat",
+              "x": 270,
+              "y": 390,
+              "shape": "pill",
+              "initialState": "active",
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "bass",
+              "label": "Syncopated Bass",
+              "sublabel": "Elastic sub-melody",
+              "x": 620,
+              "y": 260,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "guitar",
+              "label": "Chicken-Scratch Guitar",
+              "sublabel": "Muted percussive 16ths",
+              "x": 620,
+              "y": 510,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "horns",
+              "label": "Horn Stabs",
+              "sublabel": "Sharp syncopated answers",
+              "x": 1000,
+              "y": 390,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b4"
+            },
+            {
+              "id": "groove",
+              "label": "Unified Pocket",
+              "sublabel": "Balanced flywheel momentum",
+              "x": 1320,
+              "y": 390,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "b4",
+              "fixBeatId": "b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "one",
+              "to": "bass",
+              "label": "locks on 1",
+              "animated": true,
+              "revealBeatId": "b2",
+              "status": "active"
+            },
+            {
+              "id": "e2",
+              "from": "one",
+              "to": "guitar",
+              "label": "anchors",
+              "animated": true,
+              "revealBeatId": "b3",
+              "status": "active"
+            },
+            {
+              "id": "e3",
+              "from": "bass",
+              "to": "horns",
+              "label": "opens space",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "active"
+            },
+            {
+              "id": "e4",
+              "from": "guitar",
+              "to": "horns",
+              "label": "calls",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "active"
+            },
+            {
+              "id": "e5",
+              "from": "horns",
+              "to": "groove",
+              "label": "completes loop",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "success"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "strike The One",
+              "atSec": 23.3,
+              "label": "Every Hand Hits One",
+              "sublabel": "Unified downbeat grounds the entire room",
+              "focusNodeId": "one"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "slips sideways across",
+              "atSec": 31.2,
+              "label": "Bass as Percussion",
+              "sublabel": "Leaves space around the fundamental pulse",
+              "focusNodeId": "bass"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "muted scrapes fondly",
+              "atSec": 44.5,
+              "label": "Percussive Guitar",
+              "sublabel": "Jimmy Nolen turned chords into rhythmic clicks",
+              "focusNodeId": "guitar"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "balanced flywheel",
+              "atSec": 66.7,
+              "label": "Every Instrument is a Drum",
+              "sublabel": "Tight lanes spin effortlessly without clutter",
+              "focusNodeId": "groove",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch14_s08",
+      "moodOverride": {
+        "canvas": "#080D14",
+        "surface": "#101A26",
+        "surfaceBorder": "#20334A",
+        "ink": "#E2EBF2",
+        "muted": "#859DB0",
+        "accent": "#6EC6D9",
+        "secondary": "#9BA8E8",
+        "danger": "#EB9494",
+        "success": "#7FD4B0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "There is gentle physics hiding beneath why a deep bass line commands a crowded room faster than a bright solo guitar. Sound travels through air as alternating ripples of pressure, and low pitches carry astonishingly long wavelengths. A fundamental low E note plucked on an electric bass vibrates roughly forty-one times per second, sending wide rolling waves nearly twenty-seven feet long across wooden floors and plaster walls. Before your conscious mind even identifies the chord, your chest cavity and inner ear absorb that gentle low-frequency swell as physical warmth. Yet our ears also love clarity inside the dark. When a thick flatwound bass string resonates, it radiates quieter upper harmonic ripples at twice and three times that speed. Those upper overtones trace the melody inside small radio speakers, while the heavy fundamental anchors our balance underneath. Groove thrives right inside that partnership between chest weight and sparkling harmonic edge, moving the entire body quietly together.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "AcousticWaveHarmonics",
+          "props": {
+            "title": "Bass Fundamentals & Groove Harmonics",
+            "subtitle": "Long low-frequency waves move the body while overtones keep melodies clear on small speakers",
+            "baseHz": 41,
+            "modes": [
+              {
+                "ratio": "1:1",
+                "label": "Sub Fundamental",
+                "n": 1,
+                "note": "41 Hz · Low E1"
+              },
+              {
+                "ratio": "2:1",
+                "label": "Chest Octave",
+                "n": 2,
+                "note": "82 Hz · E2"
+              },
+              {
+                "ratio": "3:2",
+                "label": "Warmth Fifth",
+                "n": 3,
+                "note": "123 Hz · B2"
+              }
+            ]
+          },
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "forty-one times per",
+              "atSec": 22.9,
+              "label": "Long Physical Waves",
+              "sublabel": "41 Hz stretches roughly 27 feet through room air"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "chest cavity and",
+              "atSec": 35.3,
+              "label": "Felt Before Named",
+              "sublabel": "Low fundamentals anchor movement in the torso"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "quieter upper harmonic",
+              "atSec": 49.6,
+              "label": "Harmonic Definition",
+              "sublabel": "Upper overtones let bass lines sing on tiny radios",
+              "status": "accent"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch14_s09",
+      "moodOverride": {
+        "canvas": "#080D14",
+        "surface": "#101A26",
+        "surfaceBorder": "#20334A",
+        "ink": "#E2EBF2",
+        "muted": "#859DB0",
+        "accent": "#6EC6D9",
+        "secondary": "#9BA8E8",
+        "danger": "#EB9494",
+        "success": "#7FD4B0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "As the nineteen sixties softened into the seventies, bass players quietly stepped out from behind the velvet curtain to become the true architects of popular song. In Detroit, James Jamerson anchored Motown classics with a single weathered index finger playfully called the hook, weaving jazz-inspired counter-melodies underneath smooth vocals without ever colliding with a chorus. Out in San Francisco, Larry Graham discovered something playfully revolutionary while playing in a trio with no drummer. To fill the missing percussion, he began thumping his thick thumb hard against the low strings like a bass drum, while popping the high strings upward with his fingers like a snapping snare. Slap bass was born almost overnight. Soon Bootsy Collins carried that elastic bounce into outer space, sliding shimmering octave leaps straight through psychedelic fuzz pedals. A role once buried quietly in the shadows now steered the entire emotional arc of the song and taught whole stadiums how to bounce.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "night_rooftop",
+          "locationTag": "DETROIT · SAN FRANCISCO · DAYTON",
+          "headline": "The Bass Steps Into the Spotlight",
+          "accentWord": "Spotlight",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "called the hook",
+              "atSec": 18.7,
+              "label": "James Jamerson",
+              "sublabel": "Lyrical one-finger lines wove hidden counter-melodies"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "trio with no",
+              "atSec": 32.1,
+              "label": "Larry Graham Invents Slap",
+              "sublabel": "Thumb became kick drum; finger pop became snare",
+              "status": "accent"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "Bootsy Collins carried",
+              "atSec": 52.4,
+              "label": "Space-Age Elasticity",
+              "sublabel": "Syncopated octave leaps pushed bass to the front"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch14_s10",
+      "moodOverride": {
+        "canvas": "#080D14",
+        "surface": "#101A26",
+        "surfaceBorder": "#20334A",
+        "ink": "#E2EBF2",
+        "muted": "#859DB0",
+        "accent": "#6EC6D9",
+        "secondary": "#9BA8E8",
+        "danger": "#EB9494",
+        "success": "#7FD4B0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "rain",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Yet the deepest gift soul music offered the nineteen seventies was not just louder bass or tighter horns. It was the freedom to turn popular song quietly inward toward tenderness, conscience, and long-form storytelling. In nineteen seventy-one, Marvin Gaye stepped past Motown's upbeat hit formula to record What's Going On, weaving jazz flutes, gentle congas, and murmured background chatter into a seamless plea for peace and compassion. Only months later, Stevie Wonder unlocked a creative independence almost unheard of inside major labels, playing drums, basslines, clavinet riffs, and towering early synthesizers entirely with his own hands across albums like Talking Book and Innervisions. Suddenly, soul was no longer limited to a hurried two-minute radio confession. It could ache over environmental decay, celebrate newborn wonder, hold open political sorrow, and linger gently in quiet minor-ninth chords until the evening felt softly understood. Popular music had finally grown spacious enough to carry the full weight of an adult life.",
+      "durationInSeconds": 73.1,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "1971 – 1976 · ARTISTIC AUTONOMY",
+          "lines": [
+            {
+              "text": "Soul began inside the three-minute confession.",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "text": "Marvin Gaye and Stevie Wonder opened the window.",
+              "size": "large",
+              "tone": "ink",
+              "beatId": "b2"
+            },
+            {
+              "text": "Conscience and groove shared one room.",
+              "accentWord": "groove",
+              "size": "hero",
+              "tone": "accent",
+              "beatId": "b3"
+            }
+          ],
+          "footerNote": "What’s Going On and Songs in the Key of Life turned soul into full-length cinema.",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "long-form storytelling",
+              "atSec": 15,
+              "label": "Breaking the Hit Formula",
+              "sublabel": "Artists claimed full creative authorship over albums"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "plea for peace",
+              "atSec": 28.9,
+              "label": "Marvin Gaye’s Empathy",
+              "sublabel": "Flowing suites blurred boundaries between tracks"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "with his own",
+              "atSec": 42.7,
+              "label": "Stevie Wonder’s Synthesis",
+              "sublabel": "Clavinet, drums, and analog synths painted whole worlds",
+              "status": "accent"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch14_s11",
+      "moodOverride": {
+        "canvas": "#080D14",
+        "surface": "#101A26",
+        "surfaceBorder": "#20334A",
+        "ink": "#E2EBF2",
+        "muted": "#859DB0",
+        "accent": "#6EC6D9",
+        "secondary": "#9BA8E8",
+        "danger": "#EB9494",
+        "success": "#7FD4B0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "grid_dots",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Watch what happens to track lengths as soul and funk shed the old constraints of seven-inch radio singles. In nineteen sixty-four, a classic Motown single rarely stayed spinning past two minutes and forty-five seconds, tuned strictly to squeeze maximum energy before the next station announcement. Just ten years later, grooves from Parliament, Sly and the Family Stone, and Isaac Hayes stretched gracefully across six, nine, or even eighteen unbroken minutes. Why did listeners never feel bored? Because funk builds hypnotic pleasure through gentle micro-variations rather than racing quickly toward a brand-new chorus. A bass player holds the same two-bar pocket steady like breathing while a clavinet adds one playful whisper, a conga shifts a single accent, or a choir enters far back in the distance. The song stopped acting like a hurried story racing toward an ending and became a warm space you could quietly inhabit, moving effortlessly beside the people around you inside one unbroken pulse.",
+      "durationInSeconds": 73.1,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "stat_drop",
+          "title": "How the Groove Stretched Song Duration",
+          "accentWord": "Stretched",
+          "subtitle": "From brisk 1960s AM singles to expansive 1970s deep-pocket jams",
+          "fromValue": "2:45",
+          "fromLabel": "Typical 1964 Soul Single",
+          "toValue": "8:00+",
+          "toLabel": "1970s Extended Funk Groove",
+          "dropBeatId": "b2",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "rarely stayed spinning",
+              "atSec": 11.8,
+              "label": "The AM Radio Clock",
+              "sublabel": "Tight framing maximized instant chorus punch"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "eighteen unbroken minutes",
+              "atSec": 31.2,
+              "label": "Open Groove Architecture",
+              "sublabel": "Time expanded to let rhythm mesmerize listeners",
+              "status": "accent"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "steady like breathing",
+              "atSec": 46.4,
+              "label": "Micro-Variation Pleasure",
+              "sublabel": "Small shifts sustain joy over long repetitions"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch14_s12",
+      "moodOverride": {
+        "canvas": "#080D14",
+        "surface": "#101A26",
+        "surfaceBorder": "#20334A",
+        "ink": "#E2EBF2",
+        "muted": "#859DB0",
+        "accent": "#6EC6D9",
+        "secondary": "#9BA8E8",
+        "danger": "#EB9494",
+        "success": "#7FD4B0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "As the brass fades gently into midnight silence, remember what soul and funk returned to the center of human music. Earlier eras often treated harmony as the noble cathedral while treating rhythm as simple scaffolding holding up the floor. Soul taught us that a single quivering breath holds more honesty than ten pages of clever notation. Funk taught us that locking four instruments together around beat one can lift an entire room off the ground without changing a single chord. Together, they pulled listening out of the head and back down into the ribs, shoulders, and feet where music first began beside ancient fires. Every bassline pulsing quietly through headphones tonight, every drum loop waiting inside a laptop, still owes its warmth to that golden pocket. Yet just as human hands mastered the living groove, electricity was warming up quietly inside a dim basement workshop, preparing to change the sound of night and rhythm forever.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "horizon_minimal",
+          "locationTag": "END OF CHAPTER FOURTEEN",
+          "headline": "The Backbeat Made Us Nod; The One Moved Us",
+          "accentWord": "The One",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "single quivering breath",
+              "atSec": 20.6,
+              "label": "Voice as Truth",
+              "sublabel": "Soul restored human vulnerability to the center"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "locking four instruments",
+              "atSec": 27.9,
+              "label": "Pocket as Architecture",
+              "sublabel": "Funk showed grooves need no busy chord changes",
+              "status": "accent"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "dim basement workshop",
+              "atSec": 65.7,
+              "label": "Next: Electricity Learns to Dance",
+              "sublabel": "Synthesizers, disco, and the drum machine await"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

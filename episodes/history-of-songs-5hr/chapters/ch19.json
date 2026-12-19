@@ -1,0 +1,1158 @@
+{
+  "chapterIndex": 19,
+  "chapterTitle": "Streaming, Algorithms & The 30-Second Hook",
+  "scenes": [
+    {
+      "id": "ch19_s01",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "rain",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Picture a chilly October morning in Stockholm during the year two thousand eight, silver mist drifting down across wet cobblestones as a commuter slips on a pair of light headphones. On a warm glowing laptop desk miles away, a new green window has just opened, promising access to millions of songs without downloading a single file or waiting for a plastic parcel to arrive in the mail. For the first time in recorded history, music stopped behaving like a rare object you kept on a wooden shelf and started flowing like warm water out of a kitchen tap. You did not own the melody anymore; you rented the whole world's archive for the price of a single monthly compact disc. It felt impossibly effortless, like stepping inside an endless library with zero closing hours. Yet whenever the vessel changes, the song inside quietly reshapes itself around the new clock ticking softly beside every listener's resting thumb.",
+      "durationInSeconds": 72.6,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "CHAPTER 19 · STREAMING & ALGORITHMS",
+          "headline": "Music Becomes a Quiet Tap",
+          "accentWord": "Tap",
+          "subline": "How streaming royalties, recommendation engines, and 15-second loops rewrote song openings",
+          "timestampTag": "2008 — Present"
+        }
+      }
+    },
+    {
+      "id": "ch19_s02",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "rain",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Think back to what buying a song used to feel like during the vinyl or compact disc era. You stepped inside a record shop, slid twenty paper bills across the counter, carried a cardboard sleeve home on the bus, and listened closely all the way through track four simply because you had already paid for it. Even a slow, mysterious two-minute introduction felt earned, like opening the cover of a thick novel on a rainy Sunday. Streaming quietly flipped that entire relationship upside down. With over one hundred million tracks waiting silently behind a single glowing glass pane, the price of skipping a song dropped all the way to zero. No awkward return trip to the store, no scratched jewel case, just one tiny tap of a thumb in the dark. And that gentle, frictionless flick of a finger soon became the single most powerful editor in all of modern twenty-first century songwriting worldwide, shaping verses and intros alike.",
+      "durationInSeconds": 74,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "rain_window",
+          "locationTag": "OWNERSHIP TO ACCESS · 2010s",
+          "headline": "When Skipping Became Free",
+          "accentWord": "Free",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "buying a song",
+              "atSec": 3,
+              "label": "Upfront Purchase",
+              "sublabel": "Listener committed before pressing play"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "slow, mysterious two-minute",
+              "atSec": 21,
+              "label": "Earned Patience",
+              "sublabel": "Long intros unfolded without risk"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "one hundred million",
+              "atSec": 38,
+              "label": "Infinite Shelf",
+              "sublabel": "Zero switching cost between songs"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "most powerful editor",
+              "atSec": 66,
+              "label": "The Thumb Effect",
+              "sublabel": "Skips directly shape composition"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch19_s03",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Behind the calm album artwork sits an invisible stopwatch governing how every songwriter on Earth earns a living. On major streaming services, a play does not count as a paid stream the instant a melody begins. Instead, the listener must remain inside the song for at least thirty full seconds. Flick away at twenty-seven seconds, and the royalty meter quietly records zero. Stay past thirty seconds, and the track finally earns one tiny slice of the monthly pro-rata revenue pool. Now pause and imagine how that thirty-second doorway echoes inside a songwriting room in Los Angeles, London, or Seoul. Just as three-minute shellac discs once trimmed jazz solos to fit one side of wax, the thirty-second rule gently encourages tracks to introduce the voice, the beat, and the unforgettable hook almost immediately, while keeping the total runtime compact so curious listeners naturally replay the song twice in a row before stepping away to another track.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "The Thirty-Second Royalty Threshold",
+          "accentWord": "Thirty-Second",
+          "nodes": [
+            {
+              "id": "play",
+              "label": "User Presses Play",
+              "sublabel": "0:00 — Clock begins",
+              "x": 260,
+              "y": 350,
+              "shape": "pill",
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "gate",
+              "label": "30-Second Gate",
+              "sublabel": "Skip test & retention check",
+              "x": 650,
+              "y": 350,
+              "shape": "circle",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "skip",
+              "label": "Skip Before 0:30",
+              "sublabel": "$0 royalty · lower ranking",
+              "x": 1030,
+              "y": 230,
+              "shape": "box",
+              "revealBeatId": "b3",
+              "dangerBeatId": "b3"
+            },
+            {
+              "id": "count",
+              "label": "Stream Counted",
+              "sublabel": "Enters pro-rata pool",
+              "x": 1030,
+              "y": 470,
+              "shape": "box",
+              "revealBeatId": "b3",
+              "fixBeatId": "b4"
+            },
+            {
+              "id": "replay",
+              "label": "Shorter Runtime",
+              "sublabel": "Encourages repeat plays",
+              "x": 1340,
+              "y": 470,
+              "shape": "pill",
+              "revealBeatId": "b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "play",
+              "to": "gate",
+              "label": "0s → 30s",
+              "animated": true,
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "e2",
+              "from": "gate",
+              "to": "skip",
+              "label": "< 30s",
+              "status": "danger",
+              "animated": true,
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "e3",
+              "from": "gate",
+              "to": "count",
+              "label": ">= 30s",
+              "status": "success",
+              "animated": true,
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "e4",
+              "from": "count",
+              "to": "replay",
+              "label": "loop",
+              "animated": true,
+              "revealBeatId": "b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "invisible stopwatch governing",
+              "atSec": 4,
+              "label": "Royalty Clock",
+              "sublabel": "Every play starts a quiet timer"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "thirty full seconds",
+              "atSec": 21,
+              "label": "0:30 Threshold",
+              "sublabel": "Minimum listen to count as a stream"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "Flick away at",
+              "atSec": 25,
+              "label": "Skip vs. Count",
+              "sublabel": "Early exits pay zero and hurt reach"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "keeping the total",
+              "atSec": 62,
+              "label": "Compact Loops",
+              "sublabel": "Shorter tracks earn more streams per hour"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch19_s04",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "none",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Researchers studying thousands of Billboard chart hits uncovered a breathtaking quiet shift in how songs open their doors. Back in the middle nineteen eighties, the average hit single took roughly twenty-three seconds of drums, synthesizer swells, or lingering guitar chords before the human voice even said its first syllable. Think of classic rock epics that drifted peacefully past forty seconds before whispering a word. By the late twenty tens, streaming analytics revealed a steep skip cliff: nearly a quarter of casual listeners tapped away within the very first five seconds if nothing grabbed their ear. Almost overnight, song intros collapsed from twenty-three calm seconds all the way down to around five seconds or fewer. Many modern tracks simply drop the chorus right on beat one, handing you the bright destination before the journey has even tied its shoes. Once again, simple economics quietly sculpted the invisible architecture of modern popular melody from the very first second.",
+      "durationInSeconds": 72.6,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "stat_drop",
+          "title": "The Collapse of the Pop Song Intro",
+          "accentWord": "Collapse",
+          "subtitle": "Average seconds before the lead vocal enters on top chart hits",
+          "fromValue": "23s",
+          "fromLabel": "1980s Radio Era · Instrumental Mood Setting",
+          "toValue": "5s",
+          "toLabel": "2020s Streaming Era · Instant Vocal Hook",
+          "dropBeatId": "b2",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "twenty-three seconds of",
+              "atSec": 14,
+              "label": "1980s Patience",
+              "sublabel": "Generous space for bands to enter"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "steep skip cliff",
+              "atSec": 35,
+              "label": "The Five-Second Cliff",
+              "sublabel": "High drop-off when intros linger"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "chorus right on",
+              "atSec": 57,
+              "label": "Hook-First Opening",
+              "sublabel": "Destination arrives on frame one"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch19_s05",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "none",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Place three eras of song blueprints quietly side by side, and you can watch music fold inward like a paper fan. In the vinyl album seventies, a generous rock or soul centerpiece stretched past five full minutes, resting inside a slow atmospheric intro, two leisurely verses, an expressive solo or bridge, and a drifting fade-out. During the early streaming twenty tens, the intro shrank sharply, the chorus stepped upfront immediately, and tracks settled comfortably around three minutes and thirty seconds. Now look at the newest blueprint shaped by vertical video feeds: barely two minutes and fifteen seconds from start to hush. A bright, unmistakable fifteen-second hook opens the track, verses stay tight and conversational, long bridges quietly vanish, and the ending loops smoothly right back to beat one. Every single technological frame, from early wax cylinders to glowing phone screens, quietly teaches composers exactly how long to pause before singing their opening line to a restless crowd.",
+      "durationInSeconds": 73.1,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "SongStructureTimeline",
+          "props": {
+            "title": "Shrinking Intros & Hook-First Blueprints",
+            "rows": [
+              {
+                "era": "1970s · Vinyl Album Epic",
+                "duration": "5:40",
+                "blocks": [
+                  {
+                    "label": "Slow Intro",
+                    "weight": 18,
+                    "tone": "muted"
+                  },
+                  {
+                    "label": "Verse",
+                    "weight": 18,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "Chorus",
+                    "weight": 14,
+                    "tone": "accent"
+                  },
+                  {
+                    "label": "Guitar Solo",
+                    "weight": 24,
+                    "tone": "success"
+                  },
+                  {
+                    "label": "Chorus",
+                    "weight": 14,
+                    "tone": "accent"
+                  },
+                  {
+                    "label": "Fade Out",
+                    "weight": 12,
+                    "tone": "muted"
+                  }
+                ]
+              },
+              {
+                "era": "2010s · Early Streaming",
+                "duration": "3:28",
+                "blocks": [
+                  {
+                    "label": "5s",
+                    "weight": 6,
+                    "tone": "muted"
+                  },
+                  {
+                    "label": "Verse",
+                    "weight": 22,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "Pre",
+                    "weight": 10,
+                    "tone": "muted"
+                  },
+                  {
+                    "label": "Chorus",
+                    "weight": 22,
+                    "tone": "accent"
+                  },
+                  {
+                    "label": "Verse 2",
+                    "weight": 18,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "Chorus",
+                    "weight": 22,
+                    "tone": "accent"
+                  }
+                ]
+              },
+              {
+                "era": "2020s · Short-Form Loop",
+                "duration": "2:15",
+                "blocks": [
+                  {
+                    "label": "15s Hook",
+                    "weight": 22,
+                    "tone": "accent"
+                  },
+                  {
+                    "label": "Verse",
+                    "weight": 22,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "Chorus",
+                    "weight": 24,
+                    "tone": "accent"
+                  },
+                  {
+                    "label": "Post",
+                    "weight": 12,
+                    "tone": "success"
+                  },
+                  {
+                    "label": "Loop Hook",
+                    "weight": 20,
+                    "tone": "accent"
+                  }
+                ]
+              }
+            ]
+          },
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "vinyl album seventies",
+              "atSec": 11,
+              "label": "Album Era Patience",
+              "sublabel": "Five-minute arcs with solos and fade-outs"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "early streaming twenty",
+              "atSec": 28,
+              "label": "Streaming Compression",
+              "sublabel": "Intros shrink to protect 30s plays"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "vertical video feeds",
+              "atSec": 45,
+              "label": "Loop Architecture",
+              "sublabel": "15-second focal hook anchors the song"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch19_s06",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "There is something strangely tender and sobering about the competition facing a song written tonight. A century ago, a parlor pianist only had to hold the warmth of one family living room. In the nineteen sixties, a radio single competed gently against twenty other songs spinning on a local AM tower. Today, a brand-new ballad published from a quiet bedroom studio wakes up sitting side by side with the Beatles, Beethoven, Bollywood classics, Nina Simone, and every lullaby ever pressed to wax. The song is no longer simply competing against last week's pop hit; it is competing against the entire history of recorded beauty, plus every podcast, glowing notification, and silent urge to rest. Yet remarkably, even inside that vast ocean of noise, a single honest human melody whispered gently into a modest microphone still finds its quiet way straight to somebody who truly needed to hear it tonight inside a small, quiet dark room.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "THE ATTENTION OCEAN",
+          "lines": [
+            {
+              "text": "A new song no longer competes",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "text": "with last week's single.",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "text": "It sits beside a century of sound,",
+              "accentWord": "century",
+              "size": "hero",
+              "tone": "ink",
+              "beatId": "b2"
+            },
+            {
+              "text": "one quiet thumb-swipe from silence.",
+              "accentWord": "silence.",
+              "size": "hero",
+              "tone": "accent",
+              "beatId": "b3"
+            }
+          ],
+          "footerNote": "Over 100,000 tracks uploaded to streaming platforms every single day",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "local AM tower",
+              "atSec": 21,
+              "label": "Scarce Airwaves",
+              "sublabel": "Radio once held just twenty songs"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "history of recorded",
+              "atSec": 46,
+              "label": "Infinite Archive",
+              "sublabel": "Every era competes simultaneously"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "single honest human",
+              "atSec": 62,
+              "label": "Enduring Heart",
+              "sublabel": "Honesty still cuts through the ocean"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch19_s07",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "How does a streaming app guess which midnight piano piece will feel comforting after a long rainy Tuesday? It acts like a quiet librarian blending three gentle clues together. First comes collaborative filtering: noticing which songs listeners with overlapping tastes tend to group inside the same late-night playlists. Second comes audio feature analysis, where software quietly measures tempo, warmth, acoustic softness, key signature, and energy so it can match the mood of a track even if nobody has played it yet. Third comes natural language scanning across music blogs and essays to notice cultural descriptions like dreamy, nostalgic, or rainy afternoon. Together, those three signals weave personalized shelves like Discover Weekly and endless radio streams. At its best, the algorithm feels like a thoughtful friend handing you a homemade mixtape; at its worst, it traps tastes inside tidy circles where surprising new songs rarely get to knock softly on the quiet door of your evening routine.",
+      "durationInSeconds": 72.6,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "Inside the Music Recommendation Engine",
+          "accentWord": "Recommendation",
+          "nodes": [
+            {
+              "id": "collab",
+              "label": "Collaborative Filtering",
+              "sublabel": "Shared listener playlists",
+              "x": 270,
+              "y": 230,
+              "shape": "box",
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "audio",
+              "label": "Audio Feature Vectors",
+              "sublabel": "Tempo, warmth, acousticness",
+              "x": 270,
+              "y": 470,
+              "shape": "box",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "text",
+              "label": "Cultural Text Signals",
+              "sublabel": "Mood words & genre tags",
+              "x": 650,
+              "y": 470,
+              "shape": "box",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "model",
+              "label": "Taste Matching Engine",
+              "sublabel": "Predicts next calming track",
+              "x": 850,
+              "y": 270,
+              "shape": "circle",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "queue",
+              "label": "Personalized Radio",
+              "sublabel": "Mood shelves & autoplay",
+              "x": 1300,
+              "y": 350,
+              "shape": "pill",
+              "revealBeatId": "b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "collab",
+              "to": "model",
+              "label": "patterns",
+              "animated": true,
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "e2",
+              "from": "audio",
+              "to": "model",
+              "label": "sound",
+              "animated": true,
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "e3",
+              "from": "text",
+              "to": "model",
+              "label": "context",
+              "animated": true,
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "e4",
+              "from": "model",
+              "to": "queue",
+              "label": "curate",
+              "animated": true,
+              "revealBeatId": "b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "collaborative filtering",
+              "atSec": 15,
+              "label": "Crowd Taste Maps",
+              "sublabel": "Similar playlists link distant songs"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "audio feature analysis",
+              "atSec": 26,
+              "label": "Sonic Fingerprints",
+              "sublabel": "Reads tempo, key, and softness"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "natural language scanning",
+              "atSec": 40,
+              "label": "Descriptive Context",
+              "sublabel": "Blogs and moods inform recommendations"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "thoughtful friend handing",
+              "atSec": 60,
+              "label": "Automated Mixtape",
+              "sublabel": "Comfort vs. unexpected discovery"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch19_s08",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Then, near the end of the twenty tens, a second discovery stage quietly stepped onto the rooftop beside streaming playlists: the fifteen-second vertical video clip. Picture a teenager filming a twilight dance on a breezy balcony while a tiny looping slice of melody plays behind the frame. Unlike radio stations controlled by a handful of program directors, short-form video feeds reward pure visual contagiousness and instant emotional recognition. Suddenly, a single dramatic lyric flip, a crispy drum entrance, or a nostalgic sped-up chorus can bounce between millions of glowing pockets inside a single weekend. Songwriters began testing snippets online months before finishing the second verse, letting the audience vote on which bridge felt warmest. Ironically, the shortest clip format ever invented also carried a wonderfully generous gift: it began rescuing forgotten vintage songs from dusty attic boxes and giving them joyful whole new lives across younger generations around the world who listen with fresh open ears.",
+      "durationInSeconds": 72.6,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "night_rooftop",
+          "locationTag": "THE 15-SECOND STAGE · 2020s",
+          "headline": "When Fifteen Seconds Sparked a Crowd",
+          "accentWord": "Fifteen",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "fifteen-second vertical video",
+              "atSec": 10,
+              "label": "Short-Form Stage",
+              "sublabel": "Sound merges directly with visual gesture"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "instant emotional recognition",
+              "atSec": 26,
+              "label": "Shareable Snippets",
+              "sublabel": "One lyric flip travels worldwide"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "testing snippets online",
+              "atSec": 43,
+              "label": "Audience Co-Editing",
+              "sublabel": "Hooks validated before release day"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "forgotten vintage songs",
+              "atSec": 63,
+              "label": "Time-Machine Feed",
+              "sublabel": "Old melodies awaken for new listeners"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch19_s09",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "none",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Step back and trace average popular song length across a full century of changing containers. It rises and falls like a calm tide shaped by technology. During the shellac seventy-eight era of the nineteen thirties, physics pinned songs tightly near two minutes and forty-five seconds, the limit of one spinning wax side. Long-playing vinyl lifted that ceiling softly into the nineties, when average chart hits stretched gracefully past four full minutes inside sprawling compact discs. Then streaming returned music back to the gentle rhythm of the single. Over the past decade, median hit length drifted back downward toward three minutes, and often closer to two minutes and thirty seconds. Notice the quiet irony: with virtually infinite digital storage inside cloud data centers, songs became shorter than they were when held on physical plastic discs, guided purely by human attention, skipping habits, and the quiet economics of quick, effortless daily replay across curated evening and mood playlists.",
+      "durationInSeconds": 72.6,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "comparison_bars",
+          "title": "Average Hit Song Length Across Containers",
+          "accentWord": "Length",
+          "subtitle": "Approximate typical duration in seconds",
+          "bars": [
+            {
+              "label": "1930s · 78 RPM Shellac",
+              "value": 165,
+              "displayValue": "2:45",
+              "tone": "secondary",
+              "beatId": "b1"
+            },
+            {
+              "label": "1990s · CD Album Peak",
+              "value": 248,
+              "displayValue": "4:08",
+              "tone": "success",
+              "beatId": "b2"
+            },
+            {
+              "label": "2010s · Early Streaming",
+              "value": 208,
+              "displayValue": "3:28",
+              "tone": "accent",
+              "beatId": "b3"
+            },
+            {
+              "label": "2020s · Short-Form Hits",
+              "value": 154,
+              "displayValue": "2:34",
+              "tone": "danger",
+              "beatId": "b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "shellac seventy-eight era",
+              "atSec": 12,
+              "label": "Physical Ceiling",
+              "sublabel": "Spinning wax groove capped runtime"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "sprawling compact discs",
+              "atSec": 32,
+              "label": "Peak Expansion",
+              "sublabel": "Albums invited four-minute arcs"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "past decade, median",
+              "atSec": 45,
+              "label": "Gentle Contraction",
+              "sublabel": "Runtimes tighten for replay"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "infinite digital storage",
+              "atSec": 57,
+              "label": "Attention Is the Limit",
+              "sublabel": "Not disk space, only focus"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch19_s10",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Yet amidst all that hurried optimization, something quietly magical happened to the calendar of popular taste. Because every song from every decade now waits inside the same weightless library, the boundary between old music and new music softly dissolved. A dreamy nineteen seventy-seven Fleetwood Mac ballad gliding beneath a skateboarder drinking cranberry juice on a sunset highway leaped straight back atop global charts forty-three years after its release. Kate Bush climbed back into living rooms worldwide decades after recording her synthesizer anthem on a countryside hill. For a teenager discovering those songs tonight, nineteen seventy-seven feels no older than last Friday. Chronology flattened into one warm, living present where distant centuries whisper comfortably beside one another. Back-catalog tracks now account for well over half of all streams worldwide, proving softly that a truly luminous melody never actually retires when its very first summer ends under an open sky of fading golden evening light and quiet stars.",
+      "durationInSeconds": 72.6,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "THE END OF MUSICAL TIME",
+          "lines": [
+            {
+              "text": "Inside the streaming archive,",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "text": "1977 sounds as fresh as Friday.",
+              "accentWord": "1977",
+              "size": "hero",
+              "tone": "accent",
+              "beatId": "b2"
+            },
+            {
+              "text": "Over half of every play tonight",
+              "size": "large",
+              "tone": "ink",
+              "beatId": "b3"
+            },
+            {
+              "text": "belongs to a song already timeless.",
+              "accentWord": "timeless.",
+              "size": "hero",
+              "tone": "ink",
+              "beatId": "b4"
+            }
+          ],
+          "footerNote": "Catalog resurrection broke the rigid calendar of pop radio charts",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "boundary between old",
+              "atSec": 12,
+              "label": "Flattened Timeline",
+              "sublabel": "Eras sit side by side in one queue"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "Fleetwood Mac ballad",
+              "atSec": 21,
+              "label": "Resurrected Classics",
+              "sublabel": "Old songs find brand-new moments"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "Chronology flattened into",
+              "atSec": 48,
+              "label": "Living Present",
+              "sublabel": "Discovery ignores original release date"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "well over half",
+              "atSec": 58,
+              "label": "Catalog Dominance",
+              "sublabel": "Timeless craft outlasts chart weeks"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch19_s11",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "And look closely at the other unexpected garden blooming silently inside streaming culture: music designed specifically for rest. Right beside hyper-fast fifteen-second dance hooks grew vast, gentle ecosystems of ambient piano, soft lo-fi hip-hop study beats, warm tape hiss, rain recordings, and deep night sleep playlists. Millions of people leave soft felt pianos and drifting cello drones playing tenderly until morning, using recorded sound not to win a dance floor, but simply to shelter a restless mind from harsh silence. Notice how the loud, anxious edge of the internet created its own quiet counterweight. Whenever machines accelerate life faster than the human pulse prefers, songs quietly step backward to remind us how to breathe slowly again. We began this five-hour journey beside a glowing prehistoric fire in the dark; tonight, streaming brings us full circle back to a lamp-lit room, soft rain outside on the glass, and a gentle, comforting lullaby lasting gently until dawn.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "The Quiet Counterweight Inside Streaming",
+          "accentWord": "Quiet",
+          "nodes": [
+            {
+              "id": "speed",
+              "label": "Fast Digital World",
+              "sublabel": "Alerts, feeds & 15s hooks",
+              "x": 270,
+              "y": 350,
+              "shape": "box",
+              "revealBeatId": "b1",
+              "dangerBeatId": "b1"
+            },
+            {
+              "id": "lofi",
+              "label": "Lo-Fi Study Beats",
+              "sublabel": "Soft vinyl crackle & boom-bap",
+              "x": 660,
+              "y": 230,
+              "shape": "box",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "ambient",
+              "label": "Ambient & Felt Piano",
+              "sublabel": "Slow harmonic clouds",
+              "x": 660,
+              "y": 470,
+              "shape": "box",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "sleep",
+              "label": "Deep Night Playlists",
+              "sublabel": "Rain, drones & lullaby rest",
+              "x": 1030,
+              "y": 350,
+              "shape": "circle",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "calm",
+              "label": "Human Refuge",
+              "sublabel": "Shelter from noise and rush",
+              "x": 1330,
+              "y": 350,
+              "shape": "pill",
+              "revealBeatId": "b4",
+              "fixBeatId": "b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "speed",
+              "to": "lofi",
+              "label": "slow down",
+              "animated": true,
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "e2",
+              "from": "speed",
+              "to": "ambient",
+              "label": "soften",
+              "animated": true,
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "e3",
+              "from": "lofi",
+              "to": "sleep",
+              "animated": true,
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "e4",
+              "from": "ambient",
+              "to": "sleep",
+              "animated": true,
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "e5",
+              "from": "sleep",
+              "to": "calm",
+              "status": "success",
+              "animated": true,
+              "revealBeatId": "b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "garden blooming silently",
+              "atSec": 6,
+              "label": "Restful Ecosystem",
+              "sublabel": "Gentle genres thrive inside apps"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "ambient piano, soft",
+              "atSec": 18,
+              "label": "Soft Soundscapes",
+              "sublabel": "Lo-fi crackle and felt piano"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "shelter a restless",
+              "atSec": 36,
+              "label": "Acoustic Shelter",
+              "sublabel": "Sound protects quiet sleep"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "full circle back",
+              "atSec": 66,
+              "label": "Returning Home",
+              "sublabel": "From cave fire to lamp-lit room"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch19_s12",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "So let the recommendation graphs, royalty timers, and shrinking charts gently dim away into the background for one final chapter. Tonight, there is no algorithm measuring how fast you press skip, and no thirty-second gate waiting to tally a single coin. Only one quiet room remains, warm and still, with a single song playing simply because human beings have always needed company after dark. Across the next few minutes, we will gather every single thread of our five-hour journey into one calm embrace: why four simple chords still ache the exact same way they did centuries ago, why your memory clings tightly to melody long after ordinary facts drift away, and why every empire falls silent while a gentle song keeps breathing onward through the centuries. Rest your shoulders softly against the pillow tonight, slow your breath tonight, and let us close the long, luminous circle together in peace, stillness, and quiet nightly gratitude before sleep.",
+      "durationInSeconds": 72.6,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "warm_desk",
+          "locationTag": "LATE NIGHT · NO SKIP TIMER",
+          "headline": "Stepping Beyond the Algorithm",
+          "accentWord": "Beyond",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "royalty timers, and",
+              "atSec": 4,
+              "label": "Graphs Fade Out",
+              "sublabel": "Technology retreats to the quiet background"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "company after dark",
+              "atSec": 26,
+              "label": "Pure Listening",
+              "sublabel": "Songs serve human comfort first"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "every empire falls",
+              "atSec": 51,
+              "label": "Final Chapter Ahead",
+              "sublabel": "Why melody outlives stone monuments"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

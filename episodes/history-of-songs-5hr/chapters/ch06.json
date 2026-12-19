@@ -1,0 +1,1085 @@
+{
+  "chapterIndex": 6,
+  "chapterTitle": "Classical Architecture & The Art Song",
+  "scenes": [
+    {
+      "id": "ch06_s01",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Imagine a cold winter evening in Leipzig around seventeen twenty-five, when woodsmoke hangs gently above dark slate rooftops. Inside a narrow stone study beside Saint Thomas Church, tallow candles gutter softly next to an inkwell stained charcoal black at the rim. Johann Sebastian Bach sits upright before a cedar keyboard, sleeves rolled back slightly, dipping a goose quill into wet iron gall ink while children breathe steadily in the rooms upstairs. He is not trying to write a roaring stadium anthem or chase tomorrow morning's fashionable novelty. He is quietly solving a puzzle of proportion, wondering how one modest musical phrase can turn around, invert itself like a reflection in dark water, and interlock seamlessly with three other phrases moving at the exact same speed. Over the century that follows, composers in Leipzig and Vienna will carefully draw the enduring architectural blueprints still hiding quietly beneath almost every song we hum in the dark today, from quiet lullabies to glowing late night ballads.",
+      "durationInSeconds": 75.8,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "CHAPTER 06 · 1720 – 1827",
+          "headline": "Classical Architecture & The Art Song",
+          "accentWord": "Architecture",
+          "subline": "From Bach's clockwork counterpoint to Mozart's symmetry and Schubert's intimate Lied",
+          "timestampTag": "LEIPZIG & VIENNA"
+        }
+      }
+    },
+    {
+      "id": "ch06_s02",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "If Renaissance polyphony felt like colored silk woven across a loom, Johann Sebastian Bach transformed counterpoint into precision watchmaking. On his quiet wooden desk, every melody obeyed two demanding laws at once. Horizontally, each separate line had to sing gracefully on its own, like a river winding calmly around mossy boulders without awkward jumps. Vertically, whenever two, three, or four lines crossed the same heartbeat, they had to stack cleanly into luminous chords that pulled the ear steadily forward. That dual perfection is why musicians still speak of Bach with a hushed sense of awe. He could write a tiny five note theme and stretch it twice as slow in the bass, flip it upside down in the middle voice, and weave an unhurried hymn straight across the top. Nothing wasted, nothing ornamental without purpose: pure musical engineering wearing warm velvet robes beneath flickering candlelight, built to outlast empires while comforting quiet rooms for centuries of attentive ears.",
+      "durationInSeconds": 73.5,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "warm_desk",
+          "locationTag": "LEIPZIG STUDY · 1723 – 1750",
+          "headline": "Counterpoint as Precision Watchmaking",
+          "accentWord": "Watchmaking",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "precision watchmaking",
+              "atSec": 7.8,
+              "label": "Engineered Beauty",
+              "sublabel": "Every voice behaved like an interlocking brass gear",
+              "status": "accent"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "Horizontally, each",
+              "atSec": 14.7,
+              "label": "Horizontal Grace",
+              "sublabel": "Each line sings smoothly on its own path",
+              "status": "neutral"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "luminous chords",
+              "atSec": 32.7,
+              "label": "Vertical Harmony",
+              "sublabel": "Crossing voices form purposeful tension and release",
+              "status": "success"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "flip it upside",
+              "atSec": 51.6,
+              "label": "Motif Economy",
+              "sublabel": "One tiny seed grows an entire towering movement",
+              "status": "accent"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch06_s03",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Yet Bach could never have built his vast musical universe without quietly solving an ancient tuning headache buried inside the physics of vibrating strings. When you stack twelve pure fifths in a row, physics refuses to close the circle cleanly, leaving a tiny stubborn gap that tuners nicknamed the Pythagorean comma. For centuries, keyboard makers had to hide that extra sliver inside distant keys that sounded sour and cramped, keeping songs fenced inside a handful of comfortable tonal neighborhoods. In the early seventeen hundreds, flexible keyboard tunings spread that tiny imperfection gently across every half step on the instrument. Suddenly, no key sounded broken. Every single one of the twenty-four major and minor keys could live harmoniously under one roof. Bach celebrated this quiet freedom with The Well-Tempered Clavier, proving a song could modulate gently into shadowy distant rooms and still find its welcoming way smoothly back home again, like a lantern waiting gently inside a snowy doorway.",
+      "durationInSeconds": 73.5,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "AcousticWaveHarmonics",
+          "props": {
+            "title": "Why Tuning Needed a Gentle Compromise",
+            "subtitle": "Spreading the Pythagorean comma unlocked all 24 keys for modulation",
+            "baseHz": 261.6,
+            "modes": [
+              {
+                "ratio": "1:1",
+                "label": "Home Tonic",
+                "n": 1,
+                "note": "C4 · Stable anchor"
+              },
+              {
+                "ratio": "3:2",
+                "label": "Pure Fifth",
+                "n": 3,
+                "note": "Slight mismatch x12"
+              },
+              {
+                "ratio": "12-TET",
+                "label": "Tempered Step",
+                "n": 4,
+                "note": "All 24 keys open"
+              }
+            ]
+          },
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "twelve pure fifths",
+              "atSec": 12.4,
+              "label": "The Natural Gap",
+              "sublabel": "Pure acoustic ratios never quite close a 12-step circle"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "Pythagorean comma",
+              "atSec": 22.6,
+              "label": "Sour Distant Keys",
+              "sublabel": "Old keyboards trapped composers in a few safe keys"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "Well-Tempered Clavier",
+              "atSec": 58.5,
+              "label": "24 Rooms Unlocked",
+              "sublabel": "Modulation became the emotional engine of Western songs"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch06_s04",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "To hear how Baroque genius feels from the inside, imagine walking slowly through a living fugue as it awakens. First, one solitary voice steps into an empty wooden hall and states a short, memorable idea called the subject. Moments later, a second voice enters slightly higher, echoing that exact idea a fifth above as the answer, while the first voice weaves a contrasting ribbon beneath it known as the countersubject. Soon, all four voices are conversing warmly at once. Between these formal statements, Bach slips in playful breathing passages called episodes, drifting briefly through brighter or darker keys to give the ear gentle rest. Near the end comes a thrilling tightening called stretto, where voices overlap impatiently before the original theme settles peacefully down into its final home chord. Even a modern pop producer layering echoing vocal hooks late at night owes quiet, lasting thanks to this exact interlocking Baroque conversation engine, built quietly beside woodsmoke and cedar keys.",
+      "durationInSeconds": 74,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "Inside the Baroque Fugue Engine",
+          "accentWord": "Fugue Engine",
+          "nodes": [
+            {
+              "id": "subject",
+              "label": "1. Subject",
+              "sublabel": "Solo theme enters alone",
+              "x": 240,
+              "y": 400,
+              "shape": "box",
+              "initialState": "active",
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "answer",
+              "label": "2. Answer",
+              "sublabel": "Second voice a fifth up",
+              "x": 540,
+              "y": 270,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "counter",
+              "label": "3. Countersubject",
+              "sublabel": "Weaving ribbon beneath",
+              "x": 540,
+              "y": 530,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "episode",
+              "label": "4. Episode",
+              "sublabel": "Modulating breathing room",
+              "x": 920,
+              "y": 400,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "stretto",
+              "label": "5. Stretto & Home",
+              "sublabel": "Overlapping climax to rest",
+              "x": 1310,
+              "y": 400,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b4",
+              "fixBeatId": "b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "subject",
+              "to": "answer",
+              "label": "imitation",
+              "animated": true,
+              "revealBeatId": "b2",
+              "status": "active"
+            },
+            {
+              "id": "e2",
+              "from": "subject",
+              "to": "counter",
+              "label": "contrast",
+              "animated": true,
+              "revealBeatId": "b2",
+              "status": "normal"
+            },
+            {
+              "id": "e3",
+              "from": "answer",
+              "to": "episode",
+              "label": "modulation",
+              "animated": true,
+              "revealBeatId": "b3",
+              "status": "active"
+            },
+            {
+              "id": "e4",
+              "from": "counter",
+              "to": "episode",
+              "animated": true,
+              "revealBeatId": "b3",
+              "status": "normal"
+            },
+            {
+              "id": "e5",
+              "from": "episode",
+              "to": "stretto",
+              "label": "return home",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "success"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "called the subject",
+              "atSec": 16.1,
+              "label": "A Single Memorable Seed",
+              "focusNodeId": "subject",
+              "status": "accent"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "the countersubject",
+              "atSec": 31.3,
+              "label": "Imitation & Contrast",
+              "focusNodeId": "answer",
+              "status": "neutral"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "called episodes",
+              "atSec": 41,
+              "label": "Wandering Between Keys",
+              "focusNodeId": "episode",
+              "status": "accent"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "called stretto",
+              "atSec": 51.2,
+              "label": "Tension Resolves Home",
+              "focusNodeId": "stretto",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch06_s05",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "By the time Bach passed peacefully away in seventeen fifty, younger listeners were already craving open air and sunlit simplicity. Complex overlapping fugues, which had thrilled church scholars, suddenly felt to fashionable ears like heavy velvet curtains draped over every window. A new generation of composers threw those curtains wide open. Instead of four equally busy melodies competing for attention, the Classical style placed one crystal clear, singable line right at the front of the room. Everything underneath learned to step softly backward, rocking gently in light broken chord patterns known as Alberti bass. Think of how relaxing that feels on a tired brain. You no longer have to follow four tangled conversations at once. You simply latch onto a single effortless tune rising and falling like calm breathing, supported by a warm cushioned heartbeat beneath it. That exact foreground and background balance still rules nearly every quiet ballad and bright pop record spinning softly inside our rooms today, keeping attention warm and effortless.",
+      "durationInSeconds": 76.3,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "BAROQUE TO CLASSICAL · 1750 – 1790",
+          "lines": [
+            {
+              "text": "Heavy velvet gave way to open windows.",
+              "accentWord": "open windows",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "text": "One clear melody stepped into the light.",
+              "accentWord": "One clear melody",
+              "size": "hero",
+              "tone": "accent",
+              "beatId": "b2"
+            },
+            {
+              "text": "Accompaniment became a calm heartbeat below.",
+              "accentWord": "heartbeat",
+              "size": "large",
+              "tone": "ink",
+              "beatId": "b3"
+            }
+          ],
+          "footerNote": "Homophony (lead melody + chordal cushion) remains the dominant grammar of modern songwriting.",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "heavy velvet curtains",
+              "atSec": 15.7,
+              "label": "Leaving Ornate Density"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "crystal clear",
+              "atSec": 30,
+              "label": "Foreground Melody"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "cushioned heartbeat",
+              "atSec": 61.3,
+              "label": "Gentle Support Below"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch06_s06",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "none",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Notice how dramatically listener effort shifted when Europe stepped out of dense Baroque counterpoint into sunlit Classical clarity. In a four voice fugue, roughly one quarter of your attention stretches across each strand, tracking interwoven answers as they trade leadership from top to bottom. That creates magnificent intellectual depth, like gazing at geometric stonework inside a towering cathedral. In a Classical aria or piano sonata, nearly four fifths of the emotional spotlight rests squarely on one singing melodic line, while the left hand supplies predictable rhythmic comfort. Because the human working memory can easily hum a single balanced phrase after hearing it just once, Classical melodies traveled much farther beyond concert walls. Whistleable themes began escaping opera houses into bakeries, street corners, and sunny courtyards across Vienna. Complexity stayed admired in academies, yet unmistakable simplicity quietly conquered the everyday memory of ordinary listeners strolling home beneath warm glowing streetlights, humming effortless melodies long after the orchestra packed its wooden cases away.",
+      "durationInSeconds": 74.9,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "comparison_bars",
+          "title": "Share of Listener Attention on the Lead Melody",
+          "accentWord": "Lead Melody",
+          "subtitle": "How Classical homophony concentrated focus onto a single hummable voice",
+          "bars": [
+            {
+              "label": "Renaissance Imitative Polyphony (1500s)",
+              "value": 24,
+              "displayValue": "~25% · equal voices",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "label": "Baroque Four-Voice Fugue (1720s)",
+              "value": 30,
+              "displayValue": "~30% · woven strands",
+              "tone": "secondary",
+              "beatId": "b2"
+            },
+            {
+              "label": "Classical Sonata & Aria (1780s)",
+              "value": 78,
+              "displayValue": "~78% · solo line",
+              "tone": "accent",
+              "beatId": "b3"
+            },
+            {
+              "label": "Romantic Art Song / Modern Pop Hook",
+              "value": 86,
+              "displayValue": "~86% · voice forward",
+              "tone": "success",
+              "beatId": "b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "dense Baroque counterpoint",
+              "atSec": 5.1,
+              "label": "Split Focus"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "four voice fugue",
+              "atSec": 9.2,
+              "label": "Woven Strands"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "four fifths",
+              "atSec": 30.4,
+              "label": "Spotlight Consolidates"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "Whistleable themes",
+              "atSec": 51.6,
+              "label": "Effortless Recall"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch06_s07",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "rain",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Nobody handled that sparkling simplicity with more natural grace than Wolfgang Amadeus Mozart. Imagine sitting by a rain streaked cafe window in Vienna, humming a little four bar question that rises gently upward with raised eyebrows, pausing neatly on an unresolved note. Immediately, Mozart gives you a matching four bar answer that curves downward with a quiet smile and lands safely on home ground. That call and balance, called an antecedent and consequent period, satisfies the human ear the way a completed rhyme satisfies a sleepy child. Even when Mozart composed sweeping symphonies or glistening string quartets, he secretly wrote like an opera singer, keeping every phrase shaped to match a natural breath. His genius lay in timing gentle surprises inside comforting frames: a sudden shadow of minor harmony passing quickly like a summer cloud, vanishing just in time to make the returning melody shine brighter and feel twice as tender once the melody returned safely to rest beneath quiet strings.",
+      "durationInSeconds": 74.9,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "rain_window",
+          "locationTag": "VIENNA · 1781 – 1791",
+          "headline": "Mozart and the Magic of Four-Bar Symmetry",
+          "accentWord": "Four-Bar",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "four bar question",
+              "atSec": 12,
+              "label": "Antecedent Phrase (4 Bars)",
+              "sublabel": "Rises gently and pauses on an open chord",
+              "status": "neutral"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "four bar answer",
+              "atSec": 22.1,
+              "label": "Consequent Phrase (4 Bars)",
+              "sublabel": "Curves homeward to close the musical rhyme",
+              "status": "accent"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "natural breath",
+              "atSec": 51.2,
+              "label": "Built for Human Lungs",
+              "sublabel": "Even instrumental lines felt vocal and effortless",
+              "status": "success"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "summer cloud",
+              "atSec": 61.3,
+              "label": "Sweet Surprise",
+              "sublabel": "Brief minor shadows brightened the returning home key",
+              "status": "accent"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch06_s08",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Out of those four bar building blocks emerged durable structural blueprints that governed songwriting for two full centuries. Look at how remarkably consistent the emotional journey stays across different scales. Older dances favored simple binary form: a first section setting out from home, followed by a second section venturing somewhere fresh before returning. Classical masters expanded that into rounded binary and soaring sonata form, introducing a character, sending both themes into stormy development, and welcoming them back transformed. Meanwhile, everyday songs embraced strophic form, repeating one lovely melody across changing verses of poetry, or framed it with a comforting refrain everyone could join. When you map these classical sections horizontally beside twentieth century hit records, the family resemblance is unmistakable. Depart, contrast, wander slightly out of sight, and bring the listener warmly home again: every great verse, bridge, and unforgettable chorus remembers that exact same ancient compass, guiding sleepy ears smoothly back toward home without ever losing the thread.",
+      "durationInSeconds": 74,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "SongStructureTimeline",
+          "props": {
+            "title": "Classical Blueprints Beneath Modern Songs",
+            "rows": [
+              {
+                "era": "1740s · Rounded Binary Dance",
+                "duration": "A · B · A'",
+                "blocks": [
+                  {
+                    "label": "A (Home)",
+                    "weight": 34,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "B (Depart)",
+                    "weight": 34,
+                    "tone": "danger"
+                  },
+                  {
+                    "label": "A' (Return)",
+                    "weight": 32,
+                    "tone": "accent"
+                  }
+                ]
+              },
+              {
+                "era": "1780s · Sonata Tension Arc",
+                "duration": "Exp · Dev · Recap",
+                "blocks": [
+                  {
+                    "label": "Theme 1",
+                    "weight": 20,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "Theme 2",
+                    "weight": 18,
+                    "tone": "success"
+                  },
+                  {
+                    "label": "Development",
+                    "weight": 30,
+                    "tone": "danger"
+                  },
+                  {
+                    "label": "Recapitulation",
+                    "weight": 32,
+                    "tone": "accent"
+                  }
+                ]
+              },
+              {
+                "era": "1820s · Strophic Lied & Refrain",
+                "duration": "V · V · Bridge · V",
+                "blocks": [
+                  {
+                    "label": "Verse 1",
+                    "weight": 24,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "Verse 2",
+                    "weight": 24,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "Turn / Mod",
+                    "weight": 26,
+                    "tone": "danger"
+                  },
+                  {
+                    "label": "Home Verse",
+                    "weight": 26,
+                    "tone": "accent"
+                  }
+                ]
+              }
+            ]
+          },
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "binary form",
+              "atSec": 15.7,
+              "label": "Depart & Return",
+              "sublabel": "The oldest symmetrical arc in dance and song"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "sonata form",
+              "atSec": 28.6,
+              "label": "Dramatic Development",
+              "sublabel": "Themes travel through storm before coming home"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "strophic form",
+              "atSec": 37.8,
+              "label": "Familiar Blueprint",
+              "sublabel": "Every modern verse-chorus inherits this compass"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch06_s09",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Yet classical clarity still held one missing piece that arrived softly inside modest Viennese apartments during the early eighteen hundreds: the modern art song, or Lied. Previously, songs for voice and piano treated the keyboard almost like polite wallpaper, strumming simple chords while the singer stole the scene. Franz Schubert, a shy, bespectacled schoolteacher's son with pockets full of borrowed poetry, quietly refused that old hierarchy. To Schubert, a song began with an image buried inside a poem, perhaps rippling brook water, galloping horse hooves through fog, or a lonely winter hurdy gurdy fading in the snow. He assigned the piano to paint that physical world continuously from measure one, transforming ivory keys into wind, rain, or heartbeat. Above it, the human voice traced every hidden tremor of the lyric, while unexpected harmonic turns softly revealed fragile feelings the character dared not even speak aloud in daylight, turning intimate parlor evenings into quiet emotional cinema.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "How Schubert Built the Modern Art Song",
+          "accentWord": "Art Song",
+          "nodes": [
+            {
+              "id": "poem",
+              "label": "Poem's Image",
+              "sublabel": "Brook, storm, or spinning wheel",
+              "x": 260,
+              "y": 400,
+              "shape": "box",
+              "initialState": "active",
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "piano",
+              "label": "Piano Texture",
+              "sublabel": "Equal storytelling partner",
+              "x": 620,
+              "y": 290,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "voice",
+              "label": "Vocal Line",
+              "sublabel": "Speech-like sigh & nuance",
+              "x": 620,
+              "y": 510,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "turn",
+              "label": "Harmonic Turn",
+              "sublabel": "Secret feeling under words",
+              "x": 1140,
+              "y": 400,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b4",
+              "fixBeatId": "b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "poem",
+              "to": "piano",
+              "label": "atmosphere",
+              "animated": true,
+              "revealBeatId": "b2",
+              "status": "active"
+            },
+            {
+              "id": "e2",
+              "from": "poem",
+              "to": "voice",
+              "label": "subtext",
+              "animated": true,
+              "revealBeatId": "b3",
+              "status": "active"
+            },
+            {
+              "id": "e3",
+              "from": "piano",
+              "to": "turn",
+              "label": "key shift",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "success"
+            },
+            {
+              "id": "e4",
+              "from": "voice",
+              "to": "turn",
+              "label": "emotional weight",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "success"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "image buried inside",
+              "atSec": 33.6,
+              "label": "Starting from Imagery",
+              "focusNodeId": "poem",
+              "status": "accent"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "assigned the piano",
+              "atSec": 45.2,
+              "label": "The Piano Paints the Room",
+              "focusNodeId": "piano",
+              "status": "neutral"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "human voice traced",
+              "atSec": 55.8,
+              "label": "Psychological Intimacy",
+              "focusNodeId": "voice",
+              "status": "accent"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "harmonic turns",
+              "atSec": 60.8,
+              "label": "Unspoken Emotion",
+              "focusNodeId": "turn",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch06_s10",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Think of October eighteen fourteen, when Franz Schubert was barely seventeen years old, hardly older than a quiet secondary school student. Late one evening he opened Goethe's Faust to a lonely scene where young Gretchen sits beside her wooden spinning wheel, remembering the warmth of her lost lover's kiss. In a single spark of pure intuition, Schubert made the pianist's right hand ripple in endless circling sixteenth notes, turning the instrument into the physical hum of the wheel itself, while the left hand beat quietly like a nervous pulse. Then comes an unforgettable instant of silence. As Gretchen recalls the kiss, her soaring voice freezes on a high note and the piano simply stops dead. Her hands have slipped off the wooden pedal. For one breathtaking second, the entire room holds its breath before the wheel awkwardly turns again. That tiny moment quietly invented the deeply psychological singer songwriter tradition we still cherish whenever a lone voice pauses beside an acoustic instrument, letting silence speak louder than chords.",
+      "durationInSeconds": 78.1,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "night_rooftop",
+          "locationTag": "VIENNA · OCTOBER 19, 1814",
+          "headline": "The Spinning Wheel That Stopped Mid-Song",
+          "accentWord": "Stopped",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "barely seventeen years",
+              "atSec": 4.1,
+              "label": "A Teenage Breakthrough",
+              "sublabel": "Gretchen am Spinnrade changed song storytelling overnight",
+              "status": "neutral"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "circling sixteenth notes",
+              "atSec": 30,
+              "label": "Sound as Cinema",
+              "sublabel": "Right hand spins the wheel; left hand marks her anxious pulse",
+              "status": "accent"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "piano simply stops",
+              "atSec": 51.2,
+              "label": "One Stunned Silence",
+              "sublabel": "Her hands pause off the pedal at the memory of a kiss",
+              "status": "danger"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "awkwardly turns again",
+              "atSec": 62.7,
+              "label": "Modern Storytelling Born",
+              "sublabel": "Every dramatic drop and sudden quiet break echoes this moment",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch06_s11",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "none",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "What makes Schubert almost impossible to fathom is not only the tenderness of those intimate miniature dramas, but the sheer quiet torrent of them pouring from one short life. Dead at just thirty-one years old in November eighteen twenty-eight, he never heard most of his greatest works inside a grand hall, playing instead in warm candlelit living rooms surrounded by devoted friends at evenings nicknamed Schubertiads. Across roughly fourteen adult writing years, he completed over six hundred individual art songs, averaging nearly a finished masterpiece every single week alongside symphonies, string quartets, and piano sonatas. Placed beside the typical lifetime song output of many admired classical contemporaries, the margin looks almost surreal. He turned three minute poetry into a serious vessel capable of holding grief, wonder, and quiet consolation without needing a hundred musicians or a painted theater curtain. Small three minute songs could now feel as vast, echoing, and comforting as dimly lit stone cathedrals standing patiently against midnight winter snow, holding human tenderness inside tiny frames.",
+      "durationInSeconds": 78.1,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "comparison_bars",
+          "title": "Lifetime Art Song Output Compared",
+          "accentWord": "Art Song",
+          "subtitle": "Approximate surviving solo songs composed across four major eras",
+          "bars": [
+            {
+              "label": "Wolfgang Amadeus Mozart (d. 35)",
+              "value": 36,
+              "displayValue": "~35 songs",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "label": "Ludwig van Beethoven (d. 56)",
+              "value": 95,
+              "displayValue": "~90 songs",
+              "tone": "secondary",
+              "beatId": "b2"
+            },
+            {
+              "label": "Robert Schumann (d. 46)",
+              "value": 260,
+              "displayValue": "~250 songs",
+              "tone": "accent",
+              "beatId": "b3"
+            },
+            {
+              "label": "Franz Schubert (d. 31)",
+              "value": 600,
+              "displayValue": "600+ songs",
+              "tone": "success",
+              "beatId": "b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "Dead at just",
+              "atSec": 13.4,
+              "label": "Thirty-One Short Years"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "nicknamed Schubertiads",
+              "atSec": 29.5,
+              "label": "Living Room Premieres"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "over six hundred",
+              "atSec": 34.1,
+              "label": "Nearly One Per Week"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "dimly lit stone",
+              "atSec": 70,
+              "label": "Miniature Scale, Infinite Depth"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch06_s12",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Pause a quiet moment as the lamps dim over Vienna and Leipzig, watching how deeply one century shaped our collective musical instinct. Bach gave us the miraculous mathematics of equal temperament and interlocking voices moving with unhurried precision. Mozart proved that two balanced four bar phrases could feel as natural and reassuring as breathing softly in your sleep. And Schubert shrunk the full emotional sweep of grand opera down to a single piano bench beside an intimate friend's poem, proving three short minutes could hold an entire human soul. Notice every piece resting peacefully on the wooden table now: portable ink from Venice, equal keys for modulation, clear foreground melody, symmetrical architecture, and poetic storytelling. Soon, those elegant European blueprints will cross the wide Atlantic Ocean by steamship, colliding with bustling factories, noisy streetcars, and humid Manhattan windows stuffed thick with folded newspaper to soften the clamor of a brand new song industry humming brightly across downtown brick blocks.",
+      "durationInSeconds": 74,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "CHAPTER 06 · REFLECTION",
+          "lines": [
+            {
+              "text": "Bach tuned the twenty-four rooms.",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "text": "Mozart balanced the four-bar breath.",
+              "accentWord": "four-bar breath",
+              "size": "large",
+              "tone": "ink",
+              "beatId": "b2"
+            },
+            {
+              "text": "Schubert fit a whole soul inside three minutes.",
+              "accentWord": "three minutes",
+              "size": "hero",
+              "tone": "accent",
+              "beatId": "b3"
+            }
+          ],
+          "footerNote": "Next: Manhattan's West Twenty-Eighth Street turns the quiet parlor song into an industrial engine.",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "equal temperament",
+              "atSec": 13.4,
+              "label": "Open Harmonic Space"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "four bar phrases",
+              "atSec": 19.8,
+              "label": "Effortless Symmetry"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "single piano bench",
+              "atSec": 32.7,
+              "label": "Heading Across the Atlantic"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

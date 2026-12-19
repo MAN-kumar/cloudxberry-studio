@@ -1,0 +1,1148 @@
+{
+  "chapterIndex": 12,
+  "chapterTitle": "Rock and Roll, Jukeboxes & The 45 RPM Single",
+  "scenes": [
+    {
+      "id": "ch12_s01",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "embers",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Picture a warm roadside diner glowing softly beside an empty highway in nineteen fifty-four, rain fading gently on the parking lot gravel. Inside, a nickel drops through a brushed chrome slot with a bright metallic chime. Deep inside the arched glass cabinet, a mechanical arm swings smoothly through rows of colored plastic seven-inch discs, chooses one forty-five RPM single, and sets it neatly onto the spinning turntable. Vacuum tubes warm to a faint amber blush. Then a diamond needle kisses the narrow vinyl groove, and out pours a fierce, joyful electric guitar chord unlike anything polite parlor radio had ever dared to spin. In less than three exhilarating minutes, history flipped on its heel. The adults no longer held sole ownership over the hit parade. Teenagers gathered around glowing glass machines, holding spare coins and turning small black circles into the loudest cultural earthquake of the twentieth century, claiming their own private soundtracks after school and late on warm Friday nights.",
+      "durationInSeconds": 74.9,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "Chapter 12 · Era Three · Ignition",
+          "headline": "Rock and Roll, Jukeboxes & The 45 RPM Single",
+          "accentWord": "45 RPM",
+          "subline": "Electric guitars, pocket-sized vinyl, and the birth of teenage music",
+          "timestampTag": "c. 1948 – 1959"
+        }
+      }
+    },
+    {
+      "id": "ch12_s02",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Before rock and roll could shout across dance floors, one humble wooden instrument had to learn how to compete with brass horns and crashing drums. For decades, acoustic guitars were gentle parlor companions, quickly drowned out inside noisy roadhouses and swing ballrooms. Then inventors like George Beauchamp, Les Paul, and Leo Fender solved the volume bottleneck forever with magnetic pickups and solid wood slabs. When a vibrating steel string sits above a copper-wrapped magnet, it induces a whisper-quiet electrical pulse mirroring every pluck and bend. Solid bodies killed ugly hollow feedback, allowing engineers to crank vacuum-tube amplifiers past clean headroom into warm, glowing grit. What began as an electrical fix accidentally birthed a thrilling new vocal texture: overdrive. When pushed slightly too hard, a tube amp rounds sharp peaks gently, letting a single guitar string growl, sustain, and sing across an entire gym floor with effortless human fire that rivaled any roaring brass section standing behind the velvet stage curtain.",
+      "durationInSeconds": 74.4,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "warm_desk",
+          "locationTag": "Workshop & Roadhouse · 1948 – 1951",
+          "headline": "Turning copper wire and wood into electric fire",
+          "accentWord": "electric fire",
+          "beats": [
+            {
+              "id": "ch12_s02_b1",
+              "triggerPhrase": "drowned out inside",
+              "atSec": 15.7,
+              "label": "The Volume Problem",
+              "sublabel": "Acoustic guitars lost inside loud dance halls"
+            },
+            {
+              "id": "ch12_s02_b2",
+              "triggerPhrase": "Paul, and Leo",
+              "atSec": 22.1,
+              "label": "Fender & Les Paul",
+              "sublabel": "Solid bodies conquered hollow feedback"
+            },
+            {
+              "id": "ch12_s02_b3",
+              "triggerPhrase": "copper-wrapped magnet",
+              "atSec": 33.2,
+              "label": "Magnetic Pickup",
+              "sublabel": "String motion becomes electric signal"
+            },
+            {
+              "id": "ch12_s02_b4",
+              "triggerPhrase": "thrilling new vocal",
+              "atSec": 52.1,
+              "label": "Tube Overdrive",
+              "sublabel": "Happy accident gave guitars warm grit"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch12_s03",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "embers",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Follow the simple five-step path that lets a finger brushing steel wire shake the floorboards of an entire gymnasium. First vibrates the wound steel string itself, humming only loudly enough for someone sitting beside the sofa to hear. Second, that invisible magnetic dance disturbs coiled copper wire inside the pickup sitting directly beneath, converting physical motion faithfully into alternating voltage. Third, tiny rotary tone knobs inside the guitar body sculpt the brightness, rolling off harsh hiss or sharpening treble bite before the sound ever leaves the player's hands. Fourth, a coiled cloth cable delivers that fragile current into glowing glass vacuum tubes inside the amplifier, multiplying energy dramatically while warming every edge. Fifth, a paper speaker cone shoves cool air back and forth in powerful waves, turning delicate fingertips into shimmering sound capable of filling night air clear down the street. Electricity had not silenced the wooden guitar's soul; it simply magnified every subtle slide and nervous tremble until entire neighborhoods could listen together.",
+      "durationInSeconds": 76.3,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "Inside the Electric Guitar Signal Chain",
+          "accentWord": "Electric Guitar",
+          "nodes": [
+            {
+              "id": "string",
+              "label": "Steel String",
+              "sublabel": "Kinetic vibration",
+              "x": 220,
+              "y": 420,
+              "shape": "pill",
+              "initialState": "active",
+              "revealBeatId": "ch12_s03_b1"
+            },
+            {
+              "id": "pickup",
+              "label": "Magnetic Pickup",
+              "sublabel": "Copper coil induction",
+              "x": 510,
+              "y": 300,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "ch12_s03_b2"
+            },
+            {
+              "id": "tone",
+              "label": "Tone Controls",
+              "sublabel": "Warmth & bite",
+              "x": 800,
+              "y": 420,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "ch12_s03_b3"
+            },
+            {
+              "id": "amp",
+              "label": "Tube Amplifier",
+              "sublabel": "Gain & harmonic grit",
+              "x": 1090,
+              "y": 300,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "ch12_s03_b4"
+            },
+            {
+              "id": "cone",
+              "label": "Speaker Cone",
+              "sublabel": "Air in motion",
+              "x": 1380,
+              "y": 420,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "ch12_s03_b5"
+            }
+          ],
+          "edges": [
+            {
+              "id": "eg1",
+              "from": "string",
+              "to": "pickup",
+              "label": "flux",
+              "animated": true,
+              "revealBeatId": "ch12_s03_b2",
+              "status": "active"
+            },
+            {
+              "id": "eg2",
+              "from": "pickup",
+              "to": "tone",
+              "label": "voltage",
+              "animated": true,
+              "revealBeatId": "ch12_s03_b3",
+              "status": "active"
+            },
+            {
+              "id": "eg3",
+              "from": "tone",
+              "to": "amp",
+              "label": "cable",
+              "animated": true,
+              "revealBeatId": "ch12_s03_b4",
+              "status": "danger"
+            },
+            {
+              "id": "eg4",
+              "from": "amp",
+              "to": "cone",
+              "label": "drive",
+              "animated": true,
+              "revealBeatId": "ch12_s03_b5",
+              "status": "success"
+            }
+          ],
+          "beats": [
+            {
+              "id": "ch12_s03_b1",
+              "triggerPhrase": "wound steel string",
+              "atSec": 10.1,
+              "label": "Step 1 · String",
+              "sublabel": "Tiny motion near the fingertips",
+              "focusNodeId": "string",
+              "status": "accent"
+            },
+            {
+              "id": "ch12_s03_b2",
+              "triggerPhrase": "coiled copper wire",
+              "atSec": 20.3,
+              "label": "Step 2 · Pickup",
+              "sublabel": "Magnetism turns pluck into current",
+              "focusNodeId": "pickup",
+              "status": "accent"
+            },
+            {
+              "id": "ch12_s03_b3",
+              "triggerPhrase": "rotary tone knobs",
+              "atSec": 28.6,
+              "label": "Step 3 · Tone Knob",
+              "sublabel": "Sculpting brightness before the amp",
+              "focusNodeId": "tone",
+              "status": "neutral"
+            },
+            {
+              "id": "ch12_s03_b4",
+              "triggerPhrase": "glowing glass vacuum",
+              "atSec": 45.2,
+              "label": "Step 4 · Tube Amp",
+              "sublabel": "Saturated warmth and long sustain",
+              "focusNodeId": "amp",
+              "status": "danger"
+            },
+            {
+              "id": "ch12_s03_b5",
+              "triggerPhrase": "paper speaker cone",
+              "atSec": 52.5,
+              "label": "Step 5 · Speaker",
+              "sublabel": "Quiet fingers fill the entire night",
+              "focusNodeId": "cone",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch12_s04",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Right beside the electric guitar arrived the physical format that gave teenage music its exact shape and speed: the seven-inch forty-five RPM single. Introduced by RCA Victor in nineteen forty-nine, this featherlight slice of vinyl replaced brittle, heavy ten-inch shellac discs that shattered easily if dropped on kitchen linoleum. Notice that wide signature center hole stamped straight through the label. Engineers designed it deliberately so automatic record changers and diner jukeboxes could stack and flip dozens of singles rapidly without catching or chipping. Spinning at forty-five revolutions every minute, each compact side offered roughly three and a half minutes of crisp punchy music — cheap enough for a high school student to buy on Saturday allowance money and tuck cleanly inside a stack carried over to a friend's porch. In effect, the forty-five RPM single turned songs into collectible pocket-sized artifacts, shaping pop urgency around the three-minute sprint so every guitar hook and vocal shout had to earn instant devotion before the groove ran out.",
+      "durationInSeconds": 76.7,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "VinylThreeMinuteTimer",
+          "props": {
+            "title": "How the Seven-Inch 45 RPM Single Shaped Pop",
+            "rpm": 45,
+            "diameterInch": 7,
+            "maxMinutes": "3:30",
+            "labelText": "7\" 45 SINGLE"
+          },
+          "beats": [
+            {
+              "id": "ch12_s04_b1",
+              "triggerPhrase": "forty-five RPM single",
+              "atSec": 9.2,
+              "label": "Tough Vinyl · 1949",
+              "sublabel": "Replaced fragile ten-inch shellac discs"
+            },
+            {
+              "id": "ch12_s04_b2",
+              "triggerPhrase": "wide signature center",
+              "atSec": 23.5,
+              "label": "Built for Jukeboxes",
+              "sublabel": "Large spindle hole enabled fast stacking"
+            },
+            {
+              "id": "ch12_s04_b3",
+              "triggerPhrase": "three and a",
+              "atSec": 43.3,
+              "label": "3:30 Per Side",
+              "sublabel": "Punchy groove built for replay urgency"
+            },
+            {
+              "id": "ch12_s04_b4",
+              "triggerPhrase": "collectible pocket-sized artifacts",
+              "atSec": 63.6,
+              "label": "Allowance Culture",
+              "sublabel": "Teens owned the hit singles directly"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch12_s05",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Pause a quiet moment to compare the three spinning formats sharing living rooms during the nineteen fifties, because format always molds the kind of music people write. The older ten-inch seventy-eight RPM shellac disc raced rapidly under a heavy steel needle, allowing barely three minutes per side before hitting the inner run-out groove. The bright seven-inch forty-five RPM single nudged that playtime slightly wider to about three and a half minutes while shrinking the disc to pocket size and doubling its durability for jukeboxes and slumber parties. Meanwhile, Columbia's twelve-inch thirty-three RPM long-playing album introduced delicate microgrooves capable of holding roughly twenty-two rich minutes on a single face. Notice how that split neatly divided twentieth-century listening in two. Long-playing albums invited unhurried grown-up immersion in living room armchairs, while tough little forty-fives belonged fiercely to energetic songs built to ignite a diner room in three unforgettable minutes and slip effortlessly into denim jackets heading toward the next porch party.",
+      "durationInSeconds": 74,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "comparison_bars",
+          "title": "Single-Side Playtime Across 1950s Disc Formats",
+          "accentWord": "Playtime",
+          "subtitle": "How groove geometry quietly split music into quick hit singles and unhurried albums",
+          "bars": [
+            {
+              "label": "10\" Shellac · 78 RPM (Fragile Classic)",
+              "value": 14,
+              "displayValue": "3:00 / side",
+              "tone": "muted",
+              "beatId": "ch12_s05_b1"
+            },
+            {
+              "label": "7\" Vinyl Single · 45 RPM (Jukebox Hit)",
+              "value": 16,
+              "displayValue": "3:30 / side",
+              "tone": "accent",
+              "beatId": "ch12_s05_b2"
+            },
+            {
+              "label": "12\" Vinyl LP · 33⅓ RPM (Album Suite)",
+              "value": 100,
+              "displayValue": "22:00 / side",
+              "tone": "secondary",
+              "beatId": "ch12_s05_b3"
+            }
+          ],
+          "beats": [
+            {
+              "id": "ch12_s05_b1",
+              "triggerPhrase": "seventy-eight RPM shellac",
+              "atSec": 13.8,
+              "label": "78 RPM · Old Guard",
+              "sublabel": "Heavy, brittle, barely three minutes"
+            },
+            {
+              "id": "ch12_s05_b2",
+              "triggerPhrase": "seven-inch forty-five RPM",
+              "atSec": 25.3,
+              "label": "45 RPM · Teen Single",
+              "sublabel": "Compact, durable, built for hit radio"
+            },
+            {
+              "id": "ch12_s05_b3",
+              "triggerPhrase": "thirty-three RPM long-playing",
+              "atSec": 41.5,
+              "label": "33 RPM · The LP",
+              "sublabel": "Microgrooves opened full album journeys"
+            },
+            {
+              "id": "ch12_s05_b4",
+              "triggerPhrase": "split neatly divided",
+              "atSec": 51.2,
+              "label": "Two Listening Worlds",
+              "sublabel": "Diner sprint versus armchair immersion"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch12_s06",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Contrary to tidy legends, rock and roll never arrived in one dazzling afternoon with a single famous haircut. It ignited slowly across Black churches, southern roadhouses, and late-night rhythm and blues sessions years before the phrase reached mainstream magazines. Listen back to Sister Rosetta Tharpe in the nineteen forties, flinging fiery gospel chords through a blazing electric guitar long before male rock icons held one. Listen to piano powerhouse Fats Domino rolling velvety New Orleans triplets, and to Ike Turner's band recording Rocket 88 in nineteen fifty-one with a wonderfully rattling, damaged amplifier cone pressed onto tape. Listen to Little Richard pounding upright keys like joyful thunder, turning ecstatic church shouts into pure Saturday electricity. When Cleveland disc jockey Alan Freed finally borrowed the old slang phrase rock and roll for his late radio show, he was not inventing a new fire. He was simply putting a bright label on sparks already lighting up the dark.",
+      "durationInSeconds": 72.6,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "night_rooftop",
+          "locationTag": "Memphis, New Orleans & Cleveland · 1945 – 1954",
+          "headline": "Sparks already lighting up the dark before the name",
+          "accentWord": "Sparks",
+          "beats": [
+            {
+              "id": "ch12_s06_b1",
+              "triggerPhrase": "Sister Rosetta Tharpe",
+              "atSec": 19.4,
+              "label": "Sister Rosetta Tharpe",
+              "sublabel": "Gospel joy wired into electric guitar"
+            },
+            {
+              "id": "ch12_s06_b2",
+              "triggerPhrase": "recording Rocket 88",
+              "atSec": 37.3,
+              "label": "Rocket 88 · 1951",
+              "sublabel": "Fuzz born from a rattled amp cone"
+            },
+            {
+              "id": "ch12_s06_b3",
+              "triggerPhrase": "Little Richard pounding",
+              "atSec": 45.6,
+              "label": "Little Richard & Fats",
+              "sublabel": "Ecstatic shouts meeting rolling triplets"
+            },
+            {
+              "id": "ch12_s06_b4",
+              "triggerPhrase": "jockey Alan Freed",
+              "atSec": 54.4,
+              "label": "Named on Radio",
+              "sublabel": "Late-night airwaves spread the phrase"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch12_s07",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Step back for a breath and gaze at the miraculous family tree converging right inside nineteen fifty-five. Rock and roll was never a purebred island; it was a joyous river junction where separated American neighborhoods finally splashed together in the same current. Down one steep bank rushed electric Chicago blues, gospel shouting, and rolling boogie-woogie piano — bringing fierce backbeat swing, raw honesty, and bent notes straight into rhythm and blues. Down the opposite bank hurried Appalachian fiddle tunes, country twang, and crisp hillbilly storytelling — bringing bright slap-back acoustic snap and nimble narrative lyrics. When brave small studios in Memphis, Chicago, and New Orleans pressed those streams straight onto forty-five RPM singles, rock and roll leaped outward at astonishing speed, splitting soon afterward into glittering teen pop, surf guitar, soul, and the British Invasion bands tuning radios across the Atlantic ocean. Every branch proved music grows strongest when borders dissolve and young players borrow freely across fences adults once guarded closely with strict radio formats.",
+      "durationInSeconds": 77.2,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "GenreFamilyTreeCanvas",
+          "props": {
+            "title": "The Convergence That Forged Rock and Roll",
+            "nodes": [
+              {
+                "id": "roots",
+                "label": "Blues & Folk Roots",
+                "era": "1900s",
+                "x": 150,
+                "y": 235,
+                "stage": 0
+              },
+              {
+                "id": "gospel",
+                "label": "Gospel & Boogie",
+                "era": "1930s",
+                "x": 400,
+                "y": 140,
+                "stage": 1
+              },
+              {
+                "id": "country",
+                "label": "Country & Twang",
+                "era": "1930s",
+                "x": 400,
+                "y": 330,
+                "stage": 1
+              },
+              {
+                "id": "rnb",
+                "label": "Electric R&B",
+                "era": "1948",
+                "x": 650,
+                "y": 140,
+                "stage": 2
+              },
+              {
+                "id": "rockabilly",
+                "label": "Hillbilly Boogie",
+                "era": "1951",
+                "x": 650,
+                "y": 330,
+                "stage": 2
+              },
+              {
+                "id": "rock",
+                "label": "Rock and Roll",
+                "era": "1955",
+                "x": 910,
+                "y": 235,
+                "stage": 3
+              },
+              {
+                "id": "brit",
+                "label": "British Invasion",
+                "era": "1964",
+                "x": 1120,
+                "y": 150,
+                "stage": 4
+              },
+              {
+                "id": "soulpop",
+                "label": "Soul · Surf · Pop",
+                "era": "1960s",
+                "x": 1120,
+                "y": 320,
+                "stage": 4
+              }
+            ],
+            "edges": [
+              {
+                "from": "roots",
+                "to": "gospel",
+                "stage": 1
+              },
+              {
+                "from": "roots",
+                "to": "country",
+                "stage": 1
+              },
+              {
+                "from": "gospel",
+                "to": "rnb",
+                "stage": 2
+              },
+              {
+                "from": "country",
+                "to": "rockabilly",
+                "stage": 2
+              },
+              {
+                "from": "rnb",
+                "to": "rock",
+                "stage": 3
+              },
+              {
+                "from": "rockabilly",
+                "to": "rock",
+                "stage": 3
+              },
+              {
+                "from": "rock",
+                "to": "brit",
+                "stage": 4
+              },
+              {
+                "from": "rock",
+                "to": "soulpop",
+                "stage": 4
+              }
+            ]
+          },
+          "beats": [
+            {
+              "id": "ch12_s07_b1",
+              "triggerPhrase": "joyous river junction",
+              "atSec": 12.9,
+              "label": "Stage 1 · Shared Roots",
+              "sublabel": "Blues and rural folk feeding both banks"
+            },
+            {
+              "id": "ch12_s07_b2",
+              "triggerPhrase": "rolling boogie-woogie piano",
+              "atSec": 24.4,
+              "label": "Stage 2 · Gospel & Country",
+              "sublabel": "Raw church fire and bright narrative twang"
+            },
+            {
+              "id": "ch12_s07_b3",
+              "triggerPhrase": "pressed those streams",
+              "atSec": 48.4,
+              "label": "Stage 3 · Electrified Merge",
+              "sublabel": "R&B and rockabilly meet in Memphis"
+            },
+            {
+              "id": "ch12_s07_b4",
+              "triggerPhrase": "roll leaped outward",
+              "atSec": 53,
+              "label": "Stage 4 · Ignition 1955",
+              "sublabel": "A global teen earthquake begins"
+            },
+            {
+              "id": "ch12_s07_b5",
+              "triggerPhrase": "the British Invasion",
+              "atSec": 60.8,
+              "label": "Stage 5 · Global Waves",
+              "sublabel": "Surf, soul, and Liverpool bands listening in"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch12_s08",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "embers",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "If you want to understand the physical heartbeat separating classic march music from rock and roll in two quiet seconds, clap your hands softly right now. Classical waltzes and old parade marches plant their heaviest weight on beats ONE and three — firm, dignified, obedient like boots marching squarely down an avenue. Rock and roll reached over and flipped the accent straight onto beats TWO and four: the unmistakable snare crack known as the backbeat. That simple sideways tilt changes the entire posture of the human body. Instead of pushing downward into the floorboards, the rhythm lifts your shoulders upward between steps, creating an irresistible spring that makes sitting completely still nearly impossible. Every jukebox floor shake, every car steering wheel tap, every stadium crowd clapping high above its head traces straight back to those two off-center beats. One small shift in emphasis turned polite listening into motion, inviting wooden gymnasium floors, chrome diners, and sunlit dashboards everywhere to keep restless new time together.",
+      "durationInSeconds": 76.3,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "The Secret of the Groove",
+          "lines": [
+            {
+              "text": "Marches sit heavy",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "ch12_s08_b1"
+            },
+            {
+              "text": "on beats ONE and three.",
+              "size": "large",
+              "tone": "ink",
+              "beatId": "ch12_s08_b2"
+            },
+            {
+              "text": "Rock lifted the pulse",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "ch12_s08_b3"
+            },
+            {
+              "text": "onto TWO and four.",
+              "accentWord": "TWO and four.",
+              "size": "hero",
+              "tone": "accent",
+              "beatId": "ch12_s08_b4"
+            }
+          ],
+          "footerNote": "The backbeat turned sitting still into irresistible forward motion",
+          "beats": [
+            {
+              "id": "ch12_s08_b1",
+              "triggerPhrase": "heaviest weight on",
+              "atSec": 15.7,
+              "label": "Beats 1 & 3",
+              "sublabel": "Downward stability of parade marches"
+            },
+            {
+              "id": "ch12_s08_b2",
+              "triggerPhrase": "flipped the accent",
+              "atSec": 26.7,
+              "label": "The Flip",
+              "sublabel": "Snare drum snaps on the off-beats"
+            },
+            {
+              "id": "ch12_s08_b3",
+              "triggerPhrase": "as the backbeat",
+              "atSec": 33.2,
+              "label": "The Backbeat",
+              "sublabel": "Shoulders lift between steady steps"
+            },
+            {
+              "id": "ch12_s08_b4",
+              "triggerPhrase": "polite listening into",
+              "atSec": 66.4,
+              "label": "Instant Motion",
+              "sublabel": "Born on diner floors and car radios"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch12_s09",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "rain",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "No architect drew the blueprint of rock and roll more cleanly than Chuck Berry, a dazzling St. Louis storyteller who blended crisp country guitar snap with surging rhythm and blues drive. In May of nineteen fifty-five, Maybellene tore out of car radios with the roar of V-eight engines racing rain-slick asphalt. Over the next three miraculous years, Berry invented nearly the entire vocabulary of the electric rock guitar — double-stop string bends sliding cleanly up the neck, shimmering chugging riffs echoing freight trains, and ringing introductions recognizable in two seconds flat. Even more remarkably, he sang clear, witty, razor-sharp diction aimed straight at teenage life: school bells, jukebox quarters, shiny convertibles, and dreaming of California highways. When future legends from Liverpool to California picked up electric guitars in the nineteen sixties, almost every finger shape they learned first began quietly inside Chuck Berry's clean golden records, echoing across garages, church basements, and late-night bedrooms far beyond the Mississippi River.",
+      "durationInSeconds": 74,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "rain_window",
+          "locationTag": "St. Louis & Chicago · 1955 – 1958",
+          "headline": "The poet of highways and ringing guitar intros",
+          "accentWord": "highways",
+          "beats": [
+            {
+              "id": "ch12_s09_b1",
+              "triggerPhrase": "than Chuck Berry",
+              "atSec": 5.1,
+              "label": "Chuck Berry",
+              "sublabel": "Country snap fused with R&B urgency"
+            },
+            {
+              "id": "ch12_s09_b2",
+              "triggerPhrase": "roar of V-eight",
+              "atSec": 20.3,
+              "label": "Maybellene · 1955",
+              "sublabel": "Cars and rain-slick roads on AM radio"
+            },
+            {
+              "id": "ch12_s09_b3",
+              "triggerPhrase": "double-stop string bends",
+              "atSec": 31.8,
+              "label": "Guitar Vocabulary",
+              "sublabel": "Two-second intros shaped rock forever"
+            },
+            {
+              "id": "ch12_s09_b4",
+              "triggerPhrase": "straight at teenage",
+              "atSec": 46.5,
+              "label": "Teen Poet",
+              "sublabel": "School bells, quarters, and open highways"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch12_s10",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Equally remarkable was the nimble new pathway carrying a daring new song straight past stiff corporate gatekeepers. Before nineteen fifty, major New York record companies controlled most hit music from studio to living room. In the mid-fifties, gritty independent labels — Sun in Memphis, Chess in Chicago, Atlantic in New York, Specialty in Los Angeles — broke that monopoly wide open. Watch the five swift hops of a nineteen fifty-five hit single. First, a raw young trio stepped inside a tiny storefront studio and cut lightning straight to magnetic tape in two takes. Second, local pressing plants stamped thousands of glossy forty-five RPM discs overnight. Third, tireless promoters drove acetate copies directly to bold regional disc jockeys spinning late-night AM radio. Fourth, glowing jukeboxes stocked those winning discs across diners and soda shops. Fifth, teenagers carried the exact same record home inside a brown paper sleeve to spin beneath bedroom lamps, sharing fresh rebellion straight across the neighborhood before big corporate catalogs ever caught up.",
+      "durationInSeconds": 76.7,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "How an Independent Hit Bypassed the Gatekeepers",
+          "accentWord": "Gatekeepers",
+          "nodes": [
+            {
+              "id": "indie",
+              "label": "Indie Studio",
+              "sublabel": "Sun · Chess · Atlantic",
+              "x": 220,
+              "y": 420,
+              "shape": "box",
+              "initialState": "active",
+              "revealBeatId": "ch12_s10_b1"
+            },
+            {
+              "id": "press",
+              "label": "Pressing Plant",
+              "sublabel": "Glossy 45s overnight",
+              "x": 510,
+              "y": 300,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "ch12_s10_b2"
+            },
+            {
+              "id": "dj",
+              "label": "Regional DJ",
+              "sublabel": "Late-night AM spin",
+              "x": 800,
+              "y": 420,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "ch12_s10_b3"
+            },
+            {
+              "id": "juke",
+              "label": "Diner Jukebox",
+              "sublabel": "Nickel democracy",
+              "x": 1090,
+              "y": 300,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "ch12_s10_b4"
+            },
+            {
+              "id": "room",
+              "label": "Teen Bedroom",
+              "sublabel": "Paper sleeve home",
+              "x": 1380,
+              "y": 420,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "ch12_s10_b5"
+            }
+          ],
+          "edges": [
+            {
+              "id": "ih1",
+              "from": "indie",
+              "to": "press",
+              "label": "master",
+              "animated": true,
+              "revealBeatId": "ch12_s10_b2",
+              "status": "active"
+            },
+            {
+              "id": "ih2",
+              "from": "press",
+              "to": "dj",
+              "label": "promo copy",
+              "animated": true,
+              "revealBeatId": "ch12_s10_b3",
+              "status": "active"
+            },
+            {
+              "id": "ih3",
+              "from": "dj",
+              "to": "juke",
+              "label": "buzz",
+              "animated": true,
+              "revealBeatId": "ch12_s10_b4",
+              "status": "normal"
+            },
+            {
+              "id": "ih4",
+              "from": "juke",
+              "to": "room",
+              "label": "buy 45",
+              "animated": true,
+              "revealBeatId": "ch12_s10_b5",
+              "status": "success"
+            }
+          ],
+          "beats": [
+            {
+              "id": "ch12_s10_b1",
+              "triggerPhrase": "Sun in Memphis",
+              "atSec": 18.9,
+              "label": "Step 1 · Storefront Tape",
+              "sublabel": "Small studios caught raw two-take sparks",
+              "focusNodeId": "indie",
+              "status": "accent"
+            },
+            {
+              "id": "ch12_s10_b2",
+              "triggerPhrase": "local pressing plants",
+              "atSec": 43.3,
+              "label": "Step 2 · Fast Pressing",
+              "sublabel": "Vinyl shipped locally overnight",
+              "focusNodeId": "press",
+              "status": "accent"
+            },
+            {
+              "id": "ch12_s10_b3",
+              "triggerPhrase": "bold regional disc",
+              "atSec": 52.1,
+              "label": "Step 3 · Nighttime DJs",
+              "sublabel": "Taste traveled faster than boardrooms",
+              "focusNodeId": "dj",
+              "status": "neutral"
+            },
+            {
+              "id": "ch12_s10_b4",
+              "triggerPhrase": "glowing jukeboxes stocked",
+              "atSec": 56.2,
+              "label": "Step 4 · Jukebox Proof",
+              "sublabel": "Coins voted instantly for replay",
+              "focusNodeId": "juke",
+              "status": "accent"
+            },
+            {
+              "id": "ch12_s10_b5",
+              "triggerPhrase": "brown paper sleeve",
+              "atSec": 65.9,
+              "label": "Step 5 · Owned at Home",
+              "sublabel": "Played until the grooves turned gray",
+              "focusNodeId": "room",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch12_s11",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "embers",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "When young Elvis Presley stepped into Sun Studio in nineteen fifty-four and casually sped up an old Arthur Crudup blues called That's All Right, look at the simple kinetic arithmetic powering that burst of youthful joy. Take a classic blues twelve-bar cycle and push its tempo briskly upward near one hundred sixty beats every single minute. Divide those one hundred sixty beats across four beats per measure, and suddenly forty crisp bars race past every sixty seconds. Stretch that racing sprint across a classic two-and-a-half-minute forty-five RPM single, and your ear rides four hundred surging pulses — one hundred tight measures — packed inside one shimmering burst before the needle lifts. No wasted introductions. No languid eight-minute orchestral overtures. Just immediate spark, bright guitar echo bouncing softly off studio ceiling tiles, and enough breathless momentum to make listeners drop another nickel straight into the glowing slot, watching the polished steel arm lift and spin that crackling burst of electricity all over again.",
+      "durationInSeconds": 75.4,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "worked_math",
+          "title": "Kinetic Arithmetic of a Fast 45 RPM Single",
+          "accentWord": "45 RPM",
+          "subtitle": "How brisk rockabilly tempo packed enormous energy into two and a half minutes",
+          "mathSteps": [
+            {
+              "expression": "Brisk Tempo",
+              "result": "160 BPM",
+              "note": "Far faster than a slow late-night parlor ballad",
+              "beatId": "ch12_s11_b1"
+            },
+            {
+              "expression": "160 beats ÷ 4 beats per bar",
+              "result": "40 bars / min",
+              "note": "Compact chords rush smoothly beneath the vocal",
+              "beatId": "ch12_s11_b2"
+            },
+            {
+              "expression": "160 BPM × 2.5 minutes",
+              "result": "400 beats",
+              "note": "A whole hundred-bar burst before the needle lifts",
+              "beatId": "ch12_s11_b3"
+            },
+            {
+              "expression": "Zero wasted intro + hook right away",
+              "result": "Instant replay",
+              "note": "Built to earn another nickel inside the jukebox",
+              "beatId": "ch12_s11_b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "ch12_s11_b1",
+              "triggerPhrase": "one hundred sixty",
+              "atSec": 22.6,
+              "label": "Fast Tempo",
+              "sublabel": "Pushing blues toward sprint speed"
+            },
+            {
+              "id": "ch12_s11_b2",
+              "triggerPhrase": "forty crisp bars",
+              "atSec": 31.8,
+              "label": "40 Bars / Min",
+              "sublabel": "Momentum never drags or stalls"
+            },
+            {
+              "id": "ch12_s11_b3",
+              "triggerPhrase": "four hundred surging",
+              "atSec": 42.4,
+              "label": "400 Pulses",
+              "sublabel": "One tight two-and-a-half-minute ride"
+            },
+            {
+              "id": "ch12_s11_b4",
+              "triggerPhrase": "drop another nickel",
+              "atSec": 63.6,
+              "label": "Built for Replay",
+              "sublabel": "Short enough to crave immediately again"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch12_s12",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Slowly now, let midnight settle over that glowing roadside diner as the final vinyl single clicks gently to its center run-out groove. The tonearm lifts silently back to rest. Outside in the cooling dark, neon hums softer against wet asphalt, and inside bedrooms across a whole continent, cardboard record cases lie open beside glowing transistor radios. Pause to see how far we have traveled across these four chapters. From quiet call-and-response echoing across southern fields, to a whisper caught on a ribbon microphone, to three honest chords scribbled beside rain-streaked glass, to pocket-sized forty-five RPM discs owned fiercely by the young — modern song had finally gathered every piece of its voice. Rhythm, intimacy, literary truth, and electric fire were now standing together on the exact same stage. Ahead lies the dawn of multi-track studios, where imagination would start layering entire invisible worlds right inside the tape, turning lonely control rooms into cathedrals of echo and endless sonic possibility.",
+      "durationInSeconds": 74,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "horizon_minimal",
+          "locationTag": "After Midnight · End of Era Three",
+          "headline": "Rhythm, intimacy, truth, and electric fire",
+          "accentWord": "electric fire",
+          "beats": [
+            {
+              "id": "ch12_s12_b1",
+              "triggerPhrase": "tonearm lifts silently",
+              "atSec": 10.6,
+              "label": "Midnight Quiet",
+              "sublabel": "The jukebox rests after a decade of fire"
+            },
+            {
+              "id": "ch12_s12_b2",
+              "triggerPhrase": "quiet call-and-response",
+              "atSec": 31.8,
+              "label": "Four Threads Joined",
+              "sublabel": "Blues, mics, folk truth, and rock singles"
+            },
+            {
+              "id": "ch12_s12_b3",
+              "triggerPhrase": "exact same stage",
+              "atSec": 57.6,
+              "label": "Modern Song Ready",
+              "sublabel": "Every foundational piece now alive"
+            },
+            {
+              "id": "ch12_s12_b4",
+              "triggerPhrase": "multi-track studios",
+              "atSec": 61.3,
+              "label": "Next · The Studio Era",
+              "sublabel": "Layering invisible worlds on magnetic tape"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

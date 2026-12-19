@@ -1,0 +1,1289 @@
+{
+  "chapterIndex": 17,
+  "chapterTitle": "Global Song Engines — Bollywood, Reggae, Latin & K-Pop",
+  "scenes": [
+    {
+      "id": "ch17_s01",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "rain",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Picture a warm monsoon evening in Bombay during the early nineteen fifties, rain tapping gently against the tin roof of a packed cinema hall. Inside, the projector hums in the dark, painting glowing black and white shadows across hundreds of upturned faces. Suddenly, the hero pauses beneath a dripping streetlight, and without a single orchestra pit in sight, a vast wave of violins, soft flutes, and a single breathtaking human voice fills the humid air. Nobody in the room thinks it strange that a story about love or longing stops for four minutes to sing. In fact, that song is the beating heart of the film itself, the memory people carry home along wet cobblestones after the credits fade. For decades, western listeners pictured modern pop as a single road running between Memphis, Liverpool, and New York. Yet across the oceans, four extraordinary song engines were quietly reshaping how the entire planet dances, remembers, and dreams inside melody.",
+      "durationInSeconds": 73.5,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "CHAPTER 17 · GLOBAL SONG ENGINES",
+          "headline": "Four Rivers of Modern Melody",
+          "accentWord": "Four",
+          "subline": "How Bollywood, Reggae, Latin Dembow, and K-Pop rebuilt the grammar of popular song",
+          "timestampTag": "1950s — Present"
+        }
+      }
+    },
+    {
+      "id": "ch17_s02",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "To understand the Indian film song, step away from the cinema screen and into a quiet Mumbai recording room smelling faintly of cardamom tea and warm vacuum tubes. Here stands a playback singer, barefoot on a woven rug before a tall condenser microphone, eyes closed, reading Urdu or Hindi poetry from a pencil-marked notebook. In classic Bollywood, the actor on screen rarely sings live. Instead, a specialized vocalist records the song weeks earlier, pouring theatrical grace, delicate vocal ornaments, and intimate breath control into every line. Later, the actor lip-syncs beneath monsoon fans or painted gardens, lending a face to an invisible voice. Voices like Lata Mangeshkar, Mohammed Rafi, Kishore Kumar, and Asha Bhosle became household companions across South Asia, East Africa, and the Middle East. Because radio broadcasts reached villages far beyond movie theaters, a single soundtrack tape acted as the national hit machine, carrying poetry directly into kitchens, buses, and sleepy courtyards every single night.",
+      "durationInSeconds": 73.1,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "warm_desk",
+          "locationTag": "MUMBAI RECORDING ROOM · 1958",
+          "headline": "The Invisible Voice Behind the Screen",
+          "accentWord": "Invisible",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "quiet Mumbai recording",
+              "atSec": 6,
+              "label": "Studio First",
+              "sublabel": "Songs recorded before cameras roll"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "playback singer",
+              "atSec": 18,
+              "label": "Playback Art",
+              "sublabel": "Specialized vocalists deliver nuance"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "actor lip-syncs",
+              "atSec": 36,
+              "label": "Cinema Mirror",
+              "sublabel": "Faces carry the recorded voice"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "national hit machine",
+              "atSec": 62,
+              "label": "Shared Soundtrack",
+              "sublabel": "Films functioned as pop radio"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch17_s03",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "none",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Even the blueprint of a Hindi film song breathes differently from a standard western verse and chorus. Rather than racing straight toward one loud hook, a classic Bollywood composition unfolds like a short walk through an evening garden. It begins with a gentle instrumental prelude, inviting the listener into the mood before any words arrive. Then comes the mukhda, literally the face of the song, a memorable opening refrain that establishes the melodic core and emotional tint. Between the poetic verses, known as antaras, the music opens into lush instrumental interludes, each written with its own distinct melody so the cinema camera can glide across hills, corridors, or changing seasons. When the antara climbs higher in pitch, it builds a gentle tension that makes the return to the familiar mukhda feel like coming home. This cyclical form allowed classical ragas, folk drums, and western strings to coexist gracefully inside a single unforgettable five-minute frame that listeners still hum quietly decades later.",
+      "durationInSeconds": 74.9,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "SongStructureTimeline",
+          "props": {
+            "title": "Bollywood Mukhda-Antara vs. Western Pop",
+            "rows": [
+              {
+                "era": "Classic Bollywood · 1960s",
+                "duration": "5:15",
+                "blocks": [
+                  {
+                    "label": "Prelude",
+                    "weight": 12,
+                    "tone": "muted"
+                  },
+                  {
+                    "label": "Mukhda",
+                    "weight": 16,
+                    "tone": "accent"
+                  },
+                  {
+                    "label": "Interlude",
+                    "weight": 16,
+                    "tone": "success"
+                  },
+                  {
+                    "label": "Antara 1",
+                    "weight": 18,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "Mukhda",
+                    "weight": 12,
+                    "tone": "accent"
+                  },
+                  {
+                    "label": "Interlude",
+                    "weight": 12,
+                    "tone": "success"
+                  },
+                  {
+                    "label": "Antara 2",
+                    "weight": 14,
+                    "tone": "secondary"
+                  }
+                ]
+              },
+              {
+                "era": "Western Radio Pop · 1965",
+                "duration": "2:50",
+                "blocks": [
+                  {
+                    "label": "Intro",
+                    "weight": 8,
+                    "tone": "muted"
+                  },
+                  {
+                    "label": "Verse",
+                    "weight": 20,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "Chorus",
+                    "weight": 18,
+                    "tone": "accent"
+                  },
+                  {
+                    "label": "Verse 2",
+                    "weight": 20,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "Bridge",
+                    "weight": 14,
+                    "tone": "danger"
+                  },
+                  {
+                    "label": "Chorus",
+                    "weight": 20,
+                    "tone": "accent"
+                  }
+                ]
+              },
+              {
+                "era": "Modern K-Pop Single · 2024",
+                "duration": "3:05",
+                "blocks": [
+                  {
+                    "label": "Hook",
+                    "weight": 10,
+                    "tone": "accent"
+                  },
+                  {
+                    "label": "Verse",
+                    "weight": 16,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "Rap",
+                    "weight": 14,
+                    "tone": "danger"
+                  },
+                  {
+                    "label": "Pre",
+                    "weight": 12,
+                    "tone": "muted"
+                  },
+                  {
+                    "label": "Chorus",
+                    "weight": 18,
+                    "tone": "accent"
+                  },
+                  {
+                    "label": "Dance Break",
+                    "weight": 16,
+                    "tone": "success"
+                  },
+                  {
+                    "label": "Out",
+                    "weight": 14,
+                    "tone": "accent"
+                  }
+                ]
+              }
+            ]
+          },
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "instrumental prelude",
+              "atSec": 12,
+              "label": "The Opening Prelude",
+              "sublabel": "Sets scene mood before the lyric begins"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "the mukhda",
+              "atSec": 21,
+              "label": "Mukhda · The Face",
+              "sublabel": "Returning refrain anchors every verse"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "lush instrumental interludes",
+              "atSec": 34,
+              "label": "Wandering Interludes",
+              "sublabel": "Unique melodies bridge emotional scenes"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "cyclical form allowed",
+              "atSec": 60,
+              "label": "Cyclical Form",
+              "sublabel": "Ragas, folk rhythm, and orchestra unite"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch17_s04",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "What made those golden-age film orchestras so endlessly inventive was their fearless curiosity. Composers such as Shankar Jaikishan, S. D. Burman, and later A. R. Rahman treated the studio floor like a crossroads where distant worlds could hold a polite conversation. A song might anchor its melody inside a centuries-old classical raga, borrowing its microtonal sighs and late-night serenity. Underneath, a dholak or tabla drum provided a crisp, rolling heartbeat rooted in village harvest dances. Then, around the edges, arrangers wove in Goan jazz horns, sweeping European violins, Spanish acoustic guitars, or even crisp accordion lines drifting down from café music. Nothing felt forced because the vocal melody remained the serene center of gravity, guiding every borrowed color into one unified emotional story. Decades later, when digital synthesizers and London hip-hop beats arrived in Chennai and Mumbai studios, that same open-hearted synthesis kept Indian cinema songs vibrantly modern, deeply rooted, and warmly recognizable across every generation.",
+      "durationInSeconds": 72.6,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "The Golden-Age Film Song Engine",
+          "accentWord": "Engine",
+          "nodes": [
+            {
+              "id": "raga",
+              "label": "Classical Raga",
+              "sublabel": "Modal melody & mood",
+              "x": 280,
+              "y": 240,
+              "shape": "box",
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "tabla",
+              "label": "Tabla & Dholak",
+              "sublabel": "Folk rhythmic pulse",
+              "x": 280,
+              "y": 460,
+              "shape": "box",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "center",
+              "label": "Playback Voice",
+              "sublabel": "Emotional center",
+              "x": 790,
+              "y": 350,
+              "shape": "circle",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "global",
+              "label": "Jazz & Strings",
+              "sublabel": "Global harmonic color",
+              "x": 1280,
+              "y": 240,
+              "shape": "box",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "cinema",
+              "label": "Cinema Soundtrack",
+              "sublabel": "Pan-regional reach",
+              "x": 1280,
+              "y": 460,
+              "shape": "pill",
+              "revealBeatId": "b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "raga",
+              "to": "center",
+              "label": "contour",
+              "animated": true,
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "e2",
+              "from": "tabla",
+              "to": "center",
+              "label": "pulse",
+              "animated": true,
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "e3",
+              "from": "global",
+              "to": "center",
+              "label": "arrangement",
+              "animated": true,
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "e4",
+              "from": "center",
+              "to": "cinema",
+              "label": "broadcast",
+              "animated": true,
+              "revealBeatId": "b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "classical raga",
+              "atSec": 18,
+              "label": "Raga Core",
+              "sublabel": "Centuries-old modal mood"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "dholak or tabla",
+              "atSec": 29,
+              "label": "Tactile Rhythm",
+              "sublabel": "Village pulse beneath cinema gloss"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "Goan jazz horns",
+              "atSec": 39,
+              "label": "Borderless Orchestration",
+              "sublabel": "Global textures around one voice"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "open-hearted synthesis",
+              "atSec": 62,
+              "label": "Living Continuity",
+              "sublabel": "Still thriving in modern studios"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch17_s05",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Pause for a quiet moment and notice a pattern repeating all across our musical century. Whenever a community builds its own recording system, its own gathering place, and its own rhythmic heartbeat, it does not merely imitate an imported hit song. Instead, it quietly bends the tools until the music sounds like the air of its own neighborhood. In Bombay, the movie theater became the radio station and concert hall rolled into one luminous room. On a much smaller island half a world away, something equally astonishing was unfolding outdoors under the warm Caribbean night sky. There, no glittering cinema palaces were needed at all. All it took was a pair of wooden speaker cabinets tall enough to rattle tin fences, a stack of rare vinyl seven-inch records, a generator humming gently behind a hibiscus hedge, and a crowd waiting to feel the bass move straight through their ribs into the earth beneath their feet.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "A GLOBAL PATTERN",
+          "lines": [
+            {
+              "text": "Pop music never belonged",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "text": "to a single city.",
+              "accentWord": "single",
+              "size": "hero",
+              "tone": "ink",
+              "beatId": "b2"
+            },
+            {
+              "text": "Every local room bends the tools",
+              "size": "large",
+              "tone": "accent",
+              "beatId": "b3"
+            },
+            {
+              "text": "until the bass sounds like home.",
+              "size": "large",
+              "tone": "ink",
+              "beatId": "b4"
+            }
+          ],
+          "footerNote": "From Mumbai soundstages to Kingston street corners",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "pattern repeating all",
+              "atSec": 6,
+              "label": "Decentralized Innovation",
+              "sublabel": "Many centers reshape song form"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "its own rhythmic",
+              "atSec": 14,
+              "label": "Local Tools",
+              "sublabel": "Community spaces drive new sounds"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "smaller island half",
+              "atSec": 36,
+              "label": "Toward Jamaica",
+              "sublabel": "Outdoor sound systems emerge"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "bass move straight",
+              "atSec": 64,
+              "label": "Physical Sound",
+              "sublabel": "Music felt through chest and floor"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch17_s06",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Step into West Kingston, Jamaica, during the late nineteen sixties, where the humid night smells of sea salt, charcoal smoke, and dusty concrete cooling after sunset. Because many families could not afford expensive record players at home, music gathered on open lawns inside giant mobile speaker rigs called sound systems. At first, selectors spun American rhythm and blues imported from New Orleans. When those imports slowed down, local producers began pressing their own ska, rocksteady, and soon reggae records. Notice the gentle magic of the reggae beat: where rock drums pound squarely on the downbeat, reggae leaves the first beat wide open like a calm breath. The guitar and organ clip softly on the offbeats, creating a buoyant sway that feels unhurried yet deeply magnetic. Meanwhile, the bass guitar steps forward to carry the true melody, wrapping warm low notes around every listener like a velvet blanket humming steadily under the tropical stars until morning.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "night_rooftop",
+          "locationTag": "WEST KINGSTON, JAMAICA · 1969",
+          "headline": "Space Between the Beats",
+          "accentWord": "Space",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "giant mobile speaker",
+              "atSec": 18,
+              "label": "Sound Systems",
+              "sublabel": "Neighborhood dance floors outdoors"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "leaves the first",
+              "atSec": 36,
+              "label": "The Open One",
+              "sublabel": "Silence creates forward pull"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "guitar and organ",
+              "atSec": 48,
+              "label": "Offbeat Skank",
+              "sublabel": "Buoyant, unhurried sway"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "bass guitar steps",
+              "atSec": 60,
+              "label": "Melodic Bass",
+              "sublabel": "Low frequencies lead the song"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch17_s07",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Then came one of the quietest revolutions in the entire history of recorded music, born inside a modest living-room studio on Dromilly Avenue in Kingston. An electronics repairman named Osbourne Ruddock, remembered fondly as King Tubby, began flipping the flip sides of reggae singles into shadowy, hypnotic landscapes called dub. Instead of recording a new band, Tubby treated the mixing console itself as a living musical instrument. With nimble fingers on sliding faders and homemade switches, he would abruptly drop out the lead vocal, leave the bass and snare floating alone, then send a single horn note echoing across an endless corridor of tape delay and metallic spring reverb. Producers like Lee Scratch Perry pushed the spell even further, burying birdsong, shattered glass, and whistling winds inside warm analog hiss. Before hip-hop, house, or electronic dance music even had names, Jamaican dub taught the world that subtracting sound could feel even larger than adding it.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "The Dub Console — First Modern Remix Studio",
+          "accentWord": "Remix",
+          "nodes": [
+            {
+              "id": "tape",
+              "label": "Multitrack Tape",
+              "sublabel": "Bass, drum, horn stems",
+              "x": 260,
+              "y": 350,
+              "shape": "box",
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "console",
+              "label": "King Tubby Console",
+              "sublabel": "Live mute & fader play",
+              "x": 640,
+              "y": 350,
+              "shape": "circle",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "delay",
+              "label": "Tape Delay",
+              "sublabel": "Ghostly rhythmic echoes",
+              "x": 1030,
+              "y": 240,
+              "shape": "box",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "reverb",
+              "label": "Spring Reverb",
+              "sublabel": "Deep cavern space",
+              "x": 1030,
+              "y": 460,
+              "shape": "box",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "version",
+              "label": "B-Side Dub Version",
+              "sublabel": "Blueprint for remix culture",
+              "x": 1340,
+              "y": 350,
+              "shape": "pill",
+              "revealBeatId": "b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "tape",
+              "to": "console",
+              "label": "stems",
+              "animated": true,
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "e2",
+              "from": "console",
+              "to": "delay",
+              "label": "send",
+              "animated": true,
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "e3",
+              "from": "console",
+              "to": "reverb",
+              "label": "splash",
+              "animated": true,
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "e4",
+              "from": "delay",
+              "to": "version",
+              "animated": true,
+              "revealBeatId": "b4"
+            },
+            {
+              "id": "e5",
+              "from": "reverb",
+              "to": "version",
+              "animated": true,
+              "revealBeatId": "b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "shadowy, hypnotic landscapes",
+              "atSec": 18,
+              "label": "Birth of Dub",
+              "sublabel": "Flipping B-sides into new worlds"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "mixing console itself",
+              "atSec": 27,
+              "label": "Studio as Instrument",
+              "sublabel": "Faders and mutes played live"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "tape delay and",
+              "atSec": 43,
+              "label": "Echo & Space",
+              "sublabel": "Spring reverb stretches time"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "subtracting sound could",
+              "atSec": 64,
+              "label": "The Power of Space",
+              "sublabel": "Direct ancestor of modern remixing"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch17_s08",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "none",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "It is remarkable how each of these four global engines leaned into a completely different musical center of gravity, like four compass points balancing a shared world. Think about their typical pulse and pace, measured calmly in beats per minute alongside their signature songwriting length. Reggae settles softly around seventy to eighty-five beats per minute, leaving generous pockets of air where the bass can sigh and sway. Latin reggaeton and dembow glide steadily between ninety and ninety-eight beats per minute, warm enough to stroll along and firm enough to fill a midnight courtyard with gentle motion. Classic golden-age Bollywood ballads often unspool gracefully over five full minutes, taking time to weave prelude, poetry, and cinematic interludes into one complete story. Meanwhile, modern K-Pop sprints brightly near one hundred ten to one hundred thirty beats per minute, packing crisp section changes into barely three minutes. Different tempos, different lengths, yet every single engine discovered its own unmistakable emotional doorway.",
+      "durationInSeconds": 73.5,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "comparison_bars",
+          "title": "Typical Pulse Across Four Global Song Engines",
+          "accentWord": "Pulse",
+          "subtitle": "Approximate midpoint tempo in beats per minute (BPM)",
+          "bars": [
+            {
+              "label": "Reggae / Dub",
+              "value": 78,
+              "displayValue": "~78 BPM",
+              "tone": "secondary",
+              "beatId": "b1"
+            },
+            {
+              "label": "Dembow / Reggaeton",
+              "value": 94,
+              "displayValue": "~94 BPM",
+              "tone": "accent",
+              "beatId": "b2"
+            },
+            {
+              "label": "Classic Bollywood",
+              "value": 102,
+              "displayValue": "~102 BPM",
+              "tone": "success",
+              "beatId": "b3"
+            },
+            {
+              "label": "Modern K-Pop",
+              "value": 122,
+              "displayValue": "~122 BPM",
+              "tone": "accent",
+              "beatId": "b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "Reggae settles softly",
+              "atSec": 21,
+              "label": "Reggae · Unhurried Sway",
+              "sublabel": "Generous space for bass and echo"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "Latin reggaeton and",
+              "atSec": 32,
+              "label": "Dembow · Rolling Warmth",
+              "sublabel": "Steady hypnotic hip-sway tempo"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "Classic golden-age Bollywood",
+              "atSec": 45,
+              "label": "Bollywood · Narrative Arc",
+              "sublabel": "Room for preludes and orchestral shifts"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "modern K-Pop sprints",
+              "atSec": 58,
+              "label": "K-Pop · High-Precision Drive",
+              "sublabel": "Tight multi-section pop choreography"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch17_s09",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Follow that Jamaican sound system across the turquoise Caribbean Sea and watch how effortlessly one tiny drum loop migrates into an entirely new language. In the late nineteen eighties, a Jamaican dancehall track named Dem Bow carried a bouncing, irresistible snare pattern built on a syncopated accent. Sailors, migrants, and cassette traders carried that rhythm directly to Panama, where Spanish-speaking vocalists sang effortlessly over it in the style called reggae en español. Soon the beat drifted north and east to Puerto Rico, colliding playfully with Bronx hip-hop rhymes, warm salsa horns, and homemade drum machines inside San Juan apartment bedrooms. From that luminous crossroad emerged reggaeton, carrying the heartbeat of Kingston and the voice of Latin America in a single embrace. Within twenty years, that traveling Jamaican snare had quietly conquered global streaming charts from Madrid to Tokyo, reminding us that songs ignore passport stamps whenever a groove feels undeniably alive inside the human body and moves a crowd.",
+      "durationInSeconds": 74,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "GenreFamilyTreeCanvas",
+          "props": {
+            "title": "How One Caribbean Drum Pattern Traveled the World",
+            "nodes": [
+              {
+                "id": "tres",
+                "label": "Afro-Cuban Tresillo",
+                "era": "1800s",
+                "x": 150,
+                "y": 235,
+                "stage": 0
+              },
+              {
+                "id": "reggae",
+                "label": "Jamaican Reggae & Dub",
+                "era": "1968",
+                "x": 410,
+                "y": 140,
+                "stage": 1
+              },
+              {
+                "id": "hiphop",
+                "label": "Bronx Hip-Hop",
+                "era": "1977",
+                "x": 410,
+                "y": 330,
+                "stage": 1
+              },
+              {
+                "id": "dancehall",
+                "label": "Dancehall · Dem Bow",
+                "era": "1990",
+                "x": 690,
+                "y": 150,
+                "stage": 2
+              },
+              {
+                "id": "panama",
+                "label": "Reggae en Español",
+                "era": "1991",
+                "x": 690,
+                "y": 320,
+                "stage": 2
+              },
+              {
+                "id": "reggaeton",
+                "label": "Puerto Rican Reggaeton",
+                "era": "1995",
+                "x": 960,
+                "y": 235,
+                "stage": 3
+              },
+              {
+                "id": "globalpop",
+                "label": "Global Latin Pop",
+                "era": "2017+",
+                "x": 1150,
+                "y": 235,
+                "stage": 4
+              }
+            ],
+            "edges": [
+              {
+                "from": "tres",
+                "to": "reggae",
+                "stage": 1
+              },
+              {
+                "from": "tres",
+                "to": "panama",
+                "stage": 2
+              },
+              {
+                "from": "reggae",
+                "to": "dancehall",
+                "stage": 2
+              },
+              {
+                "from": "dancehall",
+                "to": "panama",
+                "stage": 2
+              },
+              {
+                "from": "dancehall",
+                "to": "reggaeton",
+                "stage": 3
+              },
+              {
+                "from": "panama",
+                "to": "reggaeton",
+                "stage": 3
+              },
+              {
+                "from": "hiphop",
+                "to": "reggaeton",
+                "stage": 3
+              },
+              {
+                "from": "reggaeton",
+                "to": "globalpop",
+                "stage": 4
+              }
+            ]
+          },
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "named Dem Bow",
+              "atSec": 13,
+              "label": "The Traveling Riddim",
+              "sublabel": "One Jamaican track sparks a continent"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "directly to Panama",
+              "atSec": 26,
+              "label": "Panama Bridge",
+              "sublabel": "Spanish vocals join Caribbean bass"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "east to Puerto",
+              "atSec": 38,
+              "label": "San Juan Synthesis",
+              "sublabel": "Hip-hop rhymes meet island drums"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "ignore passport stamps",
+              "atSec": 64,
+              "label": "Global Chart Engine",
+              "sublabel": "One syncopation spans every ocean"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch17_s10",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "none",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Why does the human body recognize the dembow rhythm almost instantly, even the very first time a traveler hears it drifting out of a corner bakery? The secret is an ancient mathematical grouping called the tresillo, meaning three in Spanish. Count eight steady pulses silently in your head: one, two, three, four, five, six, seven, eight. Instead of stressing them evenly like a ticking clock, the tresillo places its warm accents on one, four, and seven. That forms an asymmetrical wave of three beats, plus three beats, plus two beats. Because the final pair arrives a hair earlier than your mind expects, your shoulders lean forward naturally to catch the balance. You can hear that exact heartbeat hidden inside Cuban habanera, Brazilian samba, New Orleans second-line parades, classic pop songs, and modern reggaeton alike. Across centuries and continents, three plus three plus two behaves like a secret door wired directly into human movement and shared joy.",
+      "durationInSeconds": 72.6,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "THE SECRET GEOMETRY OF GROOVE",
+          "lines": [
+            {
+              "text": "Count eight quiet pulses:",
+              "size": "medium",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "text": "1  ·  2  ·  3    |    4  ·  5  ·  6    |    7  ·  8",
+              "accentWord": "1",
+              "size": "large",
+              "tone": "accent",
+              "beatId": "b2"
+            },
+            {
+              "text": "Three + Three + Two",
+              "accentWord": "Two",
+              "size": "hero",
+              "tone": "ink",
+              "beatId": "b3"
+            },
+            {
+              "text": "The gentle imbalance that makes a planet sway.",
+              "size": "medium",
+              "tone": "muted",
+              "beatId": "b4"
+            }
+          ],
+          "footerNote": "The tresillo inside habanera, samba, dancehall, and reggaeton",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "called the tresillo",
+              "atSec": 18,
+              "label": "Ancient Grouping",
+              "sublabel": "Rooted in West African timelines"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "one, four, and",
+              "atSec": 33,
+              "label": "Asymmetrical Accents",
+              "sublabel": "3 + 3 + 2 inside eight pulses"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "hair earlier than",
+              "atSec": 45,
+              "label": "Forward Pull",
+              "sublabel": "Brain leans into the early beat"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "secret door wired",
+              "atSec": 66,
+              "label": "Universal Motion",
+              "sublabel": "Shared across hemispheres and eras"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch17_s11",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Now turn your gaze eastward to Seoul, where gleaming glass practice studios stay softly lit past midnight as a fourth global song engine hones precision to an art form. Modern K-Pop was never designed as a single genre; it behaves like a brilliant international songwriting laboratory. Inside a typical week-long camp, a Swedish melody writer might sketch a soaring chorus hook, an Atlanta producer lays down crisp trap hi-hats, a British guitarist drops in a sunlit funk riff, and Korean lyricists weave bilingual lines meant to carry visual movement. Unlike older pop singles built around one repeating chord loop, a K-Pop arrangement delights in fearless pivot points. A tender piano verse flips suddenly into a brisk rap stanza, pauses briefly inside an ethereal pre-chorus, erupts into a multi-voice anthem, and clears space for a synchronized dance break. Every camera angle, breath, and color shift arrives rehearsed like miniature Broadway theater tailored for glowing pocket screens.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "Inside the K-Pop Songwriting Camp",
+          "accentWord": "K-Pop",
+          "nodes": [
+            {
+              "id": "nordic",
+              "label": "Stockholm Top-Liners",
+              "sublabel": "Soaring chorus hooks",
+              "x": 270,
+              "y": 230,
+              "shape": "box",
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "atlanta",
+              "label": "Atlanta Beatmakers",
+              "sublabel": "Trap & R&B percussion",
+              "x": 270,
+              "y": 470,
+              "shape": "box",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "seoul",
+              "label": "Seoul Production Hub",
+              "sublabel": "Pivot arrangement & lyrics",
+              "x": 790,
+              "y": 350,
+              "shape": "circle",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "choreo",
+              "label": "Synchronized Stage",
+              "sublabel": "Visual dance-break cues",
+              "x": 1280,
+              "y": 230,
+              "shape": "box",
+              "revealBeatId": "b4"
+            },
+            {
+              "id": "fandom",
+              "label": "Global Screen Community",
+              "sublabel": "Translation & shared ritual",
+              "x": 1280,
+              "y": 470,
+              "shape": "pill",
+              "revealBeatId": "b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "nordic",
+              "to": "seoul",
+              "label": "melody",
+              "animated": true,
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "e2",
+              "from": "atlanta",
+              "to": "seoul",
+              "label": "groove",
+              "animated": true,
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "e3",
+              "from": "seoul",
+              "to": "choreo",
+              "label": "cues",
+              "animated": true,
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "e4",
+              "from": "seoul",
+              "to": "fandom",
+              "label": "release",
+              "animated": true,
+              "revealBeatId": "b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "Swedish melody writer",
+              "atSec": 21,
+              "label": "Borderless Camps",
+              "sublabel": "Global writers collaborate on hooks"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "Atlanta producer lays",
+              "atSec": 27,
+              "label": "Genre Blending",
+              "sublabel": "R&B, trap, funk, and pop merge"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "fearless pivot points",
+              "atSec": 43,
+              "label": "Multi-Section Form",
+              "sublabel": "Sudden shifts sustain curiosity"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "miniature Broadway theater",
+              "atSec": 66,
+              "label": "Audio-Visual Craft",
+              "sublabel": "Sound built around choreography"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch17_s12",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#0A0E16",
+        "surface": "#131A28",
+        "surfaceBorder": "#23304A",
+        "ink": "#E2E8F0",
+        "muted": "#8B9BB4",
+        "accent": "#93C5FD",
+        "secondary": "#C4B5FD",
+        "danger": "#FCA5A5",
+        "success": "#86EFAC",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "rain",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Step back and watch those four distant cities glowing softly across a quiet dark globe. In Mumbai, an invisible playback voice lifts a love poem through monsoon rain. In Kingston, an engineer drops the fader to zero so echo and bass can breathe beneath open stars. In San Juan, a three-plus-three-plus-two drum loop invites a whole hemisphere to sway in shared time. In Seoul, songwriters from five continents stitch hooks and harmony into a glistening three-minute mosaic. Notice how none of these traditions erased the older voices they borrowed from. Every song is a guest book filled with earlier travelers, each adding a gentle chord or rhythmic accent before passing the lantern onward. Yet just as the planet's musical languages began weaving together more closely than ever, a silent shift in how sound itself was stored was about to squeeze every song down into pure shimmering numbers, and turn the volume knob up too far.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "rain_window",
+          "locationTag": "ONE PLANET · FOUR RHYTHMS",
+          "headline": "Passing the Lantern Onward",
+          "accentWord": "Lantern",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "Mumbai, an invisible",
+              "atSec": 6,
+              "label": "Bollywood",
+              "sublabel": "Cinema as national melody"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "Kingston, an engineer",
+              "atSec": 14,
+              "label": "Reggae & Dub",
+              "sublabel": "Echo becomes an instrument"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "San Juan, a",
+              "atSec": 23,
+              "label": "Latin Dembow",
+              "sublabel": "Syncopation travels worldwide"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "pure shimmering numbers",
+              "atSec": 67,
+              "label": "Next · Digital Sound",
+              "sublabel": "From warm grooves to ones and zeros"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

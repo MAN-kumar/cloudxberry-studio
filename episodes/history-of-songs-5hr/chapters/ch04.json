@@ -1,0 +1,1102 @@
+{
+  "chapterIndex": 4,
+  "chapterTitle": "Troubadours, Griots & Global Vocal Traditions",
+  "scenes": [
+    {
+      "id": "ch04_s01",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Welcome to our fourth chapter, as we step far beyond medieval stone walls and wander beneath a much wider global sky. Until now, western music history often reads as though only one small continent knew how to shape song. In truth, the eleventh through fourteenth centuries pulsed with breathtaking vocal craft across every inhabited horizon on earth. Tonight, keep drifting softly along ancient silk roads, lantern lit courtyard terraces, and warm savanna dusks. We will sit quietly beneath olive trees in southern France where troubadours sang about heartbreak in their everyday mother tongue. We will listen beside a West African griot plucking twenty one shimmering gourd strings to keep entire empires alive inside memory. We will trace the quiet evening ragas of India, the breathable stillness of East Asian pentatonic melodies, and the poetic architecture tying them gently together. Rest easy tonight as the whole wide world sings softly around you, weaving memories from every horizon into one calm story.",
+      "durationInSeconds": 74.4,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "Chapter 04 · 1000 CE – 1450 CE",
+          "headline": "Troubadours, Griots & Global Vocal Traditions",
+          "accentWord": "Global Vocal",
+          "subline": "Courtly love ballads, West African oral libraries, Indian evening ragas, and poetic songcraft",
+          "timestampTag": "PART IV · WORLD TRADITIONS"
+        }
+      }
+    },
+    {
+      "id": "ch04_s02",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Picture a warm twilight courtyard in Occitania, southern France, around eleven hundred CE. Pale stone battlements cool softly after afternoon heat, wild rosemary brushes the evening air, and amber lantern light spills across arched windows. Inside the hall, nobody is chanting ancient Latin prayers. Instead, a poet named a troubadour steps forward with a curved pear shaped lute and sings gently in Occitan, the everyday language spoken in kitchens, vineyards, and bustling markets outside the gate. Even the word troubadour springs from trobar, meaning to find or invent a fresh verse. Influenced deeply by neighboring Arabic poetic courts in Andalusia across the Pyrenees, where skilled singers like Ziryab had elevated songcraft centuries earlier, these artists turned gracefully away from grand wars to sing intimately of yearning, autumn departures, and impossible love. For the very first time in medieval Europe, the signed singer songwriter stepped gently into the warm evening glow, turning private longing into songs anyone could remember and repeat.",
+      "durationInSeconds": 74.4,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "horizon_minimal",
+          "locationTag": "Occitania & Andalusia · Southern Europe · c. 1100 CE",
+          "headline": "Twilight courtyards where love left the stone abbey",
+          "accentWord": "love left",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "Occitania, southern France",
+              "atSec": 2.8,
+              "label": "Castle Courtyards",
+              "sublabel": "Secular poetry flourished across sunny southern towns"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "everyday language spoken",
+              "atSec": 29.5,
+              "label": "Vernacular Lyrics",
+              "sublabel": "Occitan replaced solemn Latin so every heart understood"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "Arabic poetic courts",
+              "atSec": 43.8,
+              "label": "Andalusian Crossroads",
+              "sublabel": "Lute aesthetics and love metaphors crossed the Pyrenees"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "signed singer songwriter",
+              "atSec": 64.5,
+              "label": "Personal Authorship",
+              "sublabel": "Troubadours signed their names beside original tunes"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch04_s03",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "embers",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Stop and appreciate what a quiet earthquake those medieval courtyard poets set in gentle motion. Notice that remarkable female voices, the trobairitz such as Beatriz de Dia, stood right beside men in composing frank, aching, first person lyrics about affection, quiet pride, and disappointment. Rather than hiding humbly behind anonymous monastery stone walls, troubadours proudly named themselves, crafted unforgettable opening lines, and leaned heavily on the soft emotional tug of rhyming vowels. Listen carefully to the themes woven into nearly every modern ballad streaming softly through earbuds tonight: long distance, sleepless longing, devotion unreturned, and the changing seasons reflecting a tender human heart. Almost every single one of those emotional habits matured inside Occitan castle gardens nearly nine hundred years ago. The troubadours did not simply entertain restless nobles over evening wine. With nothing more than plucked wood, gentle strings, and honest everyday speech, they quietly invented the personal romantic pop song, speaking honestly straight from one human heart to another.",
+      "durationInSeconds": 74.9,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "The Personal Lyric",
+          "lines": [
+            {
+              "text": "Everyday speech replaced distant Latin.",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "text": "Troubadours invented the romantic pop song.",
+              "accentWord": "romantic pop song",
+              "size": "hero",
+              "tone": "ink",
+              "beatId": "b2"
+            },
+            {
+              "text": "First-person longing still echoes in every modern ballad.",
+              "accentWord": "longing",
+              "size": "medium",
+              "tone": "accent",
+              "beatId": "b3"
+            }
+          ],
+          "footerNote": "Over 2,500 troubadour poems and 250 melodies survive, including trobairitz works",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "female voices",
+              "atSec": 8.3,
+              "label": "The Trobairitz"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "proudly named themselves",
+              "atSec": 24.9,
+              "label": "First Singer-Songwriters"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "romantic pop song",
+              "atSec": 68.7,
+              "label": "Enduring Love Themes"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch04_s04",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Even without heavy printed songbooks, medieval European songcraft leaned on crisp, clever architecture so a melody could travel from village fair to distant castle without losing its shape. Most troubadour pieces took the form of a canso, a graceful chain of stanzas where each fresh verse recycled the exact same melody while carrying the story forward. Tight rhyme schemes anchored every line ending like soft stepping stones across dark water. At the very close came the tornada, a short tender half stanza dedicating the poem directly to a beloved listener or distant patron. Traveling performers called jongleurs carried those finely balanced songs down muddy trade roads, strumming fiddles and wooden lutes for town squares, merchants, and tavern doorways. Look closely at that enduring blueprint: recurring verse melody, tight rhyme, memorable hook, and intimate dedication. You will immediately recognize the exact warm skeleton behind modern folk, country, and pop songwriting tonight, carried onward across nearly nine quiet centuries.",
+      "durationInSeconds": 73.1,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "Blueprint of a Courtly Canso",
+          "accentWord": "Canso",
+          "nodes": [
+            {
+              "id": "verse",
+              "label": "Vernacular Verse",
+              "sublabel": "Everyday poetic story",
+              "x": 250,
+              "y": 400,
+              "shape": "pill",
+              "initialState": "active",
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "stanza",
+              "label": "Stanza Melody",
+              "sublabel": "Repeating musical frame",
+              "x": 580,
+              "y": 240,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "rhyme",
+              "label": "Rhyme Scheme",
+              "sublabel": "Memory stepping stones",
+              "x": 580,
+              "y": 540,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "tornada",
+              "label": "Tornada Close",
+              "sublabel": "Intimate final dedication",
+              "x": 960,
+              "y": 390,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "jongleur",
+              "label": "Traveling Jongleur",
+              "sublabel": "Carries song across towns",
+              "x": 1310,
+              "y": 390,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "verse",
+              "to": "stanza",
+              "label": "fits tune",
+              "animated": true,
+              "revealBeatId": "b2",
+              "status": "active"
+            },
+            {
+              "id": "e2",
+              "from": "verse",
+              "to": "rhyme",
+              "label": "locks cadence",
+              "animated": true,
+              "revealBeatId": "b2",
+              "status": "normal"
+            },
+            {
+              "id": "e3",
+              "from": "stanza",
+              "to": "tornada",
+              "label": "resolves arc",
+              "animated": true,
+              "revealBeatId": "b3",
+              "status": "active"
+            },
+            {
+              "id": "e4",
+              "from": "rhyme",
+              "to": "tornada",
+              "label": "final echo",
+              "animated": true,
+              "revealBeatId": "b3",
+              "status": "normal"
+            },
+            {
+              "id": "e5",
+              "from": "tornada",
+              "to": "jongleur",
+              "label": "oral spread",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "success"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "of a canso",
+              "atSec": 15.7,
+              "label": "Strophic Canso Form",
+              "focusNodeId": "verse",
+              "status": "accent"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "Tight rhyme schemes",
+              "atSec": 25.8,
+              "label": "Rhyme & Stanza Anchor",
+              "focusNodeId": "rhyme"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "came the tornada",
+              "atSec": 34.1,
+              "label": "Tornada Dedication",
+              "focusNodeId": "tornada",
+              "status": "accent"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "performers called jongleurs",
+              "atSec": 43.3,
+              "label": "Spread by Road",
+              "focusNodeId": "jongleur",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch04_s05",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Travel south across the golden Sahara now, down to the warm riverbanks of the medieval Mali Empire. Dusk settles softly over red earth courtyards while neighbors pull low wooden stools around a glowing charcoal brazier. Seated gently at the center rests a jeli, widely known as a griot, cradling a kora: a resonant half calabash gourd stretched neatly with cowskin and fitted with twenty one shimmering harp lute strings. As their thumbs weave cascading, water like arpeggios, their calm voice rises to tell the epic of Sundiata Keita, founder of Mali, along with centuries of royal births, treaties, proverbs, and quiet family advice. In Mande culture, an elder often says that when a griot dies, a whole library burns down. These hereditary musicians were historians, diplomats, peacemakers, and poets rolled into one steady presence, proving that living human song could preserve entire proud nations safely without touching a single sheet of ink, holding royal lineages and gentle wisdom alive inside warm evening song.",
+      "durationInSeconds": 75.8,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "warm_desk",
+          "locationTag": "Medieval Mali Empire · West Africa · c. 1235 CE",
+          "headline": "The kora and the living library of the griots",
+          "accentWord": "living library",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "cradling a kora",
+              "atSec": 22.1,
+              "label": "21-String Kora",
+              "sublabel": "Half calabash gourd producing warm cascading arpeggios"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "epic of Sundiata",
+              "atSec": 38.7,
+              "label": "History in Song",
+              "sublabel": "Royal lineages, treaties, and proverbs sung aloud"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "library burns down",
+              "atSec": 53.9,
+              "label": "Custodians of Memory",
+              "sublabel": "Hereditary jeli families safeguard centuries of lore"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "single sheet of",
+              "atSec": 68.2,
+              "label": "Oral Permanence",
+              "sublabel": "Song rivals parchment for durability across generations"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch04_s06",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "none",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "We often underestimate the sheer endurance of sung oral memory simply because modern life leans so heavily on glowing screens and hard drives. Compare the approximate lifespans of major human vocal lineages carried mainly ear to ear across centuries. The Vedic Samaveda chants of India remain actively learned and recited more than three thousand years after their earliest sacred verses crystallized. Ancient Greek Homeric performance traditions spun vast epics orally for generations before scribes fixed them on papyrus. In West Africa, the Mande Sundiata narrative has flowed steadily across nearly eight centuries, gently renewed yet anchored firmly inside recurring kora patterns. Meanwhile, unaccompanied Irish sean nos balladry and Scottish Gaelic waulking songs still breathe in quiet coastal kitchens hundreds of years later. Ink preserves exact notes safely against dust; living voices preserve living feeling, breathing subtle human warmth into old stories so every new generation hears them completely anew, carried forward gently from grandmother to grandchild beneath familiar stars.",
+      "durationInSeconds": 74,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "comparison_bars",
+          "title": "Endurance of Great Oral Song Lineages",
+          "accentWord": "Oral Song",
+          "subtitle": "Approximate unbroken centuries carried primarily through living memory and voice",
+          "bars": [
+            {
+              "label": "Vedic Samaveda Chant Tradition (India)",
+              "value": 98,
+              "displayValue": "3,000+ years",
+              "tone": "accent",
+              "beatId": "b1"
+            },
+            {
+              "label": "Mande Griot Sundiata Lineage (West Africa)",
+              "value": 36,
+              "displayValue": "~800 years",
+              "tone": "success",
+              "beatId": "b2"
+            },
+            {
+              "label": "Irish Sean-Nós Ballad Tradition",
+              "value": 24,
+              "displayValue": "~500+ years",
+              "tone": "secondary",
+              "beatId": "b3"
+            },
+            {
+              "label": "Occitan Troubadour Canso Repertoire",
+              "value": 16,
+              "displayValue": "~200 yrs active",
+              "tone": "muted",
+              "beatId": "b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "Vedic Samaveda chants",
+              "atSec": 18.4,
+              "label": "Three Millennia of Breath"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "Mande Sundiata narrative",
+              "atSec": 37.8,
+              "label": "Eight Centuries of Kora Lore"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "Irish sean nos",
+              "atSec": 47.5,
+              "label": "Coastal Living Ballads"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "living voices preserve",
+              "atSec": 59.4,
+              "label": "Memory Renewed Each Generation"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch04_s07",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Follow the trade winds east across the Arabian Sea into northern India, where music treats time of day itself like a living tuning fork. Rather than writing one frozen sequence of notes that sounds identical every night, Indian classical song rests calmly on the twin pillars of raga and tala. Beneath everything hums the tanpura, a quiet four string drone holding the home pitch steady like warm candlelight. Above that unbroken sky, each raga defines a distinct personality of notes, called swaras, along with gentle glides, favored resting tones, and subtle microtonal bends. A performance opens patiently in alap: completely free of drumbeat, letting the vocalist unfold the mood slowly like pale mist rising over a warm lake. Only later does the repeating rhythmic cycle of tala enter softly, drawing listener and singer alike toward a shared emotional flavor known across centuries as rasa, coloring the quiet hall until singer and listener share one unhurried emotional tide.",
+      "durationInSeconds": 73.1,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "Architecture of an Indian Classical Raga",
+          "accentWord": "Raga",
+          "nodes": [
+            {
+              "id": "drone",
+              "label": "Tanpura Drone",
+              "sublabel": "Steady tonal horizon",
+              "x": 250,
+              "y": 400,
+              "shape": "pill",
+              "initialState": "active",
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "swara",
+              "label": "Swara & Glides",
+              "sublabel": "Scale plus microtones",
+              "x": 580,
+              "y": 240,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "alap",
+              "label": "Alap Opening",
+              "sublabel": "Unmeasured breath mist",
+              "x": 580,
+              "y": 540,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "tala",
+              "label": "Tala Cycle",
+              "sublabel": "Circular rhythmic wheel",
+              "x": 960,
+              "y": 390,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b4"
+            },
+            {
+              "id": "rasa",
+              "label": "Evening Rasa",
+              "sublabel": "Pure emotional climate",
+              "x": 1310,
+              "y": 390,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "drone",
+              "to": "swara",
+              "label": "pitch center",
+              "animated": true,
+              "revealBeatId": "b2",
+              "status": "active"
+            },
+            {
+              "id": "e2",
+              "from": "drone",
+              "to": "alap",
+              "label": "open space",
+              "animated": true,
+              "revealBeatId": "b3",
+              "status": "normal"
+            },
+            {
+              "id": "e3",
+              "from": "swara",
+              "to": "tala",
+              "label": "melodic path",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "active"
+            },
+            {
+              "id": "e4",
+              "from": "alap",
+              "to": "tala",
+              "label": "pulse enters",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "normal"
+            },
+            {
+              "id": "e5",
+              "from": "tala",
+              "to": "rasa",
+              "label": "blooms into",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "success"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "hums the tanpura",
+              "atSec": 24,
+              "label": "Unbroken Drone Sky",
+              "focusNodeId": "drone",
+              "status": "accent"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "called swaras",
+              "atSec": 36.9,
+              "label": "Notes With Personality",
+              "focusNodeId": "swara"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "patiently in alap",
+              "atSec": 44.2,
+              "label": "Timeless Alap Mist",
+              "focusNodeId": "alap",
+              "status": "accent"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "cycle of tala",
+              "atSec": 57.1,
+              "label": "Rhythm & Rasa",
+              "focusNodeId": "rasa",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch04_s08",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Think of how radically gentle that idea is compared with sheet music locked strictly inside rigid black ink. In the western classical tradition, a composer usually hands performers an exact map of notes to replay faithfully. In the raga tradition, and across Arabic maqam and Persian dastgah too, tradition hands the singer a living weather system. Certain ragas belong strictly to first light before morning birds wake; others belong to heavy summer monsoon rain; still others, like Yaman or Bageshri, wait quietly for late evening lamps. Because the melody is improvised fresh inside honored pathways each night, no two performances are ever completely identical. The Sanskrit root of raga literally means that which colors the mind. A great raga does not simply play a fixed tune at you; it paints a slow, peaceful climate of feeling directly inside the quiet air between breaths, deepening patiently with every gentle passing minute until night feels softly suspended in sound.",
+      "durationInSeconds": 73.1,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "Philosophy of Improvised Song",
+          "lines": [
+            {
+              "text": "A raga is not a fixed melody.",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "text": "It is a climate of feeling painted in time.",
+              "accentWord": "climate of feeling",
+              "size": "hero",
+              "tone": "ink",
+              "beatId": "b2"
+            },
+            {
+              "text": "Sanskrit root: that which colors the mind.",
+              "accentWord": "colors the mind",
+              "size": "medium",
+              "tone": "accent",
+              "beatId": "b3"
+            }
+          ],
+          "footerNote": "Shared kinship across Indian raga, Arabic maqam, and Persian dastgah",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "living weather system",
+              "atSec": 24.4,
+              "label": "Living Pathway"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "late evening lamps",
+              "atSec": 38.2,
+              "label": "Music Matched to Time"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "colors the mind",
+              "atSec": 52.1,
+              "label": "Emotional Coloring"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch04_s09",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Drift still farther east tonight to a moonlit pavilion overlooking pine mist and still water in China, Korea, or Japan. Here, delicate poetry and melody embrace inside a remarkably spacious sound world built largely around five note pentatonic scales. Remove the two tense half steps from a seven note scale, and almost every sequence of remaining notes glides effortlessly without harsh friction. Yet East Asian artists treasured something even quieter than the plucked silk of a guqin or the breathy cry of a shakuhachi bamboo flute. In Japan, that quiet secret carries a single luminous syllable: ma, the active, living stillness resting gently between two sounds. Just as a scroll painter leaves pale untouched silk around a dark plum branch so the eye can breathe, a singer lets soft silence settle after every phrase so the quiet ear finishes painting the shimmering evening image alone, long after the last delicate silk string gently stops vibrating.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "night_rooftop",
+          "locationTag": "East Asia · Silk, Bamboo & Quiet Space",
+          "headline": "Five calm notes and the breathing space called ma",
+          "accentWord": "called ma",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "five note pentatonic",
+              "atSec": 16.1,
+              "label": "Pentatonic Ease",
+              "sublabel": "Removing tense half steps creates effortless flow"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "of a guqin",
+              "atSec": 34.1,
+              "label": "Silk & Bamboo Timbres",
+              "sublabel": "Guqin zither and shakuhachi bamboo shaped by subtle breath"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "luminous syllable: ma",
+              "atSec": 43.3,
+              "label": "The Concept of Ma",
+              "sublabel": "Silence holds equal artistic weight beside sound"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "eye can breathe",
+              "atSec": 56.2,
+              "label": "Scroll-Painting Space",
+              "sublabel": "Rest invites the listener's imagination inside the song"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch04_s10",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "none",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Beneath languages as distant as Arabic, Japanese, Occitan, and Mande, poetic songcraft obeys astonishingly cozy human arithmetic. Why do traditional ballads across nearly every continent settle so comfortably inside short symmetrical lines? The answer sits quietly inside your own chest and short term memory. One relaxed human lungful of air lasts roughly three to five seconds, comfortably holding between seven and twelve sung syllables before gently asking for another breath. Pair two matching lines into a neat couplet, stack two couplets into a four line quatrain, and the tired ear feels immediate, soothing symmetry. Add a repeating refrain after every fresh verse, and strangers gathered warmly around a glowing fire can join in effortlessly on the very second chorus. Whether shaped as a Persian ghazal, a French canso, or a quiet Scottish folk ballad, poetic meter is simply warm human breath dressed gracefully inside familiar rhyme, built effortlessly for easy lasting memory and comforting return.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "worked_math",
+          "title": "The Breathing Math of Poetic Songcraft",
+          "accentWord": "Breathing Math",
+          "subtitle": "How human lung capacity and short-term memory shaped timeless verse forms",
+          "mathSteps": [
+            {
+              "expression": "1 Calm Exhale  ≈  3 to 5 seconds",
+              "result": "7 – 12 Syllables",
+              "note": "The natural melodic line length before the chest breathes again",
+              "beatId": "b1"
+            },
+            {
+              "expression": "Line A  +  Line B (Paired Echo)",
+              "result": "1 Couplet",
+              "note": "Call and response, tension followed neatly by soft rest",
+              "beatId": "b2"
+            },
+            {
+              "expression": "2 Couplets  ×  Balanced Rhyme",
+              "result": "4-Line Quatrain",
+              "note": "Core building block of folk ballads worldwide",
+              "beatId": "b3"
+            },
+            {
+              "expression": "New Verse  +  Fixed Refrain",
+              "result": "Shared Chorus",
+              "note": "Strangers join the song on its very second cycle",
+              "beatId": "b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "three to five",
+              "atSec": 24,
+              "label": "Lungful Line Length"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "matching lines into",
+              "atSec": 33.2,
+              "label": "Symmetric Couplets"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "four line quatrain",
+              "atSec": 38.2,
+              "label": "The Universal Quatrain"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "repeating refrain",
+              "atSec": 44.2,
+              "label": "Inviting Every Voice"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch04_s11",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Step high above the medieval globe for one calm overview and watch how wonderfully every tradition converged on the very same human needs. Inside European monasteries, steady chants lifted prayers upward toward vaulted stone. Along West African savanna paths, griots wove history and counsel into kora strings so communities stayed anchored to their deep past. In Occitan courtyards, troubadours turned vulnerable longing into signed lyric art. In Indian courtyards, ragas attuned emotion patiently to rain, dawn, and evening calm. In East Asian pavilions, silence itself held gentle space beside plucked silk. Different instruments, different tuning ladders, different scripts and tongues, yet underneath them all beat one quiet, unbroken purpose. Across oceans, deserts, and snowy mountains alike, every culture built song as a sturdy vessel able to carry sacred awe, collective history, tender longing, and peaceful rest safely from one loving generation directly forward to the next, long after kingdoms, empires, and monuments turn quietly to dust.",
+      "durationInSeconds": 72.6,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "Five Traditions, One Shared Human Impulse",
+          "accentWord": "Human Impulse",
+          "nodes": [
+            {
+              "id": "sacred",
+              "label": "Sacred Chant",
+              "sublabel": "Abbeys & Vedic lineages",
+              "x": 270,
+              "y": 240,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "history",
+              "label": "Oral History",
+              "sublabel": "Mande griots & kora",
+              "x": 270,
+              "y": 540,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "heart",
+              "label": "Shared Memory",
+              "sublabel": "Why humanity sings",
+              "x": 800,
+              "y": 390,
+              "shape": "pill",
+              "initialState": "active",
+              "revealBeatId": "b4"
+            },
+            {
+              "id": "love",
+              "label": "Courtly Love",
+              "sublabel": "Troubadours & lyrics",
+              "x": 1330,
+              "y": 240,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "mood",
+              "label": "Time & Stillness",
+              "sublabel": "Ragas & East Asian ma",
+              "x": 1330,
+              "y": 540,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b3"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "sacred",
+              "to": "heart",
+              "label": "devotion",
+              "animated": true,
+              "revealBeatId": "b1",
+              "status": "normal"
+            },
+            {
+              "id": "e2",
+              "from": "history",
+              "to": "heart",
+              "label": "lineage",
+              "animated": true,
+              "revealBeatId": "b2",
+              "status": "active"
+            },
+            {
+              "id": "e3",
+              "from": "love",
+              "to": "heart",
+              "label": "longing",
+              "animated": true,
+              "revealBeatId": "b3",
+              "status": "active"
+            },
+            {
+              "id": "e4",
+              "from": "mood",
+              "to": "heart",
+              "label": "stillness",
+              "animated": true,
+              "revealBeatId": "b3",
+              "status": "success"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "chants lifted prayers",
+              "atSec": 12.4,
+              "label": "Sacred Resonance",
+              "focusNodeId": "sacred"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "griots wove history",
+              "atSec": 18,
+              "label": "Living Archives",
+              "focusNodeId": "history",
+              "status": "accent"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "ragas attuned emotion",
+              "atSec": 31.8,
+              "label": "Longing & Stillness",
+              "focusNodeId": "mood",
+              "status": "success"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "unbroken purpose",
+              "atSec": 49.3,
+              "label": "One Human Vessel",
+              "focusNodeId": "heart",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch04_s12",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Pause tonight and feel the deep comfort of reaching this quiet horizon together. Before the wooden printing press ever stamped a single note onto soft rag paper, before brass valves, heavy steel piano frames, or glass microphones ever existed, humanity already knew every single reason to sing. We sang to soothe tired infants inside dark limestone caves. We sang to tune math across taut sheep gut strings. We ink mapped pitch and time across soaring stone abbey vaults. And across France, West Africa, India, and East Asia, we wove history, devotion, longing, and silence into unforgettable breath. Take one slow, easy breath now as Era One gently closes behind us. Ahead lie wooden printing blocks, lush Renaissance choirs, luminous baroque cathedrals of counterpoint, and the grand concert hall instruments waiting softly in the next chapters of our quiet, unhurried night together. Take another gentle breath, and whenever you are ready, drift onward into printed song.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "End of Era One · Chapters 01–04",
+          "lines": [
+            {
+              "text": "Before the printing press, before steel strings,",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "text": "humanity already knew every reason to sing.",
+              "accentWord": "every reason",
+              "size": "hero",
+              "tone": "ink",
+              "beatId": "b2"
+            },
+            {
+              "text": "Next: printed sheet music, Renaissance choirs, and global exchange.",
+              "accentWord": "printed sheet music",
+              "size": "medium",
+              "tone": "accent",
+              "beatId": "b3"
+            }
+          ],
+          "footerNote": "Take a slow breath — Chapter 05 begins the printed era of song",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "wooden printing press",
+              "atSec": 6.9,
+              "label": "Era One Complete"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "every single reason",
+              "atSec": 19.4,
+              "label": "Timeless Foundations"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "next chapters of",
+              "atSec": 61.3,
+              "label": "Entering Era Two"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

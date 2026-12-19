@@ -1,0 +1,1083 @@
+{
+  "chapterIndex": 10,
+  "chapterTitle": "Microphones, Radio & The Intimate Voice",
+  "scenes": [
+    {
+      "id": "ch10_s01",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Imagine a cold winter evening in nineteen twenty-five, when snow taps quietly against a living room window and the lamps are turned down low. In the corner glows a walnut cabinet taller than a chair, its tiny amber dial illuminating a strip of stations named after distant cities you have never visited. A family leans forward on a wool sofa, listening not to a booming brass band or a distant stage, but to a human voice stepping softly into the carpet right between them. You can hear the singer draw a breath before a line begins. You can hear a smile bend the end of a quiet vowel. Until this decade, no singer in human history had ever been heard whispering across a hundred miles of dark sky. Electricity did far more than turn music up. By teaching machines to catch a fragile murmur, the microphone shrank the concert hall down to the width of a single chair.",
+      "durationInSeconds": 73.5,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "Chapter 10 · Era Three · Broadcast",
+          "headline": "Microphones, Radio & The Intimate Voice",
+          "accentWord": "Intimate",
+          "subline": "How electric ribbons replaced shouting with a whisper across the night sky",
+          "timestampTag": "c. 1920 – 1945"
+        }
+      }
+    },
+    {
+      "id": "ch10_s02",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "To feel how startling that whisper was, step back just five years into an acoustic recording studio before electrical microphones existed. The room was stifling and small, draped in heavy wool blankets, with a giant conical tin horn poking out through the far wall like an impatient ear. No amplifiers sat behind it. Only pure air pressure could carve the spinning wax master waiting in the next room. That meant singers had to lean straight into the bell and project with full operatic force, belting notes as though trying to reach the back balcony of a stone theater. Subtle sighs disappeared completely beneath surface hiss. Soft consonants blurred into mush. Early stars like Enrico Caruso and Al Jolson thrived precisely because their lungs were cannons capable of shaking brass funnels. In the acoustic era, tenderness was a physical luxury the wax simply could not afford to keep, leaving subtle human warmth waiting quietly outside the studio door for electricity to arrive.",
+      "durationInSeconds": 74.9,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "warm_desk",
+          "locationTag": "Acoustic Wax Studio · c. 1918",
+          "headline": "Shouting straight into a conical tin horn",
+          "accentWord": "tin horn",
+          "beats": [
+            {
+              "id": "ch10_s02_b1",
+              "triggerPhrase": "conical tin horn",
+              "atSec": 16.1,
+              "label": "No Electricity",
+              "sublabel": "Air pressure alone carved the wax"
+            },
+            {
+              "id": "ch10_s02_b2",
+              "triggerPhrase": "full operatic force",
+              "atSec": 37.3,
+              "label": "Volume as Survival",
+              "sublabel": "Singers belted like stage heroes"
+            },
+            {
+              "id": "ch10_s02_b3",
+              "triggerPhrase": "Subtle sighs disappeared",
+              "atSec": 45.2,
+              "label": "Lost Nuance",
+              "sublabel": "Soft breaths vanished under wax hiss"
+            },
+            {
+              "id": "ch10_s02_b4",
+              "triggerPhrase": "lungs were cannons",
+              "atSec": 56.2,
+              "label": "Caruso & Jolson",
+              "sublabel": "Masters of raw acoustic projection"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch10_s03",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Then, in nineteen twenty-five, a quiet miracle rewired every studio on earth: the electrical signal chain. Trace a single gentle syllable along its five-step journey through glass and copper. First leaves the unhurried human voice, warm breath shaping a melody only a few inches above the floorboards. Second, that featherlight puff of air nudges a microscopic strip of crinkled aluminum inside a ribbon microphone, swaying between twin magnets to translate vibration into delicate electrical current. Third, the fragile voltage enters a glowing vacuum tube, where heated filaments multiply its strength thousands of times without asking the singer to shout. Fourth, that boosted signal climbs a tall steel radio tower and leaps invisibly into the cool night air as electromagnetic waves. Fifth, a wooden receiver humming beside your fireplace plucks those waves back from darkness and turns them once more into warm air stirring gently across a silent living room, carrying quiet company across hundreds of dark miles.",
+      "durationInSeconds": 73.1,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "From Human Whisper to Distant Living Room",
+          "accentWord": "Whisper",
+          "nodes": [
+            {
+              "id": "voice",
+              "label": "Human Voice",
+              "sublabel": "Soft breath & vowel",
+              "x": 220,
+              "y": 420,
+              "shape": "pill",
+              "initialState": "active",
+              "revealBeatId": "ch10_s03_b1"
+            },
+            {
+              "id": "mic",
+              "label": "Ribbon Mic",
+              "sublabel": "Air to voltage",
+              "x": 510,
+              "y": 300,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "ch10_s03_b2"
+            },
+            {
+              "id": "tube",
+              "label": "Vacuum Tube",
+              "sublabel": "Clean amplification",
+              "x": 800,
+              "y": 420,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "ch10_s03_b3"
+            },
+            {
+              "id": "tower",
+              "label": "Radio Tower",
+              "sublabel": "Carrier waves",
+              "x": 1090,
+              "y": 300,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "ch10_s03_b4"
+            },
+            {
+              "id": "room",
+              "label": "Living Room",
+              "sublabel": "Sound reborn",
+              "x": 1380,
+              "y": 420,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "ch10_s03_b5"
+            }
+          ],
+          "edges": [
+            {
+              "id": "mc1",
+              "from": "voice",
+              "to": "mic",
+              "label": "air wave",
+              "animated": true,
+              "revealBeatId": "ch10_s03_b2",
+              "status": "active"
+            },
+            {
+              "id": "mc2",
+              "from": "mic",
+              "to": "tube",
+              "label": "micro-volt",
+              "animated": true,
+              "revealBeatId": "ch10_s03_b3",
+              "status": "active"
+            },
+            {
+              "id": "mc3",
+              "from": "tube",
+              "to": "tower",
+              "label": "boost",
+              "animated": true,
+              "revealBeatId": "ch10_s03_b4",
+              "status": "active"
+            },
+            {
+              "id": "mc4",
+              "from": "tower",
+              "to": "room",
+              "label": "broadcast",
+              "animated": true,
+              "revealBeatId": "ch10_s03_b5",
+              "status": "success"
+            }
+          ],
+          "beats": [
+            {
+              "id": "ch10_s03_b1",
+              "triggerPhrase": "unhurried human voice",
+              "atSec": 14.7,
+              "label": "Step 1 · Voice",
+              "sublabel": "No need to strain the throat",
+              "focusNodeId": "voice",
+              "status": "accent"
+            },
+            {
+              "id": "ch10_s03_b2",
+              "triggerPhrase": "a ribbon microphone",
+              "atSec": 28.1,
+              "label": "Step 2 · Ribbon Mic",
+              "sublabel": "Thin foil captures fragile vibrations",
+              "focusNodeId": "mic",
+              "status": "accent"
+            },
+            {
+              "id": "ch10_s03_b3",
+              "triggerPhrase": "glowing vacuum tube",
+              "atSec": 37.3,
+              "label": "Step 3 · Vacuum Tube",
+              "sublabel": "Tiny voltage multiplied warmly",
+              "focusNodeId": "tube",
+              "status": "accent"
+            },
+            {
+              "id": "ch10_s03_b4",
+              "triggerPhrase": "steel radio tower",
+              "atSec": 48.8,
+              "label": "Step 4 · Radio Tower",
+              "sublabel": "Song travels at the speed of light",
+              "focusNodeId": "tower",
+              "status": "neutral"
+            },
+            {
+              "id": "ch10_s03_b5",
+              "triggerPhrase": "silent living room",
+              "atSec": 67.3,
+              "label": "Step 5 · Living Room",
+              "sublabel": "A distant voice feels beside your chair",
+              "focusNodeId": "room",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch10_s04",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Think about what that quiet invention did to the literal geometry between singer and listener. In a classic opera hall or vaudeville theater, a performer had to throw sound across a hundred feet of velvet seats, competing with coughs, shuffling coats, and cavernous stone reflections. To survive that distance, the body had to work like a brass trumpet — chest expanded, jaw wide open, vibrato widened to carry over the orchestra. Overnight, the ribbon and condenser microphone collapsed that cavernous gap down to roughly six inches. When someone sings six inches from a sensitive metal diaphragm, an extraordinary acoustic trick called the proximity effect occurs. Bass frequencies bloom warmer and thicker, lending even an ordinary speaking voice the velvet weight of a cello resting beside your ear. Suddenly, the ideal singing distance was no longer a grand balcony. It was the quiet space shared by two friends leaning across a kitchen table after midnight, speaking low enough that nobody across the street could overhear.",
+      "durationInSeconds": 76.3,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "stat_drop",
+          "title": "How Microphones Collapsed Listening Distance",
+          "accentWord": "Collapsed",
+          "subtitle": "Vocal projection distance shifted from an entire theater down to a personal conversation",
+          "fromValue": "100 ft",
+          "fromLabel": "Opera Hall Projection Distance",
+          "toValue": "6 in",
+          "toLabel": "Ribbon Mic Intimate Distance",
+          "dropBeatId": "ch10_s04_b2",
+          "beats": [
+            {
+              "id": "ch10_s04_b1",
+              "triggerPhrase": "hundred feet of",
+              "atSec": 14.3,
+              "label": "The Grand Hall",
+              "sublabel": "Voice forced to fight stone echoes"
+            },
+            {
+              "id": "ch10_s04_b2",
+              "triggerPhrase": "roughly six inches",
+              "atSec": 38.2,
+              "label": "Close Capture",
+              "sublabel": "Microphone collapses the whole theater"
+            },
+            {
+              "id": "ch10_s04_b3",
+              "triggerPhrase": "the proximity effect",
+              "atSec": 46.5,
+              "label": "Proximity Warmth",
+              "sublabel": "Close low frequencies bloom velvety"
+            },
+            {
+              "id": "ch10_s04_b4",
+              "triggerPhrase": "shared by two",
+              "atSec": 65.9,
+              "label": "Kitchen Table Scale",
+              "sublabel": "Performance became private company"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch10_s05",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "If you could watch those three eras of vocal energy side by side on a glowing screen, the difference would look unmistakable. In the acoustic horn era, singers stayed pushed near their ceiling almost continuously, creating a dense, unforgiving wall of breath just to carve wax grooves cleanly. Then arrived the ribbon microphone in quiet wood-paneled rooms, restoring lush dynamic range — delicate hush beside golden warmth, giving singers permission to drop near a whisper before swelling gently back into melody. Soon afterward came AM radio broadcasting, where engineers added early limiters and compressors to stop sudden loud peaks from overloading fragile transmitters and drifting out of reach in rural towns. That careful leveling smoothed sharp edges into steady, cozy evening presence. Even decades before modern mastering suites existed, broadcasters discovered a secret of human ears: consistent warmth feels effortlessly close when static crackles softly across a dark highway far from city lights and tall brick buildings.",
+      "durationInSeconds": 73.1,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "LoudnessWaveformCompare",
+          "props": {
+            "title": "Vocal Energy: Acoustic Horn vs. Ribbon Mic vs. AM Radio",
+            "columns": [
+              {
+                "title": "Acoustic Horn",
+                "era": "1915",
+                "badge": "BELT",
+                "peakMode": "brickwall",
+                "lufs": "Narrow"
+              },
+              {
+                "title": "Ribbon Microphone",
+                "era": "1932",
+                "badge": "VELVET",
+                "peakMode": "dynamic",
+                "lufs": "Wide DR"
+              },
+              {
+                "title": "AM Radio Limiter",
+                "era": "1938",
+                "badge": "LEVEL",
+                "peakMode": "normalized",
+                "lufs": "Steady"
+              }
+            ]
+          },
+          "beats": [
+            {
+              "id": "ch10_s05_b1",
+              "triggerPhrase": "acoustic horn era",
+              "atSec": 11.1,
+              "label": "Acoustic Horn · Constant Force",
+              "sublabel": "Pushed near ceiling to overcome wax hiss"
+            },
+            {
+              "id": "ch10_s05_b2",
+              "triggerPhrase": "lush dynamic range",
+              "atSec": 26.7,
+              "label": "Ribbon Mic · Breathing Space",
+              "sublabel": "Hushed detail alongside warm swells"
+            },
+            {
+              "id": "ch10_s05_b3",
+              "triggerPhrase": "early limiters and",
+              "atSec": 41.5,
+              "label": "AM Broadcast · Gentle Control",
+              "sublabel": "Tamed peaks kept rural signals clear"
+            },
+            {
+              "id": "ch10_s05_b4",
+              "triggerPhrase": "consistent warmth feels",
+              "atSec": 62.7,
+              "label": "Radio Presence",
+              "sublabel": "Smooth levels suited quiet night listening"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch10_s06",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "rain",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Out of this softer acoustic weather walked a curious new archetype: the crooner. First came Rudy Vallee drifting gently through a cardboard megaphone, followed swiftly by Bing Crosby, who realized earlier than almost anyone that the microphone rewarded relaxation over strain. Crosby stood sideways or leaned casually close, humming with lazy jazz buoyancy, sliding off consonants as though rain tapped outside a quiet booth. Critics complained indignantly that crooning was lazy singing, stripped of proper classical posture. Listeners disagreed immediately. To millions weary from the Great Depression, an operatic hero bellowing from a pedestal felt exhausting and far away. Crosby sounded like a calm friend pulling up a spare chair after a long shift, shrugging off trouble with velvet ease. He did not sing to two thousand seats at once. He sang straight to one tired heart, multiplied privately across ten million illuminated living rooms while rain slid lazily past dark bedroom glass and the whole wide continent listened in stillness.",
+      "durationInSeconds": 74.9,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "rain_window",
+          "locationTag": "Late-Night Broadcast Booth · 1931",
+          "headline": "Singing to one person ten million times",
+          "accentWord": "one person",
+          "beats": [
+            {
+              "id": "ch10_s06_b1",
+              "triggerPhrase": "curious new archetype",
+              "atSec": 3.7,
+              "label": "Enter the Crooner",
+              "sublabel": "A softer vocal craft built for mics"
+            },
+            {
+              "id": "ch10_s06_b2",
+              "triggerPhrase": "by Bing Crosby",
+              "atSec": 11.5,
+              "label": "Bing Crosby",
+              "sublabel": "Relaxation and jazz ease over strain"
+            },
+            {
+              "id": "ch10_s06_b3",
+              "triggerPhrase": "complained indignantly that",
+              "atSec": 30,
+              "label": "Critics Pushed Back",
+              "sublabel": "Classical ears dismissed quiet humming"
+            },
+            {
+              "id": "ch10_s06_b4",
+              "triggerPhrase": "one tired heart",
+              "atSec": 61.8,
+              "label": "Private Scale",
+              "sublabel": "Mass media delivered as personal company"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch10_s07",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "embers",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Pause to appreciate how profoundly this turned human vulnerability into a musical instrument. Before microphones, a cracked voice or audible inhale looked like technical failure, something teachers trained vigorously to erase. Inside a sensitive condenser or ribbon capsule, those tiny imperfections turned into emotional fingerprints. A sharp intake of breath hinted at hesitation before confession. A half-whispered syllable sounded like a secret meant solely for you. Even today, modern bedroom pop, lo-fi ballads, and late-night rhythm and blues lean directly on the revolution born in nineteen thirties broadcast booths. Loudness can command attention for five seconds, startling the nervous system like a slammed door. Intimacy does something far rarer and longer lasting: it lowers your guard until the melody moves right inside your own memory. The microphone did not replace human emotion. It simply handed tenderness its first megaphone, turned gently inside out so a sigh could travel farther than a brass fanfare echoing through marble rafters.",
+      "durationInSeconds": 73.1,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "The New Instrument",
+          "lines": [
+            {
+              "text": "Loudness commands",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "ch10_s07_b1"
+            },
+            {
+              "text": "a crowded room.",
+              "size": "large",
+              "tone": "ink",
+              "beatId": "ch10_s07_b2"
+            },
+            {
+              "text": "Intimacy unlocks",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "ch10_s07_b3"
+            },
+            {
+              "text": "a single memory.",
+              "accentWord": "memory.",
+              "size": "hero",
+              "tone": "accent",
+              "beatId": "ch10_s07_b4"
+            }
+          ],
+          "footerNote": "Breath, hesitation, and half-whispered consonants became musical tools",
+          "beats": [
+            {
+              "id": "ch10_s07_b1",
+              "triggerPhrase": "human vulnerability into",
+              "atSec": 3.2,
+              "label": "Flaws Reborn",
+              "sublabel": "Tiny imperfections turned expressive"
+            },
+            {
+              "id": "ch10_s07_b2",
+              "triggerPhrase": "sharp intake of",
+              "atSec": 21.2,
+              "label": "Emotional Fingerprints",
+              "sublabel": "Inhales and murmurs tell a story"
+            },
+            {
+              "id": "ch10_s07_b3",
+              "triggerPhrase": "lowers your guard",
+              "atSec": 52.1,
+              "label": "Quiet Persuasion",
+              "sublabel": "Softness outlasts sheer volume"
+            },
+            {
+              "id": "ch10_s07_b4",
+              "triggerPhrase": "turned gently inside",
+              "atSec": 64.1,
+              "label": "Inside-Out Megaphone",
+              "sublabel": "The mic amplified quiet honesty"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch10_s08",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Alongside the quiet microphone rose an unprecedented nervous system uniting a vast country into one simultaneous listener: national network radio. Watch how a single tune leapt effortlessly across time zones every Saturday night. It started inside a flagship studio in New York or Chicago, where a sleek house orchestra counted softly under glowing red on-air lights. From there, dedicated long-distance telephone wires carried the clean live audio across mountains and prairies to dozens of affiliated stations. Each local transmitter lifted the music onto regional frequencies reaching farmhouses, diners, and city apartments at the exact same heartbeat. Inside millions of living rooms, wooden receivers synchronized an entire culture around programs like Your Hit Parade, where the week's top songs were counted down in suspense. For the first time in history, strangers separated by three thousand miles could hum the identical chorus on Sunday morning, bound together by invisible copper and sky while coffee cooled slowly beside their chairs.",
+      "durationInSeconds": 73.1,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "How Network Radio Synchronized a Nation",
+          "accentWord": "Synchronized",
+          "nodes": [
+            {
+              "id": "studio",
+              "label": "Flagship Studio",
+              "sublabel": "NY or Chicago live",
+              "x": 220,
+              "y": 420,
+              "shape": "box",
+              "initialState": "active",
+              "revealBeatId": "ch10_s08_b1"
+            },
+            {
+              "id": "wire",
+              "label": "Phone Wire",
+              "sublabel": "Long-haul trunk",
+              "x": 510,
+              "y": 300,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "ch10_s08_b2"
+            },
+            {
+              "id": "affil",
+              "label": "Local Station",
+              "sublabel": "Regional tower",
+              "x": 800,
+              "y": 420,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "ch10_s08_b3"
+            },
+            {
+              "id": "dial",
+              "label": "Home Receiver",
+              "sublabel": "Saturday countdown",
+              "x": 1090,
+              "y": 300,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "ch10_s08_b4"
+            },
+            {
+              "id": "night",
+              "label": "Shared Chorus",
+              "sublabel": "Coast to coast",
+              "x": 1380,
+              "y": 420,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "ch10_s08_b5"
+            }
+          ],
+          "edges": [
+            {
+              "id": "nr1",
+              "from": "studio",
+              "to": "wire",
+              "label": "live feed",
+              "animated": true,
+              "revealBeatId": "ch10_s08_b2",
+              "status": "active"
+            },
+            {
+              "id": "nr2",
+              "from": "wire",
+              "to": "affil",
+              "label": "relay",
+              "animated": true,
+              "revealBeatId": "ch10_s08_b3",
+              "status": "active"
+            },
+            {
+              "id": "nr3",
+              "from": "affil",
+              "to": "dial",
+              "label": "AM wave",
+              "animated": true,
+              "revealBeatId": "ch10_s08_b4",
+              "status": "normal"
+            },
+            {
+              "id": "nr4",
+              "from": "dial",
+              "to": "night",
+              "label": "same hour",
+              "animated": true,
+              "revealBeatId": "ch10_s08_b5",
+              "status": "success"
+            }
+          ],
+          "beats": [
+            {
+              "id": "ch10_s08_b1",
+              "triggerPhrase": "flagship studio in",
+              "atSec": 17.1,
+              "label": "Origin · Flagship",
+              "sublabel": "Red on-air lamp lights the room",
+              "focusNodeId": "studio",
+              "status": "accent"
+            },
+            {
+              "id": "ch10_s08_b2",
+              "triggerPhrase": "long-distance telephone wires",
+              "atSec": 27.2,
+              "label": "Backbone · Wires",
+              "sublabel": "Dedicated lines spanned the continent",
+              "focusNodeId": "wire",
+              "status": "accent"
+            },
+            {
+              "id": "ch10_s08_b3",
+              "triggerPhrase": "Each local transmitter",
+              "atSec": 35,
+              "label": "Reach · Affiliates",
+              "sublabel": "Towns carried the same broadcast",
+              "focusNodeId": "affil",
+              "status": "neutral"
+            },
+            {
+              "id": "ch10_s08_b4",
+              "triggerPhrase": "Your Hit Parade",
+              "atSec": 50.7,
+              "label": "Ritual · Hit Parade",
+              "sublabel": "Weekly countdown unified pop taste",
+              "focusNodeId": "dial",
+              "status": "accent"
+            },
+            {
+              "id": "ch10_s08_b5",
+              "triggerPhrase": "hum the identical",
+              "atSec": 62.7,
+              "label": "Result · One Ear",
+              "sublabel": "Regional songs turned national overnight",
+              "focusNodeId": "night",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch10_s09",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Few transformations in cultural history happened as swiftly as radio conquering the American living room. In nineteen twenty-two, broadcast radio remained a tinkerer's curiosity, with barely two-tenths of one percent of households owning a receiver capable of pulling voices out of evening static. Within just eight short years, by nineteen thirty, that trickle swelled into a flood: roughly forty percent of homes gathered nightly around a humming speaker cabinet. Ten years later still, as the nineteen forties dawned, nearly eighty-three percent of American households owned at least one radio set, making music as ordinary and ever-present as running water or kitchen lamplight. Notice what that speed meant for songwriters. A catchy melody no longer needed years of slow sheet-music sales or traveling vaudeville trains to become famous. One glowing evening broadcast could turn an unknown song into a household memory before the morning coffee even cooled on the stove, reshaping the pace of fame across every town on earth.",
+      "durationInSeconds": 74,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "comparison_bars",
+          "title": "Share of U.S. Households Owning a Radio",
+          "accentWord": "Radio",
+          "subtitle": "From a rare hobbyist box to the warm hearth of almost every evening home",
+          "bars": [
+            {
+              "label": "1922 · Early Hobbyist Era",
+              "value": 2,
+              "displayValue": "0.2%",
+              "tone": "muted",
+              "beatId": "ch10_s09_b1"
+            },
+            {
+              "label": "1930 · Dawn of Network Shows",
+              "value": 40,
+              "displayValue": "~40%",
+              "tone": "secondary",
+              "beatId": "ch10_s09_b2"
+            },
+            {
+              "label": "1940 · Golden Age Hearth",
+              "value": 83,
+              "displayValue": "~83%",
+              "tone": "accent",
+              "beatId": "ch10_s09_b3"
+            }
+          ],
+          "beats": [
+            {
+              "id": "ch10_s09_b1",
+              "triggerPhrase": "two-tenths of one",
+              "atSec": 12,
+              "label": "1922 · Curiosity",
+              "sublabel": "Tiny crystal sets and headphones"
+            },
+            {
+              "id": "ch10_s09_b2",
+              "triggerPhrase": "roughly forty percent",
+              "atSec": 26.3,
+              "label": "1930 · Rising Tide",
+              "sublabel": "Four in ten homes tuned in nightly"
+            },
+            {
+              "id": "ch10_s09_b3",
+              "triggerPhrase": "nearly eighty-three percent",
+              "atSec": 35.9,
+              "label": "1940 · Everywhere",
+              "sublabel": "As common as kitchen lamplight"
+            },
+            {
+              "id": "ch10_s09_b4",
+              "triggerPhrase": "One glowing evening",
+              "atSec": 58.5,
+              "label": "Instant Hits",
+              "sublabel": "Songs spread overnight without sheet paper"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch10_s10",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Once the microphone became a permanent partner on stage, a brilliant generation of vocalists learned to play it like a violin bow drawn gently across silk. Listen to Billie Holiday late at night, resting just fractions of an inch behind the beat, barely lifting her voice yet letting every fragile consonant bruise the silence around it. Listen to young Frank Sinatra, studying the breath control of swing trombonist Tommy Dorsey so he could weave eight unbroken bars together in a single seamless exhale. When singers leaned close for soft sorrow and pulled back subtly for bright soaring peaks, the microphone stopped acting like passive furniture. It became a living lens zooming smoothly in and out of a human face. Even over huge brass big bands, a single relaxed voice could float unhurried in the center of the spotlight, teaching every pop singer afterward that true authority rarely needs to yell, because a calm voice leaning gently toward the ribbon always holds the darkest room longest.",
+      "durationInSeconds": 76.7,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "night_rooftop",
+          "locationTag": "Radio Studios & Ballrooms · 1938 – 1945",
+          "headline": "Playing the microphone like a silk bow",
+          "accentWord": "silk bow",
+          "beats": [
+            {
+              "id": "ch10_s10_b1",
+              "triggerPhrase": "to Billie Holiday",
+              "atSec": 12.4,
+              "label": "Billie Holiday",
+              "sublabel": "Behind the beat, fragile and devastating"
+            },
+            {
+              "id": "ch10_s10_b2",
+              "triggerPhrase": "young Frank Sinatra",
+              "atSec": 26.7,
+              "label": "Frank Sinatra",
+              "sublabel": "Seamless breath inspired by trombones"
+            },
+            {
+              "id": "ch10_s10_b3",
+              "triggerPhrase": "a living lens",
+              "atSec": 49.3,
+              "label": "Dynamic Framing",
+              "sublabel": "Leaning in and back shaped emotional focus"
+            },
+            {
+              "id": "ch10_s10_b4",
+              "triggerPhrase": "rarely needs to",
+              "atSec": 67.3,
+              "label": "Quiet Authority",
+              "sublabel": "Poise replaced volume on the main stage"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch10_s11",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "To serve those polished radio nights and warm three-minute broadcasts, songwriters in Tin Pan Alley refined the classic thirty-two-bar A-A-B-A song form. Its geometry feels almost like breathing inside a symmetrical wooden room. You begin with an eight-bar opening section called A, introducing the main melody and memorable title line so gently that anyone listening over dishwater catches it immediately. Next comes a second eight-bar A section, repeating the tune to anchor it deep inside short-term memory. Just before familiarity grows drowsy, an eight-bar B section — known affectionately as the bridge or the release — wanders into a fresh key and lifts the emotional horizon. Finally, a last eight-bar A section guides the ear peacefully back home. Eight plus eight plus eight plus eight equals thirty-two effortless measures. Neat, balanced, and deeply comforting, it shaped thousands of timeless standards still hummed in twilight lounges across the world today whenever a tired listener longs for a familiar tune to land softly home.",
+      "durationInSeconds": 75.4,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "worked_math",
+          "title": "The Thirty-Two-Bar AABA Radio Standard",
+          "accentWord": "AABA",
+          "subtitle": "Symmetry built for instant memorability during a single three-minute broadcast",
+          "mathSteps": [
+            {
+              "expression": "Section A (State the theme)",
+              "result": "8 bars",
+              "note": "Introduce the title hook cleanly while ears settle in",
+              "beatId": "ch10_s11_b1"
+            },
+            {
+              "expression": "Section A (Repeat & anchor)",
+              "result": "8 bars",
+              "note": "Confirm the melody so listeners remember it on first hear",
+              "beatId": "ch10_s11_b2"
+            },
+            {
+              "expression": "Section B (Bridge / Release)",
+              "result": "8 bars",
+              "note": "Shift key and lift tension before familiarity fades",
+              "beatId": "ch10_s11_b3"
+            },
+            {
+              "expression": "Section A (Return home) · 8+8+8+8",
+              "result": "32 bars",
+              "note": "Gentle closure for classic jazz and radio standards",
+              "beatId": "ch10_s11_b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "ch10_s11_b1",
+              "triggerPhrase": "opening section called",
+              "atSec": 17.5,
+              "label": "A · Opening Theme",
+              "sublabel": "Memorable hook introduced gently"
+            },
+            {
+              "id": "ch10_s11_b2",
+              "triggerPhrase": "second eight-bar A",
+              "atSec": 29,
+              "label": "A · Memory Anchor",
+              "sublabel": "Repetition cements the refrain"
+            },
+            {
+              "id": "ch10_s11_b3",
+              "triggerPhrase": "known affectionately as",
+              "atSec": 40.1,
+              "label": "B · The Bridge",
+              "sublabel": "Fresh harmony refreshes the ear"
+            },
+            {
+              "id": "ch10_s11_b4",
+              "triggerPhrase": "equals thirty-two effortless",
+              "atSec": 57.6,
+              "label": "32-Bar Symmetry",
+              "sublabel": "The blueprint of the Great American Songbook"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch10_s12",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "So before the night turns colder, pause a second to picture the sky above any town in nineteen forty. You could not see them, yet invisible songs swam quietly through the rafters, crossing dark wheat fields, icy lakes, and glowing city boulevards without making a sound until someone twisted a round bakelite knob. Inside warm kitchens and midnight cars, a stranger's quiet breath kept lonely listeners company through economic hardship and global war. Microphones and radio taught modern music two permanent habits: speak softly enough to be trusted, and build a refrain simple enough to survive static. Yet out beyond the polished velvet curtains of New York studios, another river of songwriting was gathering strength along gravel highways, cotton rows, and damp mountain porches. Soon, three plain chords and a battered acoustic guitar were going to walk right through the studio door and turn everyday heartbreak into literature, trading sleek ballroom polish for gravel roads and unvarnished grace.",
+      "durationInSeconds": 73.5,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "Invisible Company",
+          "lines": [
+            {
+              "text": "The night sky filled",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "ch10_s12_b1"
+            },
+            {
+              "text": "with quiet voices,",
+              "accentWord": "voices,",
+              "size": "large",
+              "tone": "ink",
+              "beatId": "ch10_s12_b2"
+            },
+            {
+              "text": "turning distance",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "ch10_s12_b3"
+            },
+            {
+              "text": "into company.",
+              "accentWord": "company.",
+              "size": "hero",
+              "tone": "accent",
+              "beatId": "ch10_s12_b4"
+            }
+          ],
+          "footerNote": "Coming next · Chapter 11 · Country, Folk Revival & The Confessional Lyric",
+          "beats": [
+            {
+              "id": "ch10_s12_b1",
+              "triggerPhrase": "invisible songs swam",
+              "atSec": 11.5,
+              "label": "Radio Airwaves",
+              "sublabel": "Music woven silently across the sky"
+            },
+            {
+              "id": "ch10_s12_b2",
+              "triggerPhrase": "stranger's quiet breath",
+              "atSec": 27.6,
+              "label": "Solace in the Dark",
+              "sublabel": "Voices keeping lonely homes company"
+            },
+            {
+              "id": "ch10_s12_b3",
+              "triggerPhrase": "speak softly enough",
+              "atSec": 37.8,
+              "label": "Two New Habits",
+              "sublabel": "Trustworthy tone and lasting hooks"
+            },
+            {
+              "id": "ch10_s12_b4",
+              "triggerPhrase": "three plain chords",
+              "atSec": 57.6,
+              "label": "Next · Country & Folk",
+              "sublabel": "Everyday truth walks through the door"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

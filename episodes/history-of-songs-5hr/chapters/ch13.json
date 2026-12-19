@@ -1,0 +1,1044 @@
+{
+  "chapterIndex": 13,
+  "chapterTitle": "The Studio Becomes an Instrument",
+  "scenes": [
+    {
+      "id": "ch13_s01",
+      "moodOverride": {
+        "canvas": "#080D14",
+        "surface": "#101A26",
+        "surfaceBorder": "#20334A",
+        "ink": "#E2EBF2",
+        "muted": "#859DB0",
+        "accent": "#6EC6D9",
+        "secondary": "#9BA8E8",
+        "danger": "#EB9494",
+        "success": "#7FD4B0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Picture a quiet control room late at night around nineteen fifty-eight. The studio lights are dimmed to amber, and the glass window overlooks an empty wooden floor lined with folding chairs and coiled microphone cables. An engineer leans slowly over a brushed steel console and threads a glossy ribbon of dark brown iron oxide tape past three polished metal heads. When the heavy reels begin to turn, they whisper softly like rain brushing against a windowpane. For thousands of years, recording a song simply meant setting a mirror in front of a living room and hoping nobody dropped a drumstick or lost a breath. Tonight, something quieter and far more astonishing begins to happen inside that dark glass booth. The ribbon of magnetic dust allows sound to be paused, sliced with a steel razor blade, folded back upon itself, and stacked carefully across invisible shelves of time. Slowly, without warning, the recording studio itself becomes a musical instrument. Nothing about how songs are imagined, built, or remembered will ever feel the same again.",
+      "durationInSeconds": 80.4,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "CHAPTER THIRTEEN · 1954 – 1969",
+          "headline": "The Studio Becomes an Instrument",
+          "accentWord": "Instrument",
+          "subline": "Magnetic tape, stacked harmonies, and the birth of sonic architecture",
+          "timestampTag": "ERA IV · STUDIO ARCHITECTURE"
+        }
+      }
+    },
+    {
+      "id": "ch13_s02",
+      "moodOverride": {
+        "canvas": "#080D14",
+        "surface": "#101A26",
+        "surfaceBorder": "#20334A",
+        "ink": "#E2EBF2",
+        "muted": "#859DB0",
+        "accent": "#6EC6D9",
+        "secondary": "#9BA8E8",
+        "danger": "#EB9494",
+        "success": "#7FD4B0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "To feel why magnetic tape changed songwriting so deeply, step back for a moment to the earlier age of direct disc cutting. Before nineteen forty-seven, a recording session was essentially a tightrope walk held indoors. Every musician crowded around one or two microphones mounted on tall brass stands, watching the conductor lift an index finger while a diamond stylus carved continuous grooves into a spinning blank lacquer platter. If the pianist clipped a wrong chord during the final chorus, or if a trumpet player coughed gently before the last cadence, the entire disc had to be thrown aside into the scrap bin. Everyone wiped their foreheads, tuned their instruments again, and climbed back to measure one. Arrangements stayed crisp, cautious, and wonderfully alive with adrenaline. Yet nobody could ever stop halfway through a verse, paint a softer harmony above the bridge, or listen back alone to hear how a song might bloom differently tomorrow. Every performance vanished into lacquer the instant it touched the air.",
+      "durationInSeconds": 76.7,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "warm_desk",
+          "locationTag": "BEFORE MAGNETIC TAPE · DIRECT-TO-DISC",
+          "headline": "One Room, One Breath, One Take",
+          "accentWord": "One Take",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "tightrope walk held",
+              "atSec": 14.6,
+              "label": "No Safety Net",
+              "sublabel": "Every session recorded directly onto spinning lacquer"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "scrap bin",
+              "atSec": 46.4,
+              "label": "Single Error Resets All",
+              "sublabel": "One missed note ruined the entire master disc",
+              "status": "danger"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "cautious, and wonderfully",
+              "atSec": 55.1,
+              "label": "Live Electricity",
+              "sublabel": "Arrangements favored tight rehearsal over sonic experiment"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "paint a softer",
+              "atSec": 62.1,
+              "label": "Frozen Performance",
+              "sublabel": "Time could not yet be edited or layered"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch13_s03",
+      "moodOverride": {
+        "canvas": "#080D14",
+        "surface": "#101A26",
+        "surfaceBorder": "#20334A",
+        "ink": "#E2EBF2",
+        "muted": "#859DB0",
+        "accent": "#6EC6D9",
+        "secondary": "#9BA8E8",
+        "danger": "#EB9494",
+        "success": "#7FD4B0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "The person who cracked open that glass ceiling was an inventive guitarist and tinkerer named Les Paul. In nineteen forty-nine, working quietly inside his home studio in California, he bolted an extra playback head onto one of the earliest American reel-to-reel tape recorders made by Ampex. That single hardware adjustment introduced a breathtaking illusion called sound on sound. Les Paul could play one guitar melody onto the moving tape, rewind the reel to the very beginning, listen carefully through headphones, and record a second harmony line directly alongside the first. Then he could rewind again, speed the tape slightly so the strings sparkled like tiny mandolins, and lay down a third voice with Mary Ford singing beside her own mirrored ghost. Suddenly, two human beings sounded like a silver orchestra suspended inside warm air. Recording was no longer just a witness to a performance. It had become a quiet workshop for bending time, where patience replaced the pressure of a single flawless take.",
+      "durationInSeconds": 75.8,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "SOUND ON SOUND · 1949",
+          "lines": [
+            {
+              "text": "Record one voice in the present.",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "text": "Rewind the magnetic ribbon.",
+              "size": "large",
+              "tone": "ink",
+              "beatId": "b2"
+            },
+            {
+              "text": "Harmonize with your own yesterday.",
+              "accentWord": "yesterday",
+              "size": "hero",
+              "tone": "accent",
+              "beatId": "b3"
+            }
+          ],
+          "footerNote": "Les Paul added a second head to an Ampex recorder — turning tape into layered time.",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "extra playback head",
+              "atSec": 14.6,
+              "label": "Hardware Hack",
+              "sublabel": "One extra tape head unlocked overdubbing"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "rewind the reel",
+              "atSec": 32.1,
+              "label": "Sound on Sound",
+              "sublabel": "Playing along with earlier takes in real time"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "own mirrored ghost",
+              "atSec": 54.7,
+              "label": "Two Became Many",
+              "sublabel": "Varispeed and stacked voices broke physical limits",
+              "status": "accent"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch13_s04",
+      "moodOverride": {
+        "canvas": "#080D14",
+        "surface": "#101A26",
+        "surfaceBorder": "#20334A",
+        "ink": "#E2EBF2",
+        "muted": "#859DB0",
+        "accent": "#6EC6D9",
+        "secondary": "#9BA8E8",
+        "danger": "#EB9494",
+        "success": "#7FD4B0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "grid_dots",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "By the middle of the nineteen sixties, the standard workhorse inside elite studios was a refrigerator-sized machine holding just four parallel strips of sound on one inch wide magnetic tape. Imagine trying to paint a sprawling mural using only four narrow wooden shelves. On track one, engineers laid down drums and bass locked tightly together. On track two, they placed rhythm guitars and piano chords. On track three, perhaps handclaps, tambourines, or a soft organ bed. That left only one open lane for a lead vocal. So engineers invented a delicate ritual called bouncing down. They blended tracks one, two, and three through a mixing console and recorded that finished balance onto track four of a fresh tape reel. Suddenly, three empty lanes opened up again like fresh snow. Every bounce added a faint cloud of comforting tape hiss, yet it gifted songwriters entire skylines of strings, brass, and whispered background choirs, turning modest rooms into shimmering sonic worlds.",
+      "durationInSeconds": 74,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "The Four-Track Bounce-Down Workflow",
+          "accentWord": "Bounce-Down",
+          "nodes": [
+            {
+              "id": "tracks",
+              "label": "Tracks 1–3",
+              "sublabel": "Drums · Bass · Keys",
+              "x": 280,
+              "y": 390,
+              "shape": "box",
+              "initialState": "active",
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "console",
+              "label": "Mixdown Console",
+              "sublabel": "Balance & EQ blend",
+              "x": 630,
+              "y": 390,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "track4",
+              "label": "Reel B · Track 4",
+              "sublabel": "Combined backing bed",
+              "x": 980,
+              "y": 290,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "open",
+              "label": "New Open Lanes",
+              "sublabel": "Lead vocal · Strings · Horns",
+              "x": 1300,
+              "y": 460,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b4",
+              "fixBeatId": "b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "tracks",
+              "to": "console",
+              "label": "sum",
+              "animated": true,
+              "revealBeatId": "b2",
+              "status": "active"
+            },
+            {
+              "id": "e2",
+              "from": "console",
+              "to": "track4",
+              "label": "bounce",
+              "animated": true,
+              "revealBeatId": "b3",
+              "status": "active"
+            },
+            {
+              "id": "e3",
+              "from": "track4",
+              "to": "open",
+              "label": "frees 3 tracks",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "success"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "drums and bass",
+              "atSec": 22.9,
+              "label": "Fill Lanes 1–3",
+              "sublabel": "Rhythm bed occupies three narrow strips",
+              "focusNodeId": "tracks"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "called bouncing down",
+              "atSec": 42.7,
+              "label": "Permanent Mix",
+              "sublabel": "Engineers commit a balance before vocals exist",
+              "focusNodeId": "console"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "fresh tape reel",
+              "atSec": 53.8,
+              "label": "One Consolidated Track",
+              "sublabel": "Backing band compressed onto a single lane",
+              "focusNodeId": "track4"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "entire skylines of",
+              "atSec": 66.2,
+              "label": "Three Lanes Reborn",
+              "sublabel": "Vocals, choirs, and strings stack freely",
+              "focusNodeId": "open",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch13_s05",
+      "moodOverride": {
+        "canvas": "#080D14",
+        "surface": "#101A26",
+        "surfaceBorder": "#20334A",
+        "ink": "#E2EBF2",
+        "muted": "#859DB0",
+        "accent": "#6EC6D9",
+        "secondary": "#9BA8E8",
+        "danger": "#EB9494",
+        "success": "#7FD4B0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "As tape manufacturers perfected wider ribbons and narrower magnetic heads, the invisible canvas inside the recording booth doubled again and again over barely twenty years. In nineteen fifty, almost every popular song arrived on a single monophonic channel, where every singer and snare drum shared one point in space. By the late fifties, stereo offered two distinct channels, letting a listener imagine a guitar glowing on the left lamp while a piano hummed warmly on the right. Four-track machines carried the early Beatles and the Beach Boys through unforgettable experiments. Soon eight-track consoles opened generous room for individual brass horns and double-tracked vocals. By the early seventies, sixteen-track and twenty-four-track recorders swept across studios in Los Angeles, London, and New York. With each extra lane, engineers no longer had to rush decisions early. Every drum skin, every whispered breath, and every distant cello could keep its own private doorway until the final mix, letting producers sculpt depth like painters working in soft light.",
+      "durationInSeconds": 75.8,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "comparison_bars",
+          "title": "Expansion of Simultaneous Tape Tracks",
+          "accentWord": "Tape Tracks",
+          "subtitle": "More parallel lanes meant musicians could shape sound layer by layer",
+          "bars": [
+            {
+              "label": "1950 · Mono",
+              "value": 4,
+              "displayValue": "1 track",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "label": "1958 · Stereo",
+              "value": 8,
+              "displayValue": "2 tracks",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "label": "1963 · Four-Track",
+              "value": 17,
+              "displayValue": "4 tracks",
+              "tone": "secondary",
+              "beatId": "b2"
+            },
+            {
+              "label": "1968 · Eight-Track",
+              "value": 33,
+              "displayValue": "8 tracks",
+              "tone": "secondary",
+              "beatId": "b3"
+            },
+            {
+              "label": "1971 · Sixteen-Track",
+              "value": 67,
+              "displayValue": "16 tracks",
+              "tone": "accent",
+              "beatId": "b4"
+            },
+            {
+              "label": "1974 · Twenty-Four-Track",
+              "value": 100,
+              "displayValue": "24 tracks",
+              "tone": "success",
+              "beatId": "b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "single monophonic channel",
+              "atSec": 16.4,
+              "label": "Mono & Stereo",
+              "sublabel": "One or two channels shared by the whole band"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "early Beatles",
+              "atSec": 37.6,
+              "label": "Four-Track Era",
+              "sublabel": "Creative constraints sparked bold studio tricks"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "generous room",
+              "atSec": 43.6,
+              "label": "Eight-Track Freedom",
+              "sublabel": "Dedicated lanes for individual instruments"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "private doorway",
+              "atSec": 68,
+              "label": "Twenty-Four Tracks",
+              "sublabel": "Every microphone remained editable until final mixdown",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch13_s06",
+      "moodOverride": {
+        "canvas": "#080D14",
+        "surface": "#101A26",
+        "surfaceBorder": "#20334A",
+        "ink": "#E2EBF2",
+        "muted": "#859DB0",
+        "accent": "#6EC6D9",
+        "secondary": "#9BA8E8",
+        "danger": "#EB9494",
+        "success": "#7FD4B0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Walk down Santa Monica Boulevard in Los Angeles in nineteen sixty-three, push open the modest door of Gold Star Studios, and you enter a room barely wider than a quiet living space. Yet out of that crowded box rolled an avalanche of sound that shook car dashboards across America. Producer Phil Spector treated every recording session like a miniature cathedral built strictly for mono radio speakers. He packed three grand pianos, four acoustic guitars, castanets, timpani, and towering strings into a space designed for a small jazz combo. Each musician played the exact same chord slightly out of microscopic alignment with the others, while sound bled freely from microphone to microphone. Then Spector sent the entire blend down a thick speaker into a tiny trapezoidal concrete echo chamber behind the wall. When it returned, individual players dissolved into one shimmering, heroic silhouette he proudly called his Wall of Sound. Teenagers listening through tinny dashboard speakers felt swept away by an ocean.",
+      "durationInSeconds": 74.9,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "dark_aisle",
+          "locationTag": "GOLD STAR STUDIOS · LOS ANGELES, 1963",
+          "headline": "The Shimmering Wall of Sound",
+          "accentWord": "Wall of Sound",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "crowded box rolled",
+              "atSec": 16.9,
+              "label": "Tiny Room, Giant Force",
+              "sublabel": "Gold Star held dense orchestras in tight acoustics"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "three grand pianos",
+              "atSec": 31.6,
+              "label": "Massive Doubling",
+              "sublabel": "Multiple players doubled the exact same part"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "concrete echo chamber",
+              "atSec": 57.9,
+              "label": "Natural Reverb Box",
+              "sublabel": "Sound bounced across trapezoidal plaster walls"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "one shimmering, heroic",
+              "atSec": 63.9,
+              "label": "Individuality Dissolves",
+              "sublabel": "Designed to hit hard through tiny car radios",
+              "status": "accent"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch13_s07",
+      "moodOverride": {
+        "canvas": "#080D14",
+        "surface": "#101A26",
+        "surfaceBorder": "#20334A",
+        "ink": "#E2EBF2",
+        "muted": "#859DB0",
+        "accent": "#6EC6D9",
+        "secondary": "#9BA8E8",
+        "danger": "#EB9494",
+        "success": "#7FD4B0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "grid_dots",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Across the country in Detroit, inside a humble two-story house painted crisp blue and white, Berry Gordy borrowed an idea straight from the automobile plants humming just down the boulevard. He called the small basement studio Hitsville, and it operated twenty-two hours a day like a loving musical assembly line. Staff songwriters crafted irresistible three-minute melodies downstairs while session giants known as the Funk Brothers sat tucked between exposed wooden stairs and a warm upright piano. Rather than chasing distant perfection, they plugged James Jamerson's bass straight into a modified console, layered soaring gospel-trained vocalists on top, and added crisp tambourines that sparkled even on tiny transistor radios. Every Friday morning, staff gathered inside a small room for quality control, testing fresh acetates side by side against the week's biggest hits. If a song did not make heads nod within ten seconds, it quietly returned to the drawing board. Discipline and tenderness worked hand in hand beneath that modest roof.",
+      "durationInSeconds": 74.4,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "Motown’s Hitsville Assembly Line",
+          "accentWord": "Assembly Line",
+          "nodes": [
+            {
+              "id": "writers",
+              "label": "Songwriting Team",
+              "sublabel": "Holland–Dozier–Holland",
+              "x": 250,
+              "y": 390,
+              "shape": "box",
+              "initialState": "active",
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "band",
+              "label": "Funk Brothers",
+              "sublabel": "Snake Pit house band",
+              "x": 580,
+              "y": 290,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "vocals",
+              "label": "Vocal Finishing",
+              "sublabel": "Charm school & polish",
+              "x": 910,
+              "y": 460,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "qc",
+              "label": "Friday Quality Control",
+              "sublabel": "Head-nod radio test",
+              "x": 1270,
+              "y": 370,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "b4",
+              "fixBeatId": "b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "writers",
+              "to": "band",
+              "label": "charts",
+              "animated": true,
+              "revealBeatId": "b2",
+              "status": "active"
+            },
+            {
+              "id": "e2",
+              "from": "band",
+              "to": "vocals",
+              "label": "groove bed",
+              "animated": true,
+              "revealBeatId": "b3",
+              "status": "active"
+            },
+            {
+              "id": "e3",
+              "from": "vocals",
+              "to": "qc",
+              "label": "acetate cut",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "success"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "musical assembly line",
+              "atSec": 22,
+              "label": "Inspired by Detroit Auto Plants",
+              "sublabel": "Focused craft repeated at remarkable scale",
+              "focusNodeId": "writers"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "Funk Brothers sat",
+              "atSec": 29.3,
+              "label": "The Snake Pit",
+              "sublabel": "One unmatched rhythm section cut hundreds of classics",
+              "focusNodeId": "band"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "soaring gospel-trained vocalists",
+              "atSec": 42.7,
+              "label": "Direct Bass & Crisp Vocals",
+              "sublabel": "Engineered to shimmer on small AM speakers",
+              "focusNodeId": "vocals"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "make heads nod",
+              "atSec": 63,
+              "label": "Friday Morning Jury",
+              "sublabel": "Only undeniable hooks shipped to radio",
+              "focusNodeId": "qc",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch13_s08",
+      "moodOverride": {
+        "canvas": "#080D14",
+        "surface": "#101A26",
+        "surfaceBorder": "#20334A",
+        "ink": "#E2EBF2",
+        "muted": "#859DB0",
+        "accent": "#6EC6D9",
+        "secondary": "#9BA8E8",
+        "danger": "#EB9494",
+        "success": "#7FD4B0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Meanwhile in north London, behind the quiet stucco walls of Abbey Road Studios, engineers still wore crisp white lab coats and worked under fluorescent lamps. Into that polite world walked four curious musicians from Liverpool who refused to hear the word impossible. Alongside producer George Martin and young engineer Geoff Emerick, the Beatles asked wild, dreamlike questions during late-night sessions. Could John's voice sound like the Dalai Lama chanting from the peak of a snowy mountain? Emerick unplugged a spinning wooden Leslie speaker normally built for a Hammond organ and piped the microphone straight through its whirling baffle. On another evening, they snipped yards of carnival calliope tape into tiny paper-thin ribbons, tossed them carelessly into the air, and spliced them back in whatever playful order their fingers found on the floor. Reversed guitars exhaled like glowing tides. Drums sank gently into folded linen towels. The rules quietly vanished, replaced by wonder, curiosity, and joyful nighttime experimentation.",
+      "durationInSeconds": 73.1,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "warm_desk",
+          "locationTag": "ABBEY ROAD STUDIO TWO · LONDON, 1966",
+          "headline": "Turning Lab Coats Into Dreamers",
+          "accentWord": "Dreamers",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "crisp white lab",
+              "atSec": 7.7,
+              "label": "Formal British Protocol",
+              "sublabel": "Strict rules governed microphone placement and volume"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "spinning wooden Leslie",
+              "atSec": 36.7,
+              "label": "Voice Through a Speaker",
+              "sublabel": "Tomorrow Never Knows bent vocal acoustics"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "yards of carnival",
+              "atSec": 47.8,
+              "label": "Random Tape Collage",
+              "sublabel": "Calliope strips tossed and spliced by hand"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "folded linen towels",
+              "atSec": 65.7,
+              "label": "Deadened, Warm Drums",
+              "sublabel": "Every physical object became a tone filter",
+              "status": "accent"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch13_s09",
+      "moodOverride": {
+        "canvas": "#080D14",
+        "surface": "#101A26",
+        "surfaceBorder": "#20334A",
+        "ink": "#E2EBF2",
+        "muted": "#859DB0",
+        "accent": "#6EC6D9",
+        "secondary": "#9BA8E8",
+        "danger": "#EB9494",
+        "success": "#7FD4B0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "grid_dots",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Once studio alchemy entered the bloodstream of popular music, the humble three-minute blueprint began to stretch gently at the seams. Earlier in the century, a song obeyed the strict frame of the seven-inch single, racing swiftly to a chorus before a radio listener reached for the tuning dial. Now, albums like Pet Sounds, Revolver, and Sergeant Pepper invited listeners to close the bedroom door, lower the needle once, and dwell inside an entire evening-length world. Individual tracks dissolved cleanly into one another with no silence between them. Sections shifted key, slowed into meditative acoustic bridges, or bloomed into swirling orchestral codas. A song could open with quiet birdsong, wander through a brass marching band, pause inside a dreamlike piano ballad, and return to its opening theme half an hour later. The long-playing vinyl record had grown from a cardboard envelope of singles into a complete musical novel designed for unhurried listening from beginning to end.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "SongStructureTimeline",
+          "props": {
+            "title": "From Three-Minute Single to Studio Suite",
+            "rows": [
+              {
+                "era": "1958 · Radio Single Blueprint",
+                "duration": "2:35",
+                "blocks": [
+                  {
+                    "label": "Intro",
+                    "weight": 8,
+                    "tone": "muted"
+                  },
+                  {
+                    "label": "Verse",
+                    "weight": 20,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "Chorus",
+                    "weight": 18,
+                    "tone": "accent"
+                  },
+                  {
+                    "label": "Verse",
+                    "weight": 20,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "Solo",
+                    "weight": 14,
+                    "tone": "success"
+                  },
+                  {
+                    "label": "Chorus",
+                    "weight": 20,
+                    "tone": "accent"
+                  }
+                ]
+              },
+              {
+                "era": "1966 · Chamber-Pop Arrangement",
+                "duration": "3:45",
+                "blocks": [
+                  {
+                    "label": "Atmosphere",
+                    "weight": 14,
+                    "tone": "muted"
+                  },
+                  {
+                    "label": "Verse",
+                    "weight": 16,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "Harmonies",
+                    "weight": 20,
+                    "tone": "success"
+                  },
+                  {
+                    "label": "Bridge",
+                    "weight": 18,
+                    "tone": "danger"
+                  },
+                  {
+                    "label": "Fade Suite",
+                    "weight": 32,
+                    "tone": "accent"
+                  }
+                ]
+              },
+              {
+                "era": "1967 · Seamless Concept Album",
+                "duration": "39:52",
+                "blocks": [
+                  {
+                    "label": "Overture",
+                    "weight": 14,
+                    "tone": "accent"
+                  },
+                  {
+                    "label": "Crossfade Suite",
+                    "weight": 24,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "Tape Collage",
+                    "weight": 16,
+                    "tone": "success"
+                  },
+                  {
+                    "label": "Reprise",
+                    "weight": 16,
+                    "tone": "danger"
+                  },
+                  {
+                    "label": "Final Chord",
+                    "weight": 30,
+                    "tone": "accent"
+                  }
+                ]
+              }
+            ]
+          },
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "strict frame of",
+              "atSec": 13.2,
+              "label": "The 7-Inch Single Frame",
+              "sublabel": "Built for fast radio spins and jukebox timers"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "Pet Sounds, Revolver",
+              "atSec": 23.8,
+              "label": "Studio Suites Emerge",
+              "sublabel": "Layers of woodwinds, bells, and vocal counterpoint"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "complete musical novel",
+              "atSec": 66.7,
+              "label": "The Album as Artwork",
+              "sublabel": "Songs linked together without silence between tracks",
+              "status": "accent"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch13_s10",
+      "moodOverride": {
+        "canvas": "#080D14",
+        "surface": "#101A26",
+        "surfaceBorder": "#20334A",
+        "ink": "#E2EBF2",
+        "muted": "#859DB0",
+        "accent": "#6EC6D9",
+        "secondary": "#9BA8E8",
+        "danger": "#EB9494",
+        "success": "#7FD4B0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Nothing reveals this tectonic shift more plainly than simply counting the clock hours spent inside a studio. In February of nineteen sixty-three, the Beatles stepped into Abbey Road around ten in the morning with sandwiches, hot tea, and a handful of rehearsed songs. Just under ten hours later, they walked back out into the damp London fog having captured almost their entire debut album live to two-track tape. It sounded bright, breathless, and honest, like leaning beside a wooden stage. Four winters later, those same four musicians returned to record a single album that consumed roughly four hundred hours of slow, patient midnight craftsmanship. Engineers stopped watching the wall clock as if they were renting a taxi. Time became cheap compared to imagination. For better or worse, the goal shifted away from capturing how a band sounded on Tuesday evening toward sculpting a timeless object that could never be played identically twice, even by its own creators.",
+      "durationInSeconds": 73.1,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "stat_drop",
+          "title": "Studio Hours Spent Crafting One Album",
+          "accentWord": "Studio Hours",
+          "subtitle": "From capturing a single day’s live energy to sculpting an unrepeatable artifact",
+          "fromValue": "10 hrs",
+          "fromLabel": "Please Please Me · 1963",
+          "toValue": "400 hrs",
+          "toLabel": "Sgt. Pepper · 1967",
+          "dropBeatId": "b2",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "ten hours later",
+              "atSec": 21,
+              "label": "Captured in One Day",
+              "sublabel": "Live energy frozen straight to two-track tape"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "roughly four hundred",
+              "atSec": 44.1,
+              "label": "40× Time Expansion",
+              "sublabel": "Slow, sculptural layering replaced live capture",
+              "status": "accent"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "sculpting a timeless",
+              "atSec": 65.3,
+              "label": "Born on Magnetic Tape",
+              "sublabel": "Music no longer needed a concert stage to exist"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch13_s11",
+      "moodOverride": {
+        "canvas": "#080D14",
+        "surface": "#101A26",
+        "surfaceBorder": "#20334A",
+        "ink": "#E2EBF2",
+        "muted": "#859DB0",
+        "accent": "#6EC6D9",
+        "secondary": "#9BA8E8",
+        "danger": "#EB9494",
+        "success": "#7FD4B0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "rain",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Out in California, Brian Wilson embodied the quiet wonder and private ache of this new era more vividly than almost anyone. While his bandmates toured stadiums around the globe, he stayed home in a quiet room ringed with warm wooden upright pianos, hearing entire pocket symphonies echo gently between his ears. When he walked into Western Recorders with session legends known as the Wrecking Crew, he did not hand out printed orchestral scores filled with classical polish. Instead, he hummed basslines into Hal Blaine's ear, asked French horns to glow beneath bicycle bells and empty plastic water jugs, and blended electro-theremin glimmers until the air felt like amber sunlight drifting across Pacific waves. In songs like Good Vibrations, he recorded dozens of separate tiny fragments across four different studios, then stitched them together with tape splices like a watchmaker assembling constellations. A pop song had learned how to daydream in glowing technicolor harmony, one tender studio splice at a time.",
+      "durationInSeconds": 74.4,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "horizon_minimal",
+          "locationTag": "WESTERN RECORDERS · HOLLYWOOD, 1966",
+          "headline": "Pocket Symphonies on Tape",
+          "accentWord": "Symphonies",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "quiet room ringed",
+              "atSec": 16,
+              "label": "Staying Home to Compose",
+              "sublabel": "The producer stepped off the stage into the studio"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "empty plastic water",
+              "atSec": 43.6,
+              "label": "Everyday Objects as Timbre",
+              "sublabel": "Water jugs, bicycle bells, and sleigh bells blended seamlessly"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "four different studios",
+              "atSec": 58.4,
+              "label": "Modular Songbuilding",
+              "sublabel": "Good Vibrations stitched from dozens of tape vignettes",
+              "status": "accent"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch13_s12",
+      "moodOverride": {
+        "canvas": "#080D14",
+        "surface": "#101A26",
+        "surfaceBorder": "#20334A",
+        "ink": "#E2EBF2",
+        "muted": "#859DB0",
+        "accent": "#6EC6D9",
+        "secondary": "#9BA8E8",
+        "danger": "#EB9494",
+        "success": "#7FD4B0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "So as the tape reels slow gently to a stop at the end of the nineteen sixties, pause for a quiet breath and notice what changed forever beneath our ears. Before magnetic tape, a song existed only while lungs pushed air and wooden strings trembled in real time. Once sound could be lifted from the clock, trimmed by hand, painted with concrete echo, and stacked gently inside four parallel lanes, songwriting gained a second dimension. A studio no longer asked simply what a singer did in front of the microphone. It asked what kind of imaginary room a listener deserved to step inside. You could build a cathedral-like hall out of a closet, whisper directly into someone's ear from ten thousand miles away, or stitch autumn and spring into a single verse. Yet for all the wonders spinning on iron oxide reels, a deeper physical force was about to step forward and claim the center of the floor.",
+      "durationInSeconds": 73.5,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "END OF CHAPTER THIRTEEN",
+          "lines": [
+            {
+              "text": "Before tape, recording was a photograph.",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "text": "After tape, recording became architecture.",
+              "accentWord": "architecture",
+              "size": "hero",
+              "tone": "accent",
+              "beatId": "b2"
+            },
+            {
+              "text": "Next: the human breath and the gravity of the groove.",
+              "size": "medium",
+              "tone": "secondary",
+              "beatId": "b3"
+            }
+          ],
+          "footerNote": "Take a breath. The studio taught songs how to hold imaginary rooms.",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "trembled in real",
+              "atSec": 20.6,
+              "label": "A Passing Moment",
+              "sublabel": "Sound vanished as quickly as it arrived"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "imaginary room a",
+              "atSec": 44.1,
+              "label": "Acoustic Worldbuilding",
+              "sublabel": "Producers sculpted rooms that never existed physically",
+              "status": "accent"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "deeper physical force",
+              "atSec": 66.2,
+              "label": "Enter Soul & Funk",
+              "sublabel": "Next chapter shifts from glass booths to the body"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

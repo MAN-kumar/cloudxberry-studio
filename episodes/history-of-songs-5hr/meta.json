@@ -1,0 +1,17 @@
+{
+  "slug": "history-of-songs-5hr",
+  "title": "Literally Everything About the History of Songs (5-Hour Deep Dive)",
+  "topic": "A Calm 5-Hour Journey from 40,000 BCE Bone Flutes to Algorithmic Streaming",
+  "mode": "sleep_lecture",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "brandName": "CloudXStudio",
+  "voice": "bm_george",
+  "voiceSpeed": 0.88,
+  "scenePauseSec": 0.70,
+  "ambiencePreset": "soft_rain",
+  "ambienceVolumeDb": -28,
+  "showCaptions": false,
+  "masterAudioFile": ""
+}

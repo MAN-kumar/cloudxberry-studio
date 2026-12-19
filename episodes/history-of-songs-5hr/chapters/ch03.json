@@ -1,0 +1,993 @@
+{
+  "chapterIndex": 3,
+  "chapterTitle": "Sacred Chants & The Invention of Sheet Music",
+  "scenes": [
+    {
+      "id": "ch03_s01",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "rain",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Welcome to our third chapter, where song steps gently inside tall arches of cool gray stone and discovers how to remember itself forever. For nearly a thousand years after the fall of Rome, Europe heard its most famous songs not in noisy concert halls, but in hushed candlelit monasteries before sunrise. Tonight, rain taps faintly against leaded abbey windows while we trace one of the quietest revolutions in human history. Before Guido of Arezzo dipped a goose quill into red and yellow ink, every hymn lived exclusively inside fragile human memory. One forgotten syllable meant an entire beloved melody vanished forever into morning air. Over the next quiet minutes, watch how squiggles hovering above Latin words straightened into ruled staff lines, named the familiar musical ladder do re mi, and finally unlocked multi voice cathedral harmony. Rest comfortably, soften your shoulders, let the slow stone resonance wash over you, and listen to how ink conquered forgetting.",
+      "durationInSeconds": 72.6,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "Chapter 03 · 600 CE – 1250 CE",
+          "headline": "Sacred Chants & The Invention of Sheet Music",
+          "accentWord": "Sheet Music",
+          "subline": "How medieval monks turned fleeting breath into permanent, portable memory on vellum",
+          "timestampTag": "PART III · NOTATION"
+        }
+      }
+    },
+    {
+      "id": "ch03_s02",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "rain",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Step gently inside a quiet Benedictine abbey at four in the morning. Outside, soft rain runs steadily down dark slate roofs and wet garden herbs. Inside, cool stone walls breathe faintly of warm beeswax and damp wool. Twenty monks stand in two facing wooden stalls, hoods drawn low against the predawn chill, hands tucked peacefully inside wide sleeves. There are no drums, no harps, no pounding meter, and no solo star waiting for applause. When the cantor sings the first soft syllable, the remaining voices fold quietly into the exact same note, rising and falling in smooth, unhurried waves we call Gregorian chant. Listen closely to why it feels strangely timeless even tonight. Without sharp beats telling your foot where to tap, the melody floats calmly like pale candle smoke drifting up toward the vaulted ceiling. Every single breath is shaped strictly by the natural stress of spoken Latin, cradling the tired ear in calm, spacious stillness.",
+      "durationInSeconds": 73.1,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "rain_window",
+          "locationTag": "Benedictine Abbey · Predawn Matins · c. 850 CE",
+          "headline": "Rain, candlelight, and twenty voices breathing as one",
+          "accentWord": "breathing as one",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "in the morning",
+              "atSec": 4.1,
+              "label": "Monastic Dawn",
+              "sublabel": "Daily prayer structured into calm sung hours"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "exact same note",
+              "atSec": 41,
+              "label": "Unison Monophony",
+              "sublabel": "One single melodic line sung without instruments"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "Gregorian chant",
+              "atSec": 46.5,
+              "label": "Gregorian Lineage",
+              "sublabel": "Codified across Frankish lands for shared liturgy"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "pale candle smoke",
+              "atSec": 58.5,
+              "label": "Free Speech Rhythm",
+              "sublabel": "No rigid bar lines; breath follows the Latin phrase"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch03_s03",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "There is a quiet psychological magic hidden inside plainchant that modern sleep music still borrows faithfully every single night. First, everyone sings in monophony, meaning one single thread of melody without competing chords or busy bass lines fighting for attention. Second, phrases move predominantly by gentle step rather than jarring leap, returning patiently to a restful home tone. Third, monks often stretched a single holy vowel like alleluia across ten, fifteen, or twenty curving pitches in a row, a lyrical ribbon called a melisma. Even the strict church rules preferred modest vocal blend, asking no single throat to shout above its quiet neighbor. When Charlemagne tried to unify hundreds of regional churches across Europe in the eighth century, he faced a daunting practical hurdle. How do you ensure a choir in distant Aachen sings the exact same sacred melody as a choir in Rome when every single tune exists solely as vanishing warm air drifting past stone?",
+      "durationInSeconds": 73.1,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "The Architecture of Plainchant",
+          "lines": [
+            {
+              "text": "One melody. Many throats. Zero clutter.",
+              "accentWord": "One melody",
+              "size": "hero",
+              "tone": "ink",
+              "beatId": "b1"
+            },
+            {
+              "text": "A single vowel stretches gracefully across twenty notes.",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b2"
+            },
+            {
+              "text": "How do you keep a thousand songs identical across an empire?",
+              "accentWord": "identical",
+              "size": "medium",
+              "tone": "accent",
+              "beatId": "b3"
+            }
+          ],
+          "footerNote": "Plainchant created the urgent need for precise musical writing",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "one single thread",
+              "atSec": 11.5,
+              "label": "Pure Monophony"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "called a melisma",
+              "atSec": 37.3,
+              "label": "Ribbon of Vowels"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "unify hundreds of",
+              "atSec": 49.3,
+              "label": "The Imperial Challenge"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch03_s04",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Watch carefully how human ingenuity solved that problem in four graceful leaps, turning fleeting oral memory into global replication. For countless generations, every monk simply memorized chants by ear, repeating them year after year until the tongue knew every bend automatically. Around the ninth century, scribes began brushing tiny diagonal flicks and curls called neumes into the blank margins above Latin lyrics. Those neumes reminded a singer whether the melody arched up or dipped softly down, yet they still could not tell you how far to leap if you had never heard the song before. Next, someone scratched a single dry horizontal line across warm parchment as a fixed pitch reference. Guido of Arezzo expanded that anchor into a crisp four line staff. Suddenly, melody became exact coordinates on a clean paper map, allowing one manuscript copied patiently in Italy to replicate the exact same song faithfully in England, France, and distant lands far beyond.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "From Oral Memory to Global Replication",
+          "accentWord": "Global Replication",
+          "nodes": [
+            {
+              "id": "oral",
+              "label": "Oral Memory",
+              "sublabel": "Years of rote repetition",
+              "x": 240,
+              "y": 400,
+              "shape": "pill",
+              "initialState": "active",
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "neumes",
+              "label": "Early Neumes",
+              "sublabel": "Directional contour flicks",
+              "x": 540,
+              "y": 260,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "staff",
+              "label": "Written Staff",
+              "sublabel": "Four ruled pitch lines",
+              "x": 860,
+              "y": 400,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "score",
+              "label": "Readable Score",
+              "sublabel": "Exact intervals locked",
+              "x": 1120,
+              "y": 260,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b4"
+            },
+            {
+              "id": "global",
+              "label": "Global Replication",
+              "sublabel": "Strangers sing unseen tunes",
+              "x": 1350,
+              "y": 460,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "oral",
+              "to": "neumes",
+              "label": "shape hints",
+              "animated": true,
+              "revealBeatId": "b2",
+              "status": "normal"
+            },
+            {
+              "id": "e2",
+              "from": "neumes",
+              "to": "staff",
+              "label": "pitch anchor",
+              "animated": true,
+              "revealBeatId": "b3",
+              "status": "active"
+            },
+            {
+              "id": "e3",
+              "from": "staff",
+              "to": "score",
+              "label": "fixed height",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "active"
+            },
+            {
+              "id": "e4",
+              "from": "score",
+              "to": "global",
+              "label": "copied miles away",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "success"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "memorized chants by",
+              "atSec": 11.5,
+              "label": "Fragile Ear Memory",
+              "focusNodeId": "oral",
+              "status": "accent"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "curls called neumes",
+              "atSec": 24,
+              "label": "Neumes Show Direction",
+              "focusNodeId": "neumes"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "four line staff",
+              "atSec": 55.3,
+              "label": "Guido's Ruled Staff",
+              "focusNodeId": "staff",
+              "status": "accent"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "exact same song",
+              "atSec": 65.9,
+              "label": "Portable Replication",
+              "focusNodeId": "global",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch03_s05",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "none",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "To feel just how startling Guido of Arezzo's invention felt to people alive in the eleventh century, imagine quietly what it replaced. Before ruled staff lines, Guido complained in his own treatise that a gifted choirboy needed nearly ten full years of daily repetition just to memorize the entire annual cycle of sacred chants. Even then, without a live teacher singing each line first, a thick parchment book sat utterly mute upon the wooden lectern. Once Guido mapped exact pitches onto lines and spaces, he promised a young student could learn a brand new hymn in days without ever hearing the master open his mouth. Historians rightly compare the medieval staff to the birth of writing itself, or even the invention of recorded audio centuries later. It compressed a whole decade of fragile apprenticeship down into a single calm glance across four horizontal stripes of ink, turning every literate ear into a living playback machine.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "comparison_bars",
+          "title": "The Learning Leap Created by Staff Notation",
+          "accentWord": "Learning Leap",
+          "subtitle": "Approximate mastery time described by Guido of Arezzo (~1025 CE) for unfamiliar chants",
+          "bars": [
+            {
+              "label": "Oral Rote Memorization (Full Liturgical Cycle)",
+              "value": 98,
+              "displayValue": "~10 years",
+              "tone": "danger",
+              "beatId": "b1"
+            },
+            {
+              "label": "Early Unheighted Neumes (Still Needs Teacher)",
+              "value": 72,
+              "displayValue": "~6–7 years",
+              "tone": "secondary",
+              "beatId": "b2"
+            },
+            {
+              "label": "Guido's 4-Line Staff (Self-Directed Sight Reading)",
+              "value": 18,
+              "displayValue": "Months / Days per tune",
+              "tone": "success",
+              "beatId": "b3"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "nearly ten full",
+              "atSec": 17.1,
+              "label": "A Decade of Repetition"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "utterly mute",
+              "atSec": 31.8,
+              "label": "Books Without Pitch"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "days without ever",
+              "atSec": 44.2,
+              "label": "Instant Sight-Singing"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch03_s06",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "embers",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Picture Guido himself sitting late beside a slanted oak desk in Arezzo around ten twenty five CE. Pale oil lamplight pools softly across smooth calfskin vellum pinned neatly down by heavy bone weights. With a straight wooden ruler he draws four tidy parallel lines across the sheet. To help tired choir eyes find their bearings instantly in dim cathedral light, he dips one reed pen into bright iron red ink to mark the note F, and another into glowing saffron yellow for the note C. Every horizontal line and every white gap between lines now holds one unmistakable step on the musical ladder. Add a tiny stylized letter F or C at the far left margin, and you are staring right at the direct ancestor of modern clefs. Almost every guitar tab, piano score, film cue, and grand symphony page printed tonight still obeys the gentle geometry Guido laid down carefully by hand a thousand years ago.",
+      "durationInSeconds": 73.1,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "warm_desk",
+          "locationTag": "Arezzo Scriptorium · Tuscany · c. 1025 CE",
+          "headline": "Red ink for F, yellow ink for C, and a ladder is born",
+          "accentWord": "ladder is born",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "ten twenty five",
+              "atSec": 6,
+              "label": "Guido's Desk",
+              "sublabel": "Calfskin vellum and iron-gall ink in Tuscan lamplight"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "bright iron red",
+              "atSec": 30.4,
+              "label": "Color-Coded Reference",
+              "sublabel": "Red marked F; yellow saffron marked C"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "every white gap",
+              "atSec": 41,
+              "label": "Lines & Spaces",
+              "sublabel": "Zero wasted ink: every gap carries a distinct pitch"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "ancestor of modern",
+              "atSec": 57.1,
+              "label": "Birth of Clefs",
+              "sublabel": "Letter anchors evolved into today's F, C, and G clefs"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch03_s07",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Guido did not stop at giving pitches a permanent home on parchment. He also gave them gentle, singable names still echoed inside quiet classrooms across every continent. He noticed a familiar Latin hymn to Saint John the Baptist, Ut queant laxis, where each succeeding line quietly began one single scale step higher than the line before it. So Guido simply clipped off the first syllable of each phrase: ut, re, mi, fa, sol, la. Centuries later, Italian singers softened stiff ut into warm, open do and added si, or ti, to complete the sparkling seven step scale. Pause and savor how tender that small shortcut really was. Almost every time a child hums do re mi down a sunny school hallway today, they are casually reciting a thousand year old prayer borrowed by an impatient Italian choir teacher who simply wanted his young students to learn new songs faster and sing them with less fear.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "Solfege · Naming the Ladder",
+          "lines": [
+            {
+              "text": "Ut · Re · Mi · Fa · Sol · La",
+              "accentWord": "Mi · Fa",
+              "size": "hero",
+              "tone": "accent",
+              "beatId": "b1"
+            },
+            {
+              "text": "Borrowed from six rising lines of a single Latin hymn.",
+              "size": "large",
+              "tone": "ink",
+              "beatId": "b2"
+            },
+            {
+              "text": "Later, singers softened Ut into Do and added Ti.",
+              "size": "medium",
+              "tone": "muted",
+              "beatId": "b3"
+            }
+          ],
+          "footerNote": "Ut queant laxis — a 1025 CE teaching shortcut still heard worldwide",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "Saint John the",
+              "atSec": 15.7,
+              "label": "Hymn Mnemonic"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "first syllable of",
+              "atSec": 29,
+              "label": "Ut Re Mi Fa Sol La"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "warm, open do",
+              "atSec": 37.8,
+              "label": "Modern Do Re Mi"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch03_s08",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Yet parchment was precious, scraped and stitched slowly from treated calfskin, so a choir director could not always hand out twelve separate copies. Enter an ingenious piece of wearable memory known as the Guidonian Hand. Singers mapped twenty distinct pitches directly across the joints, fingertips, and palm edge of their left hand, spiraling softly inward from low G at the thumb tip to high E near the middle finger. During quiet evening rehearsal, the master needed zero spoken words. Simply lifting the right index finger to touch one knuckle silently told every singer in the stone room which syllable and pitch to breathe next, while shifting smoothly between six note patterns called hexachords. Imagine thirty hooded voices floating across a dark candlelit church, locked effortlessly together by one quiet hand glowing in the warm air. Before glowing screens or conductors' wooden batons, the human palm itself became the world's first portable, living, wordless musical synthesizer.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "The Guidonian Hand: Wearable Memory",
+          "accentWord": "Guidonian Hand",
+          "nodes": [
+            {
+              "id": "thumb",
+              "label": "Left Palm Map",
+              "sublabel": "20 pitches on skin",
+              "x": 250,
+              "y": 400,
+              "shape": "pill",
+              "initialState": "active",
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "joints",
+              "label": "Knuckle Anchors",
+              "sublabel": "Low G spiral to high E",
+              "x": 580,
+              "y": 240,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "hex",
+              "label": "Hexachord Shifts",
+              "sublabel": "Overlapping 6-note sets",
+              "x": 920,
+              "y": 240,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "point",
+              "label": "Silent Touch Cue",
+              "sublabel": "Director points in air",
+              "x": 920,
+              "y": 540,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "choir",
+              "label": "Unified Choir",
+              "sublabel": "30 voices without books",
+              "x": 1300,
+              "y": 400,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "thumb",
+              "to": "joints",
+              "label": "spatial map",
+              "animated": true,
+              "revealBeatId": "b2",
+              "status": "active"
+            },
+            {
+              "id": "e2",
+              "from": "joints",
+              "to": "hex",
+              "label": "groups of 6",
+              "animated": true,
+              "revealBeatId": "b3",
+              "status": "normal"
+            },
+            {
+              "id": "e3",
+              "from": "thumb",
+              "to": "point",
+              "label": "visual cue",
+              "animated": true,
+              "revealBeatId": "b3",
+              "status": "active"
+            },
+            {
+              "id": "e4",
+              "from": "hex",
+              "to": "choir",
+              "label": "exact interval",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "success"
+            },
+            {
+              "id": "e5",
+              "from": "point",
+              "to": "choir",
+              "label": "shared pitch",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "success"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "Guidonian Hand",
+              "atSec": 15.2,
+              "label": "Portable Pitch Map",
+              "focusNodeId": "thumb",
+              "status": "accent"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "twenty distinct pitches",
+              "atSec": 17.1,
+              "label": "Spiral Across Fingers",
+              "focusNodeId": "joints"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "called hexachords",
+              "atSec": 51.2,
+              "label": "Six-Note Patterns",
+              "focusNodeId": "hex",
+              "status": "accent"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "locked effortlessly together",
+              "atSec": 56.7,
+              "label": "Silent Rehearsal",
+              "focusNodeId": "choir",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch03_s09",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "none",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Once pitch stood firmly anchored on horizontal lines, composers bumped gently into a second fascinating frontier: how do you write down time? If four independent singers weave soaring lines at once, nobody can stay gracefully aligned unless every ink note wears a clear badge declaring exactly how long to linger before stepping forward. Across the late thirteenth century, theorists such as Franco of Cologne introduced mensural notation, giving square ink noteheads distinct stems, hollow shapes, and delicate tails. A longa stretched generously like a slow, calm sigh. A breve cut that hold cleanly into two or three equal beats. A semibreve subdivided even finer into diamond shapes, and the minim cut closer still. Notice how cleanly mathematical proportions turned fleeting seconds into visible, readable architecture. By thirteen hundred CE, sheet music had captured both dimensions of sound at once: vertical height for pitch, and steady horizontal width for living, flowing musical time on parchment pages.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "worked_math",
+          "title": "Mensural Notation: Ink Learns to Measure Time",
+          "accentWord": "Measure Time",
+          "subtitle": "How late medieval note shapes divided musical duration into crisp ratios",
+          "mathSteps": [
+            {
+              "expression": "1 Maxima (Longest Hold)",
+              "result": "2 or 3 Longas",
+              "note": "Square notehead with wide horizontal body",
+              "beatId": "b1"
+            },
+            {
+              "expression": "1 Longa  ÷  2 (or 3)",
+              "result": "Brevis (Short Beat)",
+              "note": "Square stemless anchor — ancestor of double whole note",
+              "beatId": "b2"
+            },
+            {
+              "expression": "1 Brevis  ÷  2 (or 3)",
+              "result": "Semibrevis",
+              "note": "Diamond shape — ancestor of modern whole note",
+              "beatId": "b3"
+            },
+            {
+              "expression": "Vertical Axis + Horizontal Axis",
+              "result": "Pitch × Time Grid",
+              "note": "The complete 2D blueprint behind every modern score",
+              "beatId": "b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "Franco of Cologne",
+              "atSec": 28.1,
+              "label": "Measured Note Shapes"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "breve cut that",
+              "atSec": 40.6,
+              "label": "Subdividing Duration"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "semibreve subdivided",
+              "atSec": 46.1,
+              "label": "Finer Time Slices"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "both dimensions of",
+              "atSec": 61.3,
+              "label": "Pitch & Time United"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch03_s10",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "With both pitch and time safely caged inside ink, something breathtaking bloomed beneath the soaring stone ribs of Notre Dame Cathedral in Paris around the year twelve hundred. Two brilliant choirmasters, Léonin and Pérotin, stacked multiple independent vocal lines vertically like stained glass soaring upward toward pale winter sunlight. Below, one slow chant voice held a single vast syllable steady like a granite pillar, sometimes stretching one single note for thirty unhurried seconds. Above that calm anchor, two or three brighter voices danced gently around it in intertwining rhythms we call organum, the glowing seed of western polyphony. Imagine standing in that echoing hall after dark, surrounded by towering carved pillars and deep blue window glass, realizing for the first time in human history that a song no longer had to walk in single file. Human voices could braid smoothly together into soaring three dimensional cathedrals built purely out of moving, luminous warm human air.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "dark_aisle",
+          "locationTag": "Notre Dame de Paris · Gothic Vaults · c. 1200 CE",
+          "headline": "Vertical polyphony rises alongside Gothic stone",
+          "accentWord": "polyphony",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "Notre Dame Cathedral",
+              "atSec": 8.3,
+              "label": "The Paris School",
+              "sublabel": "New Gothic acoustics inspired towering vocal layers"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "single vast syllable",
+              "atSec": 25.8,
+              "label": "Tenor Drone Pillar",
+              "sublabel": "From Latin tenere — to hold one chant note steady"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "call organum",
+              "atSec": 41.5,
+              "label": "Birth of Organum",
+              "sublabel": "Léonin & Pérotin braided up to four voices at once"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "cathedrals built purely",
+              "atSec": 66.8,
+              "label": "3D Sonic Architecture",
+              "sublabel": "Notation unlocked harmony beyond human solo memory"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch03_s11",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "none",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "If you ever wonder why early medieval harmony rings so open, hollow, and glassy compared to lush modern pop chords, simply listen quietly to the stone room itself. A grand Gothic cathedral holds a shimmering reverberation tail stretching six, seven, or even eight full seconds after a singer closes their mouth. In a dry carpeted bedroom, complex thirds and sevenths fade quickly and stay tidy. Inside soaring pale limestone, every pitch collides directly with the lingering ghost of the note sung three seconds ago. Pure unisons at one to one, octaves at two to one, and open fifths at three to two blend peacefully into that long echo without turning muddy or sour. Their smooth overtones reinforce one another calmly, giving medieval organum that luminous floating glow we still feel tonight. In a very real sense, soaring stone architecture quietly chose the chords long before medieval composers even thought to ask why inside those echoing stone rooms.",
+      "durationInSeconds": 73.1,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "AcousticWaveHarmonics",
+          "props": {
+            "title": "Why Stone Cathedrals Loved Fifths & Octaves",
+            "subtitle": "Long reverberation tails favor pure low-integer ratios over dense chords",
+            "baseHz": 220,
+            "modes": [
+              {
+                "ratio": "1:1",
+                "label": "Unison Anchor",
+                "n": 1,
+                "note": "220 Hz · Stone Drone"
+              },
+              {
+                "ratio": "2:1",
+                "label": "Cathedral Octave",
+                "n": 2,
+                "note": "440 Hz · Vault Glow"
+              },
+              {
+                "ratio": "3:2",
+                "label": "Open Fifth",
+                "n": 3,
+                "note": "330 Hz · Pure Decay"
+              }
+            ]
+          },
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "Pure unisons at",
+              "atSec": 38.7,
+              "label": "1:1 Reverberant Unison",
+              "sublabel": "Eight-second limestone decay preserves pure ratios"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "octaves at two",
+              "atSec": 41.5,
+              "label": "2:1 Luminous Octave",
+              "sublabel": "Doubled peaks stay crisp inside echoing vaults"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "open fifths at",
+              "atSec": 44.2,
+              "label": "3:2 Hollow Fifth Glow",
+              "sublabel": "Architecture favored clarity over dense thirds"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch03_s12",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "rain",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Outside those rain washed abbey windows, though, the wider world was humming with melodies that cared nothing for solemn Latin or thick stitched vellum books. In sunlit castle courtyards of southern France, poets began strumming curved lutes about longing, autumn leaves, and forbidden love. Along dusty savanna roads in West Africa, hereditary griots tuned twenty one shimmering gourd strings to carry whole kingdoms inside evening ballads. Across warm northern India, master singers painted ragas whose very pitches waited politely for dusk or monsoon clouds to arrive. Sheet music had made western cathedral song immortal inside ink, yet across the wider globe, living breath, spoken poetry, and deep oral mastery kept creating some of the richest songcraft ever heard by human ears. Listen closely to the quiet rain fading gently now as we step back outside cold stone walls into the vibrant, sunlit human world waiting patiently beyond, full of warm love songs and gentle traveling poets.",
+      "durationInSeconds": 72.6,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "rain_window",
+          "locationTag": "End of Chapter 03 · Beyond Monastery Walls",
+          "headline": "Ink saved the chant — now the world sings outward",
+          "accentWord": "sings outward",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "rain washed abbey",
+              "atSec": 1.5,
+              "label": "Outside the Cloister",
+              "sublabel": "Secular melodies flourished beyond sacred walls"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "forbidden love",
+              "atSec": 19.4,
+              "label": "Courtly Troubadours",
+              "sublabel": "Vernacular poets brought longing to evening rooms"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "hereditary griots",
+              "atSec": 23.5,
+              "label": "Global Oral Masters",
+              "sublabel": "West African kora lineages and Indian evening ragas"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "sunlit human world",
+              "atSec": 65,
+              "label": "Next: Global Songcraft",
+              "sublabel": "Troubadours, griots, ragas, and poetic form"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

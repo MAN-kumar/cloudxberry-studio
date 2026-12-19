@@ -1,0 +1,1031 @@
+{
+  "chapterIndex": 1,
+  "chapterTitle": "The First Human Songs",
+  "scenes": [
+    {
+      "id": "ch01_s01",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Good evening, and welcome. Tonight, take a slow breath, let your shoulders drop, and settle somewhere quiet. We are about to spend a long, unhurried stretch of time together wandering through literally everything about the history of songs, from hollow bird bones carved forty thousand years ago to the playlists humming inside a glass screen beside your bed. You are welcome to listen closely and follow every musical ratio, every forgotten tablet, and every turn in human craft. You are just as welcome to let your eyelids grow heavy and drift comfortably off to sleep while the story keeps flowing softly in the dark. Before we step into the first limestone cave, tell me where in the world you are listening from tonight. Drop your city in the comments if you are still awake, so we can gather quietly beneath one sky. Now dim the lights, soften your jaw, and listen for the very first breath that turned into a note.",
+      "durationInSeconds": 74.9,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "Chapter 01 · 40,000 BCE",
+          "headline": "The First Human Songs",
+          "accentWord": "Songs",
+          "subline": "A calm five-hour journey from vulture-bone flutes to the voice inside every room",
+          "timestampTag": "PART I · ORIGINS"
+        }
+      }
+    },
+    {
+      "id": "ch01_s02",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "embers",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Picture a winter evening in southern Germany, roughly forty thousand years ago. Outside the cave mouth, wind scrapes frost across dry grass. Inside, a small fire breathes amber light over limestone walls, and someone sits patiently beside a flat stone bench with a flint blade. On the leather scrap across their knee rests the radius bone of a griffon vulture, hollow, light, and clean. With steady thumbs they scrape away the ends, notch a delicate V shape along one rim, and drill five small finger holes down the shaft. When archaeologists uncovered twelve pieces of this Hohle Fels flute in two thousand eight, they noticed something quietly astonishing. It was not a lucky accident or a rough whistle. The spacing of those five holes matches an intentional musical scale. Someone long before farming, wheels, or writing cared enough about melody to spend hours shaping fragile bone so cold evening air could carry a gentle, deliberate, unforgettable tune.",
+      "durationInSeconds": 73.1,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "warm_desk",
+          "locationTag": "Hohle Fels Cave · Southern Germany · 40,000 BCE",
+          "headline": "A vulture bone shaped for evening melody",
+          "accentWord": "melody",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "forty thousand years",
+              "atSec": 3.7,
+              "label": "Upper Paleolithic Night",
+              "sublabel": "Ice Age hearth light inside limestone shelter"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "griffon vulture",
+              "atSec": 26.7,
+              "label": "Hollow Radius Bone",
+              "sublabel": "Naturally thin wall ideal for clear acoustic vibration"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "five small finger",
+              "atSec": 37.8,
+              "label": "Crafted Finger Holes",
+              "sublabel": "Precision notched mouthpiece and measured stops"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "intentional musical scale",
+              "atSec": 58.1,
+              "label": "Hohle Fels Discovery",
+              "sublabel": "Recovered in 2008 as evidence of deliberate tuning"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch01_s03",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Yet long before any hand picked up a flint blade to pierce a bird bone, human beings already carried the oldest instrument ever made inside their own chests. Every song begins as a column of warm breath rising past two delicate folds of tissue called vocal cords. When you speak, pitch wanders lazily up and down to ask a question or finish a thought. When you sing, something quieter and braver takes over. You hold a single steady frequency in place long enough for the air around you to ring with it. Think of the difference between stepping across stones and floating in a slow river. Speech delivers information and lets the sound fall away. Song lingers on the vowel, stretches time, and invites a second voice to join without colliding. Even in total darkness, with empty hands and nothing but lungs, that tiny shift from wandering pitch to held note is the real birthday of every song humanity has ever loved.",
+      "durationInSeconds": 75.4,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "The Threshold of Song",
+          "lines": [
+            {
+              "text": "Speech lets pitch wander and fall.",
+              "size": "medium",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "text": "Song holds a single note in warm air.",
+              "accentWord": "single note",
+              "size": "hero",
+              "tone": "ink",
+              "beatId": "b2"
+            },
+            {
+              "text": "Steady pitch invites a second voice to join.",
+              "accentWord": "second voice",
+              "size": "large",
+              "tone": "accent",
+              "beatId": "b3"
+            }
+          ],
+          "footerNote": "Voice came thousands of generations before bone, reed, or string",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "vocal cords",
+              "atSec": 20.7,
+              "label": "The First Instrument"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "steady frequency",
+              "atSec": 35.5,
+              "label": "Sustained Pitch"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "second voice",
+              "atSec": 57.6,
+              "label": "Shared Harmony"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch01_s04",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "none",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "To feel what a prehistoric flutist heard, imagine gently blowing across the lip of an empty glass bottle tonight. The air trapped inside is not empty at all. It is a soft, elastic spring. Your breath nudges that spring forward, pressure builds inside the narrow wall, and the air bounces right back out toward your lips. When that back and forth pulse repeats cleanly, it settles into a standing wave. Inside a bone flute, the entire length of the tube vibrates as one fundamental tone, humming smoothly near two hundred twenty hertz when finger holes stay sealed. Blow slightly faster, and the column neatly folds into two equal halves, leaping upward an entire octave to four hundred forty hertz. Push air into a gentle third split, and a glowing fifth rings out above the base. Long before textbooks named harmonics or studios measured waveforms, warm human breath and hollow bone already spoke the calm physics of wave resonance.",
+      "durationInSeconds": 73.5,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "AcousticWaveHarmonics",
+          "props": {
+            "title": "Standing Waves Inside a Hollow Bone Flute",
+            "subtitle": "How breath pressure folds an air column into pure harmonic intervals",
+            "baseHz": 220,
+            "modes": [
+              {
+                "ratio": "1:1",
+                "label": "Full Air Column",
+                "n": 1,
+                "note": "220 Hz · Base Tone"
+              },
+              {
+                "ratio": "2:1",
+                "label": "Half Wave Octave",
+                "n": 2,
+                "note": "440 Hz · Octave"
+              },
+              {
+                "ratio": "3:2",
+                "label": "Harmonic Fifth",
+                "n": 3,
+                "note": "330 Hz · Open Fifth"
+              }
+            ]
+          },
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "standing wave",
+              "atSec": 31.3,
+              "label": "1:1 Full Column Resonance",
+              "sublabel": "Sealed bone flute holds one elastic air wave"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "two equal halves",
+              "atSec": 48.8,
+              "label": "2:1 Octave Overblowing",
+              "sublabel": "Faster breath divides the wave cleanly in two"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "glowing fifth",
+              "atSec": 59,
+              "label": "3:2 Natural Fifth Overtone",
+              "sublabel": "Physics teaches consonance before any theory exists"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch01_s05",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Now carry that flute deeper underground, past the glow of daylight, into the painted limestone chambers of southern France and northern Spain. When modern archaeoacousticians walked through caves like Lascaux and Chauvet clapping their hands and singing softly, they discovered a startling pattern. The charcoal horses, bulls, and hand stencils were not painted randomly across damp stone. Over and over, the richest paintings cluster in the exact alcoves that return the strongest echo and longest hum. Step into one of those dark pockets and emit a low steady vowel. The curved rock catches your wave, folds it cleanly around the ceiling, and returns a warm halo of sound seconds later. It feels less like singing into emptiness and more like the cavern singing back alongside you. In those resonant rooms, lit only by flickering animal fat lamps, the earliest human listeners learned that architecture itself can act as an amplifier for communal awe, holding every note suspended softly in ancient stone.",
+      "durationInSeconds": 74.9,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "The First Concert Hall: Cave Acoustics",
+          "accentWord": "Acoustics",
+          "nodes": [
+            {
+              "id": "voice",
+              "label": "Human Voice",
+              "sublabel": "Low steady vowel",
+              "x": 260,
+              "y": 400,
+              "shape": "pill",
+              "initialState": "active",
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "wall",
+              "label": "Painted Limestone",
+              "sublabel": "Hard curved stone",
+              "x": 580,
+              "y": 250,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "echo",
+              "label": "Standing Echo",
+              "sublabel": "Focused resonance",
+              "x": 920,
+              "y": 250,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "return",
+              "label": "Halo Return",
+              "sublabel": "Sound lingers seconds",
+              "x": 1280,
+              "y": 400,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "b4"
+            },
+            {
+              "id": "circle",
+              "label": "Shared Ritual",
+              "sublabel": "Group feels one pulse",
+              "x": 760,
+              "y": 540,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "voice",
+              "to": "wall",
+              "label": "breath wave",
+              "animated": true,
+              "revealBeatId": "b2",
+              "status": "active"
+            },
+            {
+              "id": "e2",
+              "from": "wall",
+              "to": "echo",
+              "label": "reflection",
+              "animated": true,
+              "revealBeatId": "b3",
+              "status": "active"
+            },
+            {
+              "id": "e3",
+              "from": "echo",
+              "to": "return",
+              "label": "decay tail",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "success"
+            },
+            {
+              "id": "e4",
+              "from": "return",
+              "to": "circle",
+              "label": "calls back",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "success"
+            },
+            {
+              "id": "e5",
+              "from": "circle",
+              "to": "voice",
+              "label": "next breath",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "normal"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "southern France",
+              "atSec": 7.8,
+              "label": "Paleolithic Soundscape",
+              "focusNodeId": "voice",
+              "status": "accent"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "richest paintings",
+              "atSec": 28.1,
+              "label": "Painted Echo Alcoves",
+              "focusNodeId": "wall",
+              "status": "accent"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "low steady vowel",
+              "atSec": 39.6,
+              "label": "Acoustic Reflection",
+              "focusNodeId": "echo",
+              "status": "accent"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "cavern singing back",
+              "atSec": 55.8,
+              "label": "Communal Amplifier",
+              "focusNodeId": "circle",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch01_s06",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "none",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Archaeology is patient, quiet detective work, because wood, reed, and leather vanish into soil within a few wet centuries. Only ivory, stone, and hollow bird bone survive long enough to whisper to us across ice ages. Look across the earliest known instruments dug from the earth, and a humbling timeline unfolds. The Hohle Fels vulture flute and fragments from Geissenklosterle in Germany date back roughly forty thousand years, crafted from bone and mammoth ivory. Farther south in the Pyrenees, Isturitz cave yielded dozens more crafted flutes across successive eras. Travel east to Jiahu in central China, and we find playable crane bone flutes buried beside villagers nearly nine thousand years ago, tuned with up to seven neat holes capable of rich pentatonic melodies. What survives is surely only the faintest tip of an immense musical forest, because thousands of wooden drums, shaken gourds, hollow log rhythms, and softly sung evening ballads dissolved completely back into the wind.",
+      "durationInSeconds": 73.1,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "comparison_bars",
+          "title": "Deep Time of Surviving Early Flutes",
+          "accentWord": "Early Flutes",
+          "subtitle": "Approximate age of landmark excavated flutes before recorded history",
+          "bars": [
+            {
+              "label": "Geissenklosterle Ivory & Bone (Germany)",
+              "value": 95,
+              "displayValue": "~42,000 yrs ago",
+              "tone": "accent",
+              "beatId": "b1"
+            },
+            {
+              "label": "Hohle Fels Vulture Flute (Germany)",
+              "value": 90,
+              "displayValue": "~40,000 yrs ago",
+              "tone": "secondary",
+              "beatId": "b2"
+            },
+            {
+              "label": "Isturitz Bone Flutes (Pyrenees)",
+              "value": 72,
+              "displayValue": "~32,000 yrs ago",
+              "tone": "muted",
+              "beatId": "b3"
+            },
+            {
+              "label": "Jiahu Crane Bone Flutes (China)",
+              "value": 24,
+              "displayValue": "~9,000 yrs ago",
+              "tone": "success",
+              "beatId": "b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b3",
+              "triggerPhrase": "humbling timeline",
+              "atSec": 22.1,
+              "label": "Ice Age Lineage"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "Hohle Fels",
+              "atSec": 24,
+              "label": "Five-Hole Bone Flute"
+            },
+            {
+              "id": "b1",
+              "triggerPhrase": "forty thousand years",
+              "atSec": 30,
+              "label": "Mammoth Ivory Craft"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "Jiahu in central",
+              "atSec": 42.4,
+              "label": "Seven-Hole Crane Flutes"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch01_s07",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Step away from the painted cave now and watch a much smaller scene unfold beneath the first stars of dusk. A parent sits beside a woven mat, rocking a tired infant gently against their chest. There is no audience, no flute, no echoing stone hall, only two heartbeats gradually finding one slow tempo. Because human babies are born helpless compared to nearly every other mammal, care demands hours of quiet reassurance after sunset. Soft humming acts like an invisible blanket wrapped around a nervous system. Modern cognitive researchers tested this across dozens of cultures and languages, playing unfamiliar recordings from remote valleys, deserts, and islands. Even when listeners had never heard a single word of the tongue, they recognized a lullaby almost immediately. The secret was never grammar or vocabulary. It was slow sway, narrow pitch range, smooth repeating contours, gentle descending ends, and the unmistakable sound of someone choosing to stay awake softly beside you.",
+      "durationInSeconds": 72.6,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "horizon_minimal",
+          "locationTag": "Every Continent · Every Century",
+          "headline": "The lullaby as humanity's first technology of comfort",
+          "accentWord": "comfort",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "two heartbeats gradually",
+              "atSec": 21.2,
+              "label": "Heartbeat Entrainment",
+              "sublabel": "Parent pulse sets the resting rhythm for sleep"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "invisible blanket",
+              "atSec": 35.9,
+              "label": "Vocal Soothing",
+              "sublabel": "Warm vowels calm stress hormones before words develop"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "dozens of cultures",
+              "atSec": 41.9,
+              "label": "Cross-Cultural Test",
+              "sublabel": "Strangers identify lullabies across unfamiliar languages"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "smooth repeating contours",
+              "atSec": 63.1,
+              "label": "Universal Blueprint",
+              "sublabel": "Slow sway, narrow range, soft descending phrases"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch01_s08",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Think about how astonishing it is that a lullaby in Tokyo, a cradle tune in Lagos, a murmured verse in Glasgow, and a song in the Andes share the same quiet skeleton. They rarely jump sharply across wide intervals, because sudden leaps startle a half-sleeping ear. Instead, the melody gently rocks between two or three neighboring notes, like warm water brushing softly against the hull of a moored boat. Phrases end by drifting slightly downward, mirroring the natural sigh of an exhale when the body releases tension. Repetition replaces surprise, telling the listener softly that nothing unexpected is hiding in the dark tonight. In fact, the very structure of calm sleep music has hardly changed in forty thousand years. You can change the language, swap the century, or replace the glowing camp ember with a quiet bedroom lamp beside your pillow, and the tired human brain still hears the exact same ancient, comforting signal of safety.",
+      "durationInSeconds": 72.6,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "Universal Grammar of Sleep",
+          "lines": [
+            {
+              "text": "Narrow steps replace sudden leaps.",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "text": "Every phrase ends like a slow exhale.",
+              "accentWord": "slow exhale",
+              "size": "hero",
+              "tone": "ink",
+              "beatId": "b2"
+            },
+            {
+              "text": "Predictable repetition signals safety in the dark.",
+              "accentWord": "safety",
+              "size": "medium",
+              "tone": "accent",
+              "beatId": "b3"
+            }
+          ],
+          "footerNote": "Tokyo, Lagos, Glasgow, and the Andes share one soothing contour",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "wide intervals",
+              "atSec": 17.1,
+              "label": "Gentle Pitch Contour"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "drifting slightly downward",
+              "atSec": 33.2,
+              "label": "The Falling Sigh"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "signal of safety",
+              "atSec": 70.5,
+              "label": "Restorative Repetition"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch01_s09",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "embers",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Morning arrives, and the very same human voice shifts from softening sleep to organizing muscle. Watch ten people trying to haul a heavy cedar log up a muddy bank in silence. Each pair of arms pulls slightly early or slightly late, wasting strength against friction. Now give one worker a steady vocal call, and let the others answer on the exhale. Instantly, ten separate backs lock onto one shared pulse. Historians find work songs wherever stubborn physical labor meets community: pounding millet into flour, hauling fishing nets from cold surf, driving iron rails, or rowing a timber boat across wide tidal water. Scientists call this rhythmic pairing entrainment. A steady beat lowers perceived fatigue, synchronizes breathing, and turns solitary strain into collective momentum. Long before clocks hung on walls or metronomes ticked softly on pianos, the human song was the living timing chip that kept whole villages working, pulling, and moving together in one durable stride.",
+      "durationInSeconds": 72.6,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "How Work Songs Synchronize Human Strength",
+          "accentWord": "Synchronize",
+          "nodes": [
+            {
+              "id": "labor",
+              "label": "Heavy Task",
+              "sublabel": "Hauling, rowing, grinding",
+              "x": 260,
+              "y": 400,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "call",
+              "label": "Leader Call",
+              "sublabel": "Marks exact lift cue",
+              "x": 580,
+              "y": 240,
+              "shape": "pill",
+              "initialState": "active",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "breath",
+              "label": "Shared Exhale",
+              "sublabel": "Aligns torso and timing",
+              "x": 920,
+              "y": 240,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "response",
+              "label": "Group Response",
+              "sublabel": "Ten backs pull as one",
+              "x": 1280,
+              "y": 400,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "flow",
+              "label": "Lower Fatigue",
+              "sublabel": "Sustained group rhythm",
+              "x": 760,
+              "y": 540,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "labor",
+              "to": "call",
+              "label": "needs cue",
+              "animated": true,
+              "revealBeatId": "b2",
+              "status": "normal"
+            },
+            {
+              "id": "e2",
+              "from": "call",
+              "to": "breath",
+              "label": "tempo lock",
+              "animated": true,
+              "revealBeatId": "b3",
+              "status": "active"
+            },
+            {
+              "id": "e3",
+              "from": "breath",
+              "to": "response",
+              "label": "unified pull",
+              "animated": true,
+              "revealBeatId": "b3",
+              "status": "success"
+            },
+            {
+              "id": "e4",
+              "from": "response",
+              "to": "flow",
+              "label": "cuts strain",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "success"
+            },
+            {
+              "id": "e5",
+              "from": "flow",
+              "to": "labor",
+              "label": "steady pace",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "active"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "cedar log",
+              "atSec": 10.6,
+              "label": "Unsynchronized Strain",
+              "focusNodeId": "labor"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "steady vocal call",
+              "atSec": 23,
+              "label": "Call and Response Cue",
+              "focusNodeId": "call",
+              "status": "accent"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "shared pulse",
+              "atSec": 31.3,
+              "label": "Rhythmic Entrainment",
+              "focusNodeId": "response",
+              "status": "success"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "perceived fatigue",
+              "atSec": 51.6,
+              "label": "Sustained Momentum",
+              "focusNodeId": "flow",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch01_s10",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "none",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Across anthropology, early song settles naturally into distinct bands of human tempo, each matched to the exact speed of the body doing the work. A sleep lullaby drifts close to sixty beats per minute, mimicking the calm pulse of an adult settling into deep rest. A healing song or mourning lament moves slightly slower or steadier, around seventy beats per minute, leaving wide breathing spaces between lines for grief to pass through without rushing. Walking songs, harvest chants, and paddling rhythms hover comfortably near one hundred beats per minute, locking stride length and oar stroke cleanly without draining the lungs. Circle dances and celebration songs climb past one hundred twenty beats per minute, raising body warmth, pulsing the chest, and inviting joyful laughter. Notice how remarkably practical this ancient catalog truly is. Song was never decorative wallpaper hung politely behind ordinary life. It was gentle emotional climate control tuned directly to heartbeat, steady breath, and footsteps.",
+      "durationInSeconds": 72.6,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "comparison_bars",
+          "title": "The Natural Tempo Map of Early Human Song",
+          "accentWord": "Tempo Map",
+          "subtitle": "Typical beats per minute across four foundational vocal traditions",
+          "bars": [
+            {
+              "label": "Sleep Lullaby (Resting Pulse)",
+              "value": 46,
+              "displayValue": "~60 BPM",
+              "tone": "success",
+              "beatId": "b1"
+            },
+            {
+              "label": "Mourning Lament & Healing Chant",
+              "value": 54,
+              "displayValue": "~70 BPM",
+              "tone": "muted",
+              "beatId": "b2"
+            },
+            {
+              "label": "Rowing, Harvest & Walking Songs",
+              "value": 77,
+              "displayValue": "~100 BPM",
+              "tone": "secondary",
+              "beatId": "b3"
+            },
+            {
+              "label": "Circle Dance & Celebration",
+              "value": 98,
+              "displayValue": "125+ BPM",
+              "tone": "accent",
+              "beatId": "b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "sixty beats per",
+              "atSec": 13.8,
+              "label": "Resting Heartbeat"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "seventy beats per",
+              "atSec": 26.3,
+              "label": "Grief & Breathing Room"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "one hundred beats",
+              "atSec": 38.7,
+              "label": "Stride & Oar Rhythm"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "one hundred twenty",
+              "atSec": 49.3,
+              "label": "Kinetic Celebration"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch01_s11",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "There is one more silent job the earliest songs performed, and without it humanity might never have crossed wide oceans, survived long droughts, or remembered who its ancestors were. Before paper, before carved stone archives, how do you keep a thousand miles of seasonal trails safe inside a fragile human mind? You braid the knowledge into melody. Scientists know that rhyme, steady pulse, and repeating pitch unlock far deeper memory pathways than flat spoken prose. In Aboriginal Australian songlines, woven across continents for tens of thousands of years, melodies literally map hidden waterholes, ancient star paths, and red rock ridges in verse. Sing the right refrain in order, and you know exactly where to turn beneath an unfamiliar midnight sky. The first songs were living libraries, carried effortlessly from grandparent to grandchild without ink, weight, or fear of fire, preserving entire ancestral landscapes safely inside the gentle rise and fall of the warm human voice.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "Memory Without Ink",
+          "lines": [
+            {
+              "text": "Before paper, maps were sung aloud.",
+              "accentWord": "sung aloud",
+              "size": "hero",
+              "tone": "ink",
+              "beatId": "b1"
+            },
+            {
+              "text": "Melody locks paths, seasons, and ancestors inside breath.",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b2"
+            },
+            {
+              "text": "A living library that weighs nothing.",
+              "accentWord": "living library",
+              "size": "large",
+              "tone": "accent",
+              "beatId": "b3"
+            }
+          ],
+          "footerNote": "Aboriginal songlines preserve geography across tens of thousands of years",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "braid the knowledge",
+              "atSec": 24,
+              "label": "Encoded Geography"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "songlines, woven across",
+              "atSec": 35.9,
+              "label": "Continental Memory"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "living libraries",
+              "atSec": 57.1,
+              "label": "Portable Knowledge"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch01_s12",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "So before we leave the Ice Age behind, pause for one quiet breath and look at what humanity has already built with nothing more than warm air, echoing rock, and hollow bone. In the darkness of a cave, listeners discovered that stone can answer a voice. Beside a hearth, parents built the soothing contour of the lullaby. In morning mud, workers tuned shared muscle with call and response. And across open plains, elders folded survival maps into tune so no child would lose their way. Every single thing music will ever become over the next forty thousand years simply adds new tools around these four quiet roots. Soon, small river villages will grow into mud brick cities beside the Tigris and Euphrates. Priests will string sheep gut across carved cedar frames, press wedge shaped reeds into soft wet clay, and quietly write down the very first surviving song ever discovered in human history, ready to speak across millennia.",
+      "durationInSeconds": 73.5,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "night_rooftop",
+          "locationTag": "End of Chapter 01 · Toward the First Cities",
+          "headline": "Four roots of every song still written today",
+          "accentWord": "Four roots",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "stone can answer",
+              "atSec": 18.9,
+              "label": "Resonance & Wonder",
+              "sublabel": "Caves revealed the physics of shared echo"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "soothing contour",
+              "atSec": 24,
+              "label": "Comfort & Sleep",
+              "sublabel": "Lullabies calmed nervous systems across cultures"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "call and response",
+              "atSec": 30,
+              "label": "Work & Memory",
+              "sublabel": "Pulse united muscle and preserved geography"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "wet clay",
+              "atSec": 63.1,
+              "label": "Next: Antiquity & Math",
+              "sublabel": "From open breath to tablets, strings, and ratios"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

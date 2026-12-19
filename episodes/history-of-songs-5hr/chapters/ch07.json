@@ -1,0 +1,1068 @@
+{
+  "chapterIndex": 7,
+  "chapterTitle": "Tin Pan Alley & The 32-Bar Song Factory",
+  "scenes": [
+    {
+      "id": "ch07_s01",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Walk down West Twenty-Eighth Street in Manhattan on a humid August afternoon around eighteen ninety-four. Above the clatter of iron carriage wheels and shouted streetcar bells, a strange shimmering waterfall of sound tumbles down from open brick brownstone windows between Broadway and Sixth Avenue. Dozens of upright pianos are being pounded at the exact same moment, each one stuffed thickly with strips of folded newspaper behind the strings to soften the roar for neighboring rooms. To a reporter wandering past with a notepad in his vest pocket, the metallic muffled clatter reminded him instantly of housewives banging on tin pans inside an alley. The nickname stuck forever. Tin Pan Alley was never a concert hall or a royal palace; it was a crowded factory street where music stopped being a rare luxury and became a crisp, affordable, mass manufactured American commodity shaped deliberately for millions of ordinary evenings gathered softly around glowing mahogany parlor pianos while city trains rattled steadily in the evening distance.",
+      "durationInSeconds": 76.3,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "CHAPTER 07 · 1885 – 1925",
+          "headline": "Tin Pan Alley & The 32-Bar Song Factory",
+          "accentWord": "Song Factory",
+          "subline": "How one noisy Manhattan block engineered the architecture of modern popular music",
+          "timestampTag": "W. 28TH ST · NEW YORK"
+        }
+      }
+    },
+    {
+      "id": "ch07_s02",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "rain",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Step inside one of those cramped second floor publishing offices after a brief summer shower cools the brick ledge. Sunlight glints across stacks of lithographed sheet music tied neatly with twine, while the air smells of cigar ash, dust, and wood polish. In a closet sized cubicle behind frosted glass sits a hired pianist whose entire job is to play fresh melodies relentlessly for eight hours a day, testing hooks on skeptical vaudeville singers dropping in between rehearsals. Nobody here talks about eternity or marble statues in Vienna. The publishers stare intently at the clock and ask plain practical questions. Can a tired shopkeeper whistle the chorus while climbing onto the evening ferry? Does the title catch the eye from ten feet behind a department store counter? For the first time in history, songwriting operated openly like a brisk modern craft studio with strict weekly deadlines, sharp specialists, and carefully measured bottom lines built for crowded parlors across an expanding nation.",
+      "durationInSeconds": 74.9,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "rain_window",
+          "locationTag": "MANHATTAN PUBLISHING HOUSES · 1890S",
+          "headline": "Newspaper-Muted Pianos Behind Frosted Glass",
+          "accentWord": "Muted Pianos",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "lithographed sheet music",
+              "atSec": 11.1,
+              "label": "Paper Was the Product",
+              "sublabel": "Before records ruled, profit lived inside printed scores",
+              "status": "accent"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "hired pianist",
+              "atSec": 24,
+              "label": "The Demonstrator's Booth",
+              "sublabel": "Pianists auditioned hooks eight hours a day",
+              "status": "neutral"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "evening ferry",
+              "atSec": 51.2,
+              "label": "The Whistle Test",
+              "sublabel": "If a commuter forgot the tune, it never reached print",
+              "status": "success"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "bottom lines",
+              "atSec": 69.6,
+              "label": "Industrial Craft",
+              "sublabel": "Clear division of labor transformed melody into business",
+              "status": "accent"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch07_s03",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "To turn ink on heavy paper into national fame, Tin Pan Alley invented a tightly choreographed assembly line that closely resembles today's music industry. It began with two partners sharing one cramped room: a lyricist sketching catchy everyday slang on scratch paper and a composer searching for a bright memorable melody underneath. Once approved, the tune passed straight to an energetic salesperson called a song plugger, whose mission was to plant that chorus inside the public ear by any charming method available. Pluggers convinced glamorous vaudeville stars to slip the song into Saturday night shows, sometimes tucking crisp bills inside an envelope to guarantee a prominent encore. Soon, department store demonstrators played the chorus nonstop beside stacked counters displaying colorful illustrated covers. Finally, a family carried those folded pages home through the dusk, placing them atop the parlor piano to recreate the night's hit gently with their own tired hands, turning bought paper straight back into warm living family music after dark.",
+      "durationInSeconds": 75.4,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "The Tin Pan Alley Hit Assembly Line",
+          "accentWord": "Assembly Line",
+          "nodes": [
+            {
+              "id": "writers",
+              "label": "Songwriter Team",
+              "sublabel": "Lyricist + melody maker",
+              "x": 240,
+              "y": 400,
+              "shape": "box",
+              "initialState": "active",
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "plugger",
+              "label": "Song Plugger",
+              "sublabel": "Tireless street promoter",
+              "x": 520,
+              "y": 290,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "vaudeville",
+              "label": "Vaudeville Star",
+              "sublabel": "National stage spotlight",
+              "x": 820,
+              "y": 510,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "counter",
+              "label": "Store Counter",
+              "sublabel": "Live demo & illustrated cover",
+              "x": 1100,
+              "y": 290,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b4"
+            },
+            {
+              "id": "parlor",
+              "label": "Parlor Piano",
+              "sublabel": "Pre-radio home playback",
+              "x": 1350,
+              "y": 480,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b4",
+              "fixBeatId": "b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "writers",
+              "to": "plugger",
+              "label": "fresh lead sheet",
+              "animated": true,
+              "revealBeatId": "b2",
+              "status": "active"
+            },
+            {
+              "id": "e2",
+              "from": "plugger",
+              "to": "vaudeville",
+              "label": "stage placement",
+              "animated": true,
+              "revealBeatId": "b3",
+              "status": "active"
+            },
+            {
+              "id": "e3",
+              "from": "vaudeville",
+              "to": "counter",
+              "label": "audience demand",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "active"
+            },
+            {
+              "id": "e4",
+              "from": "counter",
+              "to": "parlor",
+              "label": "25-50¢ copy",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "success"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "two partners sharing",
+              "atSec": 12.4,
+              "label": "Specialized Duo",
+              "focusNodeId": "writers",
+              "status": "accent"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "a song plugger",
+              "atSec": 29,
+              "label": "Promotion Engine",
+              "focusNodeId": "plugger",
+              "status": "accent"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "vaudeville stars",
+              "atSec": 39.2,
+              "label": "Stage Exposure",
+              "focusNodeId": "vaudeville",
+              "status": "neutral"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "department store demonstrators",
+              "atSec": 49.8,
+              "label": "Counter to Living Room",
+              "focusNodeId": "parlor",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch07_s04",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "none",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Do the simple arithmetic of an eighteen ninety-two blockbuster to understand why publishers suddenly chased hits like gold prospectors. Consider Charles Harris and his wistful waltz, After the Ball, often remembered as America's earliest runaway sheet music phenomenon. Printing a single handsome copy on heavy cream paper cost pennies once the zinc plates were engraved. Across retail counters, families bought that single song for roughly fifty cents, or at discount stores for around twenty-five cents, at a time when a loaf of bread cost five cents. When sales climbed past two million copies within just a few years and eventually topped five million nationwide, the gross revenue soared past one million dollars in nineteenth century money. Even a modest songwriter royalty of a few cents per sheet could turn a struggling tunesmith into a neighborhood millionaire almost overnight. One unforgettable three minute chorus, properly promoted across theaters and bright department stores, could quietly finance an entire brick Manhattan office building along with salaries for arrangers and salesmen.",
+      "durationInSeconds": 77.7,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "worked_math",
+          "title": "Sheet Music Economics: After the Ball (1892)",
+          "accentWord": "Economics",
+          "subtitle": "How a few pennies of ink turned one waltz chorus into a nineteenth-century fortune",
+          "mathSteps": [
+            {
+              "expression": "Retail Price per Copy (avg. discount–list)",
+              "result": "$0.25 – $0.50",
+              "note": "Roughly 5 to 10 loaves of bread in 1892",
+              "beatId": "b1"
+            },
+            {
+              "expression": "5,000,000 copies × ~$0.25 wholesale avg.",
+              "result": "~$1,250,000",
+              "note": "Gross wholesale value in 1890s dollars (~$40M+ today)",
+              "beatId": "b2"
+            },
+            {
+              "expression": "5,000,000 copies × $0.03 – $0.05 royalty",
+              "result": "$150,000+",
+              "note": "Life-changing return when writers retained their publishing rights",
+              "beatId": "b3"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "After the Ball",
+              "atSec": 12,
+              "label": "The Breakthrough Price"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "past two million",
+              "atSec": 41,
+              "label": "National Scale"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "modest songwriter royalty",
+              "atSec": 54.4,
+              "label": "Compounding Wealth"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch07_s05",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Behind those astonishing sales numbers stood one heavy piece of furniture glowing quietly inside millions of middle class living rooms: the upright parlor piano. Long before radios warmed beside kitchen tables or pocket speakers traveled in coat linings, owning an upright piano was how a family pressed play on the outside world. A quiet Sunday evening meant gathering around polished mahogany, kerosene lamp turned gentle and low, while a daughter or uncle sight read the latest ballad straight from New York. That domestic reality secretly shaped the music itself. Publishers forbade needlessly tricky key signatures with six flats or terrifying fast runs that embarrassed ordinary amateur hands. Melodies stayed comfortably within an octave and a little more so untrained throats could sing along happily without cracking. Good Tin Pan Alley songs were crafted thoughtfully to feel generous, welcoming, and effortlessly playable under tired evening fingers once the dinner dishes were tucked away and the hallway lamps glowed soft and amber.",
+      "durationInSeconds": 74.4,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "warm_desk",
+          "locationTag": "AMERICAN LIVING ROOMS · 1890 – 1920",
+          "headline": "The Parlor Piano as the Original Home Stereo",
+          "accentWord": "Home Stereo",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "upright parlor piano",
+              "atSec": 9.7,
+              "label": "Center of the Home",
+              "sublabel": "Purchasing a song meant learning to perform it yourself",
+              "status": "accent"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "six flats",
+              "atSec": 44.2,
+              "label": "Amateur-Friendly Keys",
+              "sublabel": "Scores avoided hard chords that scared casual buyers",
+              "status": "neutral"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "untrained throats",
+              "atSec": 54.4,
+              "label": "Singable Compass",
+              "sublabel": "Ranges fit ordinary family voices comfortably",
+              "status": "success"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "tired evening fingers",
+              "atSec": 65.4,
+              "label": "Designed for Participation",
+              "sublabel": "Listeners were also players before recording took over",
+              "status": "accent"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch07_s06",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "As decades turned smoothly from eighteen ninety into the nineteen twenties, Tin Pan Alley also tightened the shape of the song itself like a master carpenter trimming spare wood. Early parlor hits carried long meandering storytelling verses introducing characters, tragedies, and settings before ever arriving at the sing along refrain. Gradually, composers noticed that audiences remembered almost nothing except the glowing chorus. So the introductory verse shrank politely down to a brief spoken style doorway, leaving the spotlight entirely to a sleek thirty-two bar blueprint known as AABA. First comes an eight bar main melody, section A. Then it repeats almost identically so your memory locks effortlessly onto the tune. Next arrives an eight bar detour called the B section or bridge, shifting color and angle just enough to wake up your attention. Finally, section A returns home warmly, wrapping the entire story inside one tidy symmetrical frame that strangers remembered cleanly on the walk home beneath glowing iron streetlamps.",
+      "durationInSeconds": 74.4,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "SongStructureTimeline",
+          "props": {
+            "title": "From Long Parlor Ballad to the 32-Bar AABA",
+            "rows": [
+              {
+                "era": "1890s · Story Verse + Refrain",
+                "duration": "~4:10",
+                "blocks": [
+                  {
+                    "label": "Verse 1",
+                    "weight": 26,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "Chorus",
+                    "weight": 18,
+                    "tone": "accent"
+                  },
+                  {
+                    "label": "Verse 2",
+                    "weight": 26,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "Chorus",
+                    "weight": 18,
+                    "tone": "accent"
+                  },
+                  {
+                    "label": "Coda",
+                    "weight": 12,
+                    "tone": "muted"
+                  }
+                ]
+              },
+              {
+                "era": "1920s · Classic 32-Bar AABA",
+                "duration": "8+8+8+8",
+                "blocks": [
+                  {
+                    "label": "Short Intro",
+                    "weight": 10,
+                    "tone": "muted"
+                  },
+                  {
+                    "label": "A (8 bars)",
+                    "weight": 22,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "A (8 bars)",
+                    "weight": 22,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "B · Bridge (8)",
+                    "weight": 23,
+                    "tone": "danger"
+                  },
+                  {
+                    "label": "A (8 bars)",
+                    "weight": 23,
+                    "tone": "accent"
+                  }
+                ]
+              },
+              {
+                "era": "Modern Pop · Verse-Chorus Descendant",
+                "duration": "~3:05",
+                "blocks": [
+                  {
+                    "label": "Verse",
+                    "weight": 20,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "Chorus",
+                    "weight": 22,
+                    "tone": "accent"
+                  },
+                  {
+                    "label": "Verse 2",
+                    "weight": 16,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "Bridge",
+                    "weight": 20,
+                    "tone": "danger"
+                  },
+                  {
+                    "label": "Chorus",
+                    "weight": 22,
+                    "tone": "accent"
+                  }
+                ]
+              }
+            ]
+          },
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "meandering storytelling verses",
+              "atSec": 15.7,
+              "label": "Early Long Form",
+              "sublabel": "1890s hits spent minutes setting the scene first"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "thirty-two bar blueprint",
+              "atSec": 37.8,
+              "label": "32-Bar Perfection",
+              "sublabel": "Four crisp 8-bar rooms balanced for instant recall"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "section or bridge",
+              "atSec": 54.8,
+              "label": "The Detour & Return",
+              "sublabel": "A fresh hallway makes the home room feel sweeter"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch07_s07",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "There is a quiet psychological magic hiding inside those four simple letters: A, A, B, A. Imagine walking through an unfamiliar neighborhood at twilight. Hearing the first A statement feels like noticing a cozy glowing doorway. Hearing the second A right behind it whispers gently to your memory, yes, you already know this street, you belong right here. Yet if a composer kept repeating A forever without relief, even the sweetest melody would turn flat and sleepy within half a minute. So the eight bar bridge, often called the release, nudges you around an unexpected corner into a neighboring key, opening a wider view of the night sky. By the time your ear longs softly for familiarity, the final A pulls back around the bend, lighting up that same porch lamp twice as warmly as before. Satisfaction never lives in endless sameness alone; it lives softly in stepping away briefly and returning home to the exact glowing lamp waiting there, feeling familiar yet quietly transformed.",
+      "durationInSeconds": 76.7,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "THE PSYCHOLOGY OF AABA",
+          "lines": [
+            {
+              "text": "Twice teaches the ear to feel safe.",
+              "accentWord": "safe",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "text": "The bridge opens a sudden side window.",
+              "accentWord": "bridge",
+              "size": "large",
+              "tone": "ink",
+              "beatId": "b2"
+            },
+            {
+              "text": "Returning home glows twice as warm.",
+              "accentWord": "twice as warm",
+              "size": "hero",
+              "tone": "accent",
+              "beatId": "b3"
+            }
+          ],
+          "footerNote": "Repetition builds memory; contrast renews desire; return delivers resolution.",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "already know this",
+              "atSec": 23,
+              "label": "A + A: Comfort & Hook"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "called the release",
+              "atSec": 40.1,
+              "label": "B: Fresh Horizon"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "twice as warmly",
+              "atSec": 60.4,
+              "label": "Final A: Rewarded Return"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch07_s08",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Out across every borough and midwestern town, promotion grew wonderfully inventive long before anyone dreamed of radio commercials. Publishing houses hired young pluggers with crisp straw hats and endless stamina to saturate daily life with a single chosen chorus. Some worked as singing waiters in noisy beer halls, pausing beside wooden trays to belt out a tearjerker straight between tables. Others stood inside darkened nickelodeon theaters between silent film reels, projecting hand colored lantern slides of weeping lovers while prompting the crowd to read and sing the lyrics shimmering across the sheet. In summer parks, brass bands received free neatly bound arrangements just to fold tomorrow's hit into their Sunday gazebo sets. Wherever citizens paused to eat, laugh, stroll beside fountains, or wait patiently for the next moving picture, a plugger made sure the same eight bar hook waited in the air like friendly perfume, nudging humming strangers steadily toward the music counter the very next morning.",
+      "durationInSeconds": 73.1,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "Pre-Radio Viral Marketing: The Plugging Web",
+          "accentWord": "Plugging Web",
+          "nodes": [
+            {
+              "id": "saloon",
+              "label": "Singing Waiters",
+              "sublabel": "Dinner & beer hall encores",
+              "x": 270,
+              "y": 280,
+              "shape": "pill",
+              "initialState": "active",
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "nickel",
+              "label": "Nickelodeons",
+              "sublabel": "Painted sing-along slides",
+              "x": 270,
+              "y": 510,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "band",
+              "label": "Park Brass Bands",
+              "sublabel": "Free Sunday gazebo charts",
+              "x": 790,
+              "y": 280,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "ear",
+              "label": "Public Memory",
+              "sublabel": "Chorus hummed everywhere",
+              "x": 790,
+              "y": 510,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "sale",
+              "label": "Sheet Music Sale",
+              "sublabel": "Carried home to the parlor",
+              "x": 1290,
+              "y": 400,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b4",
+              "fixBeatId": "b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "saloon",
+              "to": "ear",
+              "label": "repetition",
+              "animated": true,
+              "revealBeatId": "b1",
+              "status": "active"
+            },
+            {
+              "id": "e2",
+              "from": "nickel",
+              "to": "ear",
+              "label": "crowd lyrics",
+              "animated": true,
+              "revealBeatId": "b2",
+              "status": "active"
+            },
+            {
+              "id": "e3",
+              "from": "band",
+              "to": "ear",
+              "label": "free charts",
+              "animated": true,
+              "revealBeatId": "b3",
+              "status": "normal"
+            },
+            {
+              "id": "e4",
+              "from": "ear",
+              "to": "sale",
+              "label": "demand",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "success"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "singing waiters",
+              "atSec": 19.4,
+              "label": "Every Room Was a Stage",
+              "focusNodeId": "saloon",
+              "status": "accent"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "nickelodeon theaters",
+              "atSec": 29.5,
+              "label": "Lantern-Slide Karaoke",
+              "focusNodeId": "nickel",
+              "status": "accent"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "brass bands received",
+              "atSec": 43.8,
+              "label": "Outdoor Saturation",
+              "focusNodeId": "band",
+              "status": "neutral"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "friendly perfume",
+              "atSec": 65.9,
+              "label": "Earworms Became Sales",
+              "focusNodeId": "sale",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch07_s09",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "none",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Whenever rivers of real money flow around intangible art, the rulebooks quietly get rewritten. Earlier composers often watched strangers perform their hit songs across hundreds of packed hotels without collecting a solitary penny. Then in nineteen oh nine, the United States Congress passed a sweeping Copyright Act that officially placed a two cent statutory fee on mechanical reproductions like piano rolls and phonograph discs. Five years later, in nineteen fourteen, a small band of songwriters including Victor Herbert gathered inside a Manhattan restaurant to found ASCAP, the American Society of Composers, Authors and Publishers. Their idea was startlingly simple: if a grand hotel orchestra played copyrighted melodies to sell dinner, the people who wrote the notes deserved a modest shared toll. Suddenly, music possessed invisible legal fences. The strength of a composer's royalty stream grew dramatically once both mechanical copies and public performances started reliably feeding steady income back into the studio long after the first printed sheet faded yellow.",
+      "durationInSeconds": 74.4,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "comparison_bars",
+          "title": "Songwriter Revenue Rights Over Time",
+          "accentWord": "Revenue Rights",
+          "subtitle": "How legal protections transformed songs from one-time sales into lasting assets",
+          "bars": [
+            {
+              "label": "Pre-1909 · Sheet Music Only (piracy common)",
+              "value": 24,
+              "displayValue": "Print sales only",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "label": "1909 Copyright Act · Mechanical Fee",
+              "value": 56,
+              "displayValue": "+ 2¢ / roll or disc",
+              "tone": "secondary",
+              "beatId": "b2"
+            },
+            {
+              "label": "1914 ASCAP · Public Performance Licenses",
+              "value": 88,
+              "displayValue": "+ Hotels, theaters & radio",
+              "tone": "accent",
+              "beatId": "b3"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "solitary penny",
+              "atSec": 14.3,
+              "label": "Unprotected Plays"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "nineteen oh nine",
+              "atSec": 16.1,
+              "label": "The Two-Cent Rule"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "found ASCAP",
+              "atSec": 38.7,
+              "label": "Performance Tolls Begin"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch07_s10",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Yet long before streaming algorithms frightened record labels, Tin Pan Alley faced its own eerie brush with automated music: the perforated player piano roll. Imagine standing inside a darkened showroom watching wooden ivory keys press themselves downward like invisible ghost fingers, powered by foot bellows pulling long ribbons of hole punched paper past a brass tracker bar. Families marveled because now even a household with zero musical training could hear dazzling ragtime played flawlessly in the parlor. Songwriters felt a shiver of panic. In nineteen oh eight, the Supreme Court initially ruled that punched paper rolls did not count as readable sheet music, meaning makers paid writers nothing at all. That very shock directly triggered the nineteen oh nine Copyright Act a single year later. History keeps repeating that exact quiet rhyme whenever a clever new machine learns how to replay fragile human emotion smoothly without live human hands, asking law and commerce to draw a fairer bargain.",
+      "durationInSeconds": 73.5,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "dark_aisle",
+          "locationTag": "THE AUTOMATION SHOCK · 1900 – 1909",
+          "headline": "Ghost Fingers and Punched Paper Rolls",
+          "accentWord": "Ghost Fingers",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "invisible ghost fingers",
+              "atSec": 17.5,
+              "label": "Music Plays Itself",
+              "sublabel": "Punched rolls ended the requirement to learn notes",
+              "status": "accent"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "Supreme Court initially",
+              "atSec": 40.6,
+              "label": "The 1908 Loophole",
+              "sublabel": "Rolls were ruled machine parts, not copies of music",
+              "status": "danger"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "single year later",
+              "atSec": 56.2,
+              "label": "Law Catches Up",
+              "sublabel": "Congress created the 2-cent compulsory mechanical license",
+              "status": "success"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "quiet rhyme",
+              "atSec": 59.9,
+              "label": "An Enduring Pattern",
+              "sublabel": "Every playback invention forces a new bargain with artists",
+              "status": "neutral"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch07_s11",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Beneath all the commerce, punched rolls, and tin pan clatter blossomed an astonishing generation of immigrants and young dreamers who built what we still cherish as the Great American Songbook. Think of Irving Berlin, who arrived as a child from Russia and could barely read music, playing only in one key on a special transposing piano while writing thousands of timeless melodies including White Christmas. Beside him rose Jerome Kern's graceful theatrical harmonies, George Gershwin's electric marriage of jazz rhythms with urban symphonic sweep, and Cole Porter's sparkling midnight wordplay crafted across sunlit ocean liners. Together, they fused Eastern European lullabies, African American syncopation, Irish ballads, and Broadway wit into shared thirty-two bar postcards. Even today, when someone whispers a quiet love song at twilight in Tokyo, London, or Chicago, the warm melodic hinges forged on West Twenty-Eighth Street still open effortlessly in the dark, carrying a century of shared tenderness across oceans, generations, and sleepless midnight rooms.",
+      "durationInSeconds": 73.5,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "THE GREAT AMERICAN SONGBOOK",
+          "lines": [
+            {
+              "text": "Immigrant lullabies met street syncopation.",
+              "accentWord": "syncopation",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "text": "Berlin, Kern, Gershwin, Porter.",
+              "accentWord": "Gershwin",
+              "size": "large",
+              "tone": "ink",
+              "beatId": "b2"
+            },
+            {
+              "text": "Shared memory forged in thirty-two bars.",
+              "accentWord": "thirty-two bars",
+              "size": "hero",
+              "tone": "accent",
+              "beatId": "b3"
+            }
+          ],
+          "footerNote": "Commerce built the street; diverse human cultures poured the soul into its standards.",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "Irving Berlin",
+              "atSec": 14.7,
+              "label": "One Key, Infinite Melodies"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "George Gershwin's",
+              "atSec": 33.6,
+              "label": "Jazz Meets Theater"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "thirty-two bar postcards",
+              "atSec": 51.2,
+              "label": "Global Standards Born"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch07_s12",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "So let the evening settle quietly back over Manhattan as the last upstairs window closes and newspaper mutes stop trembling against steel strings. In scarcely forty humming years, West Twenty-Eighth Street turned the parlor song into a gleaming clockwork ecosystem of writers, pluggers, legal royalties, and symmetrical thirty-two bar architecture. Yet notice something wonderfully ironic hiding at the edge of that sunset. Even as publishers stacked millions of printed scores toward the ceiling, their entire paper empire rested on one ancient limitation: to hear a song inside your own home, somebody still had to sit down and play the dots aloud. Across the Hudson River in New Jersey, a quiet revolution of brass horns, spinning tinfoil, and hardened wax was already preparing to shatter that rule forever. Soon, you would no longer buy paper instructions to build a song yourself; you would buy the actual living performance trapped peacefully inside spinning black stone, ready to sing the exact same note a hundred evenings in a row.",
+      "durationInSeconds": 77.2,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "horizon_minimal",
+          "locationTag": "CHAPTER 07 · REFLECTION",
+          "headline": "Paper Waits While Sound Learns to Freeze",
+          "accentWord": "Freeze",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "gleaming clockwork ecosystem",
+              "atSec": 17.1,
+              "label": "The Modern Blueprint",
+              "sublabel": "Publishing, promotion, and 32-bar craft came of age",
+              "status": "accent"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "ancient limitation",
+              "atSec": 36.9,
+              "label": "The Last Paper Rule",
+              "sublabel": "Sheet music still required someone to play it live",
+              "status": "neutral"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "spinning tinfoil",
+              "atSec": 52.5,
+              "label": "Across the Hudson River",
+              "sublabel": "Recorded sound was ready to replace parlor performance",
+              "status": "accent"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "trapped peacefully inside",
+              "atSec": 67.7,
+              "label": "Next: The 3-Minute Rule",
+              "sublabel": "Wax cylinders and 10-inch shellac discs reshape pop",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

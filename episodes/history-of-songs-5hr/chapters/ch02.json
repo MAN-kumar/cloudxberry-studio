@@ -1,0 +1,1024 @@
+{
+  "chapterIndex": 2,
+  "chapterTitle": "Antiquity & The Math of Melody",
+  "scenes": [
+    {
+      "id": "ch02_s01",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Welcome to the second chapter of our quiet journey through the history of songs. Now the campfire slowly fades into warm oil lamps burning inside thick mud brick walls, beside ancient rivers that flooded predictably enough to build granaries, observatories, and silent libraries of baked clay. Across ancient Mesopotamia, Egypt, Greece, and China, human beings stopped merely singing by instinct and began asking a wondrous question. Why do two plucked strings sometimes melt peacefully into a single shimmering chord, while two neighboring strings grind uncomfortably against the ear? Tonight, as you rest quietly beneath calm shadows, we are going to meet the oldest surviving written song on earth, listen to a single vibrating string teach mathematics to Greek philosophers, and wander across marble amphitheaters where melodies carried without microphones. Keep following the warm arithmetic if your mind feels curious, or let the soft hum of ancient bronze and sheep gut carry you gently deeper toward sleep.",
+      "durationInSeconds": 72.6,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "Chapter 02 · 1400 BCE – 300 CE",
+          "headline": "Antiquity & The Math of Melody",
+          "accentWord": "Math of Melody",
+          "subline": "Clay hymn tablets, Pythagorean string ratios, and the resonant scales of the ancient world",
+          "timestampTag": "PART II · ANTIQUITY"
+        }
+      }
+    },
+    {
+      "id": "ch02_s02",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "embers",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Imagine holding a palm sized wedge of pale reddish clay dug out of the royal palace ruins of Ugarit, on the sunlit coast of modern Syria. The scribe who pressed a blunt reed into this soft rectangle lived around fourteen hundred BCE, when Bronze Age ships traded copper, cedar, and incense across the calm Mediterranean. Across the top lines run the words of a gentle prayer to Nikkal, the Hurrian goddess of orchards, fruitfulness, and moonlit gardens. Then a single horizontal line cuts neatly across the clay. Below that seam sits something precious beyond price. The scribe recorded numbers and paired string names describing exactly how to tune a nine stringed lyre and pluck its paired intervals beneath each syllable. We call this weathered shard Hurrian Hymn Number Six. It is the oldest substantially complete song with melody instructions ever recovered, proving humans wanted treasured melodies to outlive a single evening thirty four centuries ago.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "warm_desk",
+          "locationTag": "Ugarit Royal Palace · Modern Syria · c. 1400 BCE",
+          "headline": "Hurrian Hymn No. 6 pressed into wet clay",
+          "accentWord": "wet clay",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "palm sized wedge",
+              "atSec": 1.4,
+              "label": "Bronze Age Archive",
+              "sublabel": "Baked clay survives thirty-four centuries underground"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "goddess of orchards",
+              "atSec": 32.3,
+              "label": "Hymn to Nikkal",
+              "sublabel": "Devotional lyric set across the upper tablet lines"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "nine stringed lyre",
+              "atSec": 50.2,
+              "label": "Interval Notation",
+              "sublabel": "Lower lines list paired string names and counts"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "Hurrian Hymn Number",
+              "atSec": 57.6,
+              "label": "Oldest Complete Song",
+              "sublabel": "First surviving link between lyric and exact tuning"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch02_s03",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Unlike modern sheet music with round notes climbing up and down five parallel lines, the Hurrian tablet uses something closer to a tuning manual written neatly beside poetry. Each named pair refers to two strings on the ancient lyre, telling the musician to pluck a resonant interval such as a fourth, fifth, or third, along with a small count showing how many syllables or pulses that pairing governs. Because the tablet omits exact rhythm speeds and delicate vocal ornaments, modern scholars like Anne Draffkorn Kilmer and Richard Crocker spent decades patiently piecing together plausible versions. Listen to a reconstruction on a replica cedar lyre today, and it sounds surprisingly tender, spacious, and calm, drifting in gentle stepwise arcs rather than dramatic leaps. The lesson is quietly moving. Long before orchestras, printed books, or glowing recording studios, a Babylonian tuning system had already woven a repeating web of intervals into a durable written musical memory that still whispers gently to curious modern ears.",
+      "durationInSeconds": 75.4,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "Decoding the Hurrian Clay Tablet",
+          "accentWord": "Hurrian",
+          "nodes": [
+            {
+              "id": "wedge",
+              "label": "Cuneiform Tablet",
+              "sublabel": "Reed marks in clay",
+              "x": 260,
+              "y": 400,
+              "shape": "box",
+              "initialState": "active",
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "lyric",
+              "label": "Nikkal Lyric",
+              "sublabel": "Top register text",
+              "x": 580,
+              "y": 240,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "pairs",
+              "label": "String Pairs",
+              "sublabel": "Dichord interval names",
+              "x": 580,
+              "y": 540,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "lyre",
+              "label": "9-String Lyre",
+              "sublabel": "Babylonian tuning system",
+              "x": 960,
+              "y": 390,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "song",
+              "label": "Ritual Melody",
+              "sublabel": "Calm stepwise hymn",
+              "x": 1300,
+              "y": 390,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "wedge",
+              "to": "lyric",
+              "label": "upper lines",
+              "animated": true,
+              "revealBeatId": "b2",
+              "status": "normal"
+            },
+            {
+              "id": "e2",
+              "from": "wedge",
+              "to": "pairs",
+              "label": "lower lines",
+              "animated": true,
+              "revealBeatId": "b2",
+              "status": "active"
+            },
+            {
+              "id": "e3",
+              "from": "lyric",
+              "to": "lyre",
+              "label": "syllable count",
+              "animated": true,
+              "revealBeatId": "b3",
+              "status": "normal"
+            },
+            {
+              "id": "e4",
+              "from": "pairs",
+              "to": "lyre",
+              "label": "interval cue",
+              "animated": true,
+              "revealBeatId": "b3",
+              "status": "active"
+            },
+            {
+              "id": "e5",
+              "from": "lyre",
+              "to": "song",
+              "label": "reconstruction",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "success"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "tuning manual",
+              "atSec": 10.1,
+              "label": "Tablet Blueprint",
+              "focusNodeId": "wedge",
+              "status": "accent"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "two strings on",
+              "atSec": 15.2,
+              "label": "Paired String Instructions",
+              "focusNodeId": "pairs",
+              "status": "accent"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "replica cedar lyre",
+              "atSec": 46.5,
+              "label": "Plucked Acoustic Voice",
+              "focusNodeId": "lyre"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "written musical memory",
+              "atSec": 69.6,
+              "label": "Melody Preserved",
+              "focusNodeId": "song",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch02_s04",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "none",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Roughly eight centuries after Ugarit, Greek thinkers around Pythagoras turned the mystery of sweet sound into a luminous experiment you can still watch on a single taut string. Picture a long wooden sounding box with one sheep gut cord stretched tightly from bridge to bridge, tuned gently to two hundred twenty hertz. Pluck the whole string freely, and you hear the calm fundamental, a ratio of one to one. Now press a small wooden bridge squarely at the exact halfway mark. Each vibrating half leaps cleanly up an octave, doubling the vibration to four hundred forty hertz, a ratio of two to one. Move that movable bridge to divide the string cleanly into three equal parts and sound two thirds of its length. What rises warmly into the quiet room is three hundred thirty hertz, the glowing interval we call the perfect fifth. Even without instruments or charts, simple fractions naturally produce deeply peaceful, ringing waves.",
+      "durationInSeconds": 72.6,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "AcousticWaveHarmonics",
+          "props": {
+            "title": "Pythagorean Monochord & Pure Harmonics",
+            "subtitle": "Dividing one taut string into simple whole-number ratios",
+            "baseHz": 220,
+            "modes": [
+              {
+                "ratio": "1:1",
+                "label": "Open String",
+                "n": 1,
+                "note": "220 Hz · Fundamental"
+              },
+              {
+                "ratio": "2:1",
+                "label": "Half Length",
+                "n": 2,
+                "note": "440 Hz · Octave"
+              },
+              {
+                "ratio": "3:2",
+                "label": "Two Thirds",
+                "n": 3,
+                "note": "330 Hz · Perfect Fifth"
+              }
+            ]
+          },
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "whole string freely",
+              "atSec": 24.9,
+              "label": "1:1 Fundamental (220 Hz)",
+              "sublabel": "Entire monochord vibrates as one serene arc"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "exact halfway mark",
+              "atSec": 35.9,
+              "label": "2:1 Octave (440 Hz)",
+              "sublabel": "Halving string length doubles frequency cleanly"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "two thirds of",
+              "atSec": 54.4,
+              "label": "3:2 Perfect Fifth (330 Hz)",
+              "sublabel": "Simple integer ratios align wave peaks peacefully"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch02_s05",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Follow that quiet arithmetic just four steps further, because it builds nearly every scale western and Middle Eastern ears still trust tonight. Start at one, the full open string sounding our calm home note. Divide the length in half, giving a frequency ratio of two to one, and the ear instantly recognizes the same letter name one story higher, the clear octave. Take two thirds of the string length, raising frequency by three to two, and you unlock the radiant fifth. Take three quarters of the string length, multiplying frequency by four to three, and you uncover the grounded, steady fourth. Subtract that fourth from the fifth by dividing three halves by four thirds, and a single crisp whole tone appears: nine to eight. Without calculators, glowing oscilloscopes, or digital tuners, ancient ears quietly discovered that the building blocks of lasting melody are tidy mathematical ratios stacked gracefully upward like warm sunlit steps across a timeless courtyard.",
+      "durationInSeconds": 73.1,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "worked_math",
+          "title": "Pythagorean String Ratios Step by Step",
+          "accentWord": "String Ratios",
+          "subtitle": "How shortening one vibrating string builds the core intervals of song",
+          "mathSteps": [
+            {
+              "expression": "Length 1/2  →  Frequency × 2",
+              "result": "2 : 1 (Octave)",
+              "note": "220 Hz × 2 = 440 Hz · pure identity one tier higher",
+              "beatId": "b1"
+            },
+            {
+              "expression": "Length 2/3  →  Frequency × 3/2",
+              "result": "3 : 2 (Fifth)",
+              "note": "220 Hz × 1.5 = 330 Hz · strongest non-octave resonance",
+              "beatId": "b2"
+            },
+            {
+              "expression": "Length 3/4  →  Frequency × 4/3",
+              "result": "4 : 3 (Fourth)",
+              "note": "220 Hz × 1.333 = 293.3 Hz · stable grounded anchor",
+              "beatId": "b3"
+            },
+            {
+              "expression": "(3 / 2) ÷ (4 / 3)",
+              "result": "9 : 8 (Whole Step)",
+              "note": "The exact musical stride separating the fourth and fifth",
+              "beatId": "b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "two to one",
+              "atSec": 20.3,
+              "label": "The Octave"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "three to two",
+              "atSec": 33.2,
+              "label": "The Perfect Fifth"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "four to three",
+              "atSec": 41.9,
+              "label": "The Perfect Fourth"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "nine to eight",
+              "atSec": 55.8,
+              "label": "The Whole Tone"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch02_s06",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Pause for a second and notice what Pythagoras and his contemporaries suddenly realized beneath the quiet silver olive trees. To ancient Greek philosophers, music was not merely pleasant entertainment saved for evening wedding feasts. It was audible astronomy humming softly in daylight. When two frequencies share simple whole numbers like two to one or three to two, their crests arrive together again and again like two gentle ripples meeting smoothly across a still pond. Your inner ear relaxes because the pattern resolves cleanly with zero friction. When two pitches collide with messy ratios, their crests push and pull out of sync, creating a shimmering wobble called beating. That discovery convinced Plato and later medieval scholars that the cosmos itself hummed in harmony. You might never have seen geometry moving through the evening air, yet whenever a choir locks softly on a warm open fifth, consonance is simply graceful geometry you can hear unfolding softly inside the ear.",
+      "durationInSeconds": 73.1,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "Philosophy of Resonance",
+          "lines": [
+            {
+              "text": "Simple ratios let sound waves lock smoothly.",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "text": "Consonance is geometry you can hear.",
+              "accentWord": "geometry",
+              "size": "hero",
+              "tone": "ink",
+              "beatId": "b2"
+            },
+            {
+              "text": "The Greeks called it the music of the spheres.",
+              "accentWord": "spheres",
+              "size": "medium",
+              "tone": "accent",
+              "beatId": "b3"
+            }
+          ],
+          "footerNote": "Wave alignment explains why octaves and fifths feel deeply restful to every ear",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "simple whole numbers",
+              "atSec": 21.2,
+              "label": "Aligned Wave Crests"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "still pond",
+              "atSec": 33.2,
+              "label": "Audible Geometry"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "cosmos itself hummed",
+              "atSec": 53.9,
+              "label": "Harmony of the Spheres"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch02_s07",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Yet nature hid one tiny, poetic imperfection inside that neat marble world of pure numbers. Picture a careful tuner sitting beside a wooden harp as dusk cools the stone courtyard, tuning string after string upward by pure three to two fifths. Go up one fifth, then another, repeating patiently twelve times until you supposedly land right back on your starting note, simply seven octaves higher. Except when you finally pluck the starting note and the arrived note side by side, your ear gently winces. They do not quite match. The stack of twelve pure fifths overshoots seven pure octaves by a stubborn sliver of sound roughly one quarter of a semitone wide. Ancient scholars in both Greece and China stumbled upon this riddle and gave it a lasting name: the Pythagorean comma. That tiny acoustic crack forced careful instrument makers across the next two millennia to compromise, bend, and invent new temperaments that changed music forever.",
+      "durationInSeconds": 72.6,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "horizon_minimal",
+          "locationTag": "Greece & Ancient China · Acoustic Discovery",
+          "headline": "The tiny crack hidden inside pure math",
+          "accentWord": "tiny crack",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "pure three to",
+              "atSec": 16.6,
+              "label": "Stacking Pure Fifths",
+              "sublabel": "Twelve steps of 3:2 should close the circle"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "seven octaves higher",
+              "atSec": 28.6,
+              "label": "Seven Octaves Benchmark",
+              "sublabel": "Stacking 2:1 seven times returns to the home pitch"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "not quite match",
+              "atSec": 39.6,
+              "label": "The Spiral Fails to Close",
+              "sublabel": "A stubborn overshoot rings slightly sharp"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "Pythagorean comma",
+              "atSec": 59.9,
+              "label": "Pythagorean Comma",
+              "sublabel": "Why pianos later adopted equal temperament"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch02_s08",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "none",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Here is how quietly simple and unyielding that mathematical mismatch actually is when written neatly down. Raise two to the seventh power, representing seven clean pure octaves stacked upward, and you land precisely at one hundred twenty eight. Now raise three halves to the twelfth power, representing twelve clean pure fifths climbed steadily around the full musical circle. That yields five hundred thirty one thousand four hundred forty one divided by four thousand ninety six, which settles close to one hundred twenty nine point seven five. No matter how carefully you polish your brass fret, stretch your silk cord, or carve your willow bridge, a power of three can never equal a power of two. That stubborn little gap of about twenty three point four six cents means every single piano keyboard in human history is a delicate peace treaty between perfect mathematical beauty and the freedom to change keys effortlessly whenever emotion softly asks.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "stat_drop",
+          "title": "Why the Circle of Fifths Never Quite Closes",
+          "accentWord": "Never Quite",
+          "subtitle": "Comparing twelve pure 3:2 fifths against seven pure 2:1 octaves",
+          "fromValue": "129.75",
+          "fromLabel": "12 pure fifths · (3/2)¹²",
+          "toValue": "128.00",
+          "toLabel": "7 pure octaves · 2⁷  (Gap ≈ 23.46 cents)",
+          "dropBeatId": "b2",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "twenty eight",
+              "atSec": 16.6,
+              "label": "Pure Octave Target"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "twenty nine point",
+              "atSec": 37.3,
+              "label": "23.46 Cent Overshoot"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "peace treaty",
+              "atSec": 63.6,
+              "label": "The Birth of Temperament"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch02_s09",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Numbers gave ancient Greeks their tuning, yet mood gave them their modes. Rather than treating every scale as interchangeable, Greek theorists taught the doctrine of ethos, believing each arrangement of whole steps and half steps carried its own moral weather. Slide your starting pitch across the white notes of a modern keyboard and you can still hear distant cousins of their ancient names. Dorian carried a steady, dignified poise suited for quiet reflection and courage. Phrygian felt shadowed, intense, and restless, whispering of longing or coming battle. Lydian opened bright, dreamlike, and floating, often linked to warmth and gentle ease. Mixolydian sighed with soft melancholy, apt for lament and amber dusk. Even if modern musicologists note that medieval writers scrambled several Greek labels centuries later, the human intuition endured unbroken. Move the half step just one rung up or down a wooden ladder, and the entire emotional sky of a song shifts instantly before your eyes.",
+      "durationInSeconds": 72.6,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "Ancient Modes & The Doctrine of Ethos",
+          "accentWord": "Ethos",
+          "nodes": [
+            {
+              "id": "ladder",
+              "label": "Tone Ladder",
+              "sublabel": "Whole & half steps",
+              "x": 260,
+              "y": 400,
+              "shape": "pill",
+              "initialState": "active",
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "dorian",
+              "label": "Dorian Mode",
+              "sublabel": "Steady, reflective",
+              "x": 620,
+              "y": 240,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "phrygian",
+              "label": "Phrygian Mode",
+              "sublabel": "Dark, urgent tension",
+              "x": 620,
+              "y": 540,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "lydian",
+              "label": "Lydian Mode",
+              "sublabel": "Open, lifted sky",
+              "x": 1000,
+              "y": 240,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b4"
+            },
+            {
+              "id": "mixo",
+              "label": "Mixolydian Mode",
+              "sublabel": "Warm, dusk lament",
+              "x": 1000,
+              "y": 540,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b4"
+            },
+            {
+              "id": "mood",
+              "label": "Song Emotion",
+              "sublabel": "Shifts with one step",
+              "x": 1330,
+              "y": 400,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "ladder",
+              "to": "dorian",
+              "animated": true,
+              "revealBeatId": "b2",
+              "status": "active"
+            },
+            {
+              "id": "e2",
+              "from": "ladder",
+              "to": "phrygian",
+              "animated": true,
+              "revealBeatId": "b3",
+              "status": "danger"
+            },
+            {
+              "id": "e3",
+              "from": "dorian",
+              "to": "lydian",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "success"
+            },
+            {
+              "id": "e4",
+              "from": "phrygian",
+              "to": "mixo",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "normal"
+            },
+            {
+              "id": "e5",
+              "from": "lydian",
+              "to": "mood",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "success"
+            },
+            {
+              "id": "e6",
+              "from": "mixo",
+              "to": "mood",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "active"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "doctrine of ethos",
+              "atSec": 10.6,
+              "label": "Moral Weather of Scales",
+              "focusNodeId": "ladder",
+              "status": "accent"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "Dorian carried",
+              "atSec": 29,
+              "label": "Dorian Balance",
+              "focusNodeId": "dorian"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "Phrygian felt",
+              "atSec": 34.6,
+              "label": "Phrygian Tension",
+              "focusNodeId": "phrygian",
+              "status": "danger"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "Lydian opened",
+              "atSec": 40.1,
+              "label": "Bright & Dusk Modes",
+              "focusNodeId": "mood",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch02_s10",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Climb the curving limestone steps of the ancient theater at Epidaurus in Greece, settle quietly into the highest back row, and listen closely. Even today, with zero wires or speakers, a singer standing down on the circular stone orchestra can hum softly and reach nearly fourteen thousand seated ears. Corrugated rows of pale limestone act like a giant acoustic filter, gently soaking up low murmurs of wind and crowd chatter while boosting clear human vocal frequencies around one to two thousand hertz. Here, poetry, drama, and song were never separated into tidy boxes. When Homer sang of wine dark seas, or Sophocles sent a solemn chorus sweeping across tragic marble, melody carried each line cleanly into the evening breeze. Even the smallest surviving Greek song, the Seikilos epitaph carved neatly into a pale marble column in Turkey, still gently urges us: while you live, shine brightly, and let nothing grieve your quiet, gentle heart tonight.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "dark_aisle",
+          "locationTag": "Epidaurus Amphitheater · Greece · 4th Century BCE",
+          "headline": "Limestone rows built to carry an unamplified song",
+          "accentWord": "unamplified",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "fourteen thousand seated",
+              "atSec": 20.7,
+              "label": "Open-Air Scale",
+              "sublabel": "One unassisted voice reaches every rear stone row"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "giant acoustic filter",
+              "atSec": 26.3,
+              "label": "Limestone Filtering",
+              "sublabel": "Stepped geometry dampens wind and clarifies vocals"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "poetry, drama, and",
+              "atSec": 38.2,
+              "label": "United Stage Craft",
+              "sublabel": "Verse, chorus, and lyre moved as one single art"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "Seikilos epitaph",
+              "atSec": 58.1,
+              "label": "Oldest Complete Tune",
+              "sublabel": "Carved in marble with pitch letters and rhythm marks"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch02_s11",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "none",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Step back and survey the entire ancient map, because Greece was hardly alone in turning sound into durable craft. In the royal tombs of Hubei, China, archaeologists opened a flooded chamber in nineteen seventy eight to find sixty five bronze bells belonging to Marquis Yi of Zeng, cast in four hundred thirty three BCE. Each almond shaped bell sounds two distinct clear pitches depending on exactly where you strike it, mapping twelve chromatic tones across five radiant octaves. Farther west, the Vedic Samaveda in India preserved thousands of sacred melodic verses purely through strict oral discipline, passed syllable by syllable without altering a single inflection. Across Egypt, Rome, and Mesopotamia, baked clay shards, weathered marble pillars, and ringing bronze bells all testify to one shared timeless impulse: civilizations rise and crumble softly into dust, yet each pours its finest engineering into making sure its sacred and joyful songs endure peacefully across the long turning centuries.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "comparison_bars",
+          "title": "Landmark Ancient Musical Monuments",
+          "accentWord": "Monuments",
+          "subtitle": "Approximate span before the common era of four major classical traditions",
+          "bars": [
+            {
+              "label": "Hurrian Hymn Tablet (Ugarit, Syria)",
+              "value": 94,
+              "displayValue": "~1400 BCE",
+              "tone": "accent",
+              "beatId": "b1"
+            },
+            {
+              "label": "Samaveda Oral Chant Lineage (India)",
+              "value": 82,
+              "displayValue": "~1200 BCE",
+              "tone": "success",
+              "beatId": "b2"
+            },
+            {
+              "label": "Bianzhong Bronze Bells (Zeng, China)",
+              "value": 46,
+              "displayValue": "433 BCE",
+              "tone": "secondary",
+              "beatId": "b3"
+            },
+            {
+              "label": "Seikilos Marble Column (Anatolia)",
+              "value": 16,
+              "displayValue": "~150 CE",
+              "tone": "muted",
+              "beatId": "b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b3",
+              "triggerPhrase": "sixty five bronze",
+              "atSec": 17.1,
+              "label": "Dual-Pitch Bell Engineering"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "Vedic Samaveda",
+              "atSec": 37.3,
+              "label": "Living Oral Precision"
+            },
+            {
+              "id": "b1",
+              "triggerPhrase": "Across Egypt",
+              "atSec": 48.4,
+              "label": "Shared Ancient Impulse"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "marble pillars",
+              "atSec": 52.5,
+              "label": "Stone Preserves Song"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch02_s12",
+      "moodOverride": {
+        "canvas": "#0C0A08",
+        "surface": "#17130F",
+        "surfaceBorder": "#2D241C",
+        "ink": "#EAE2D7",
+        "muted": "#9A8B7A",
+        "accent": "#E0A458",
+        "secondary": "#C87D55",
+        "danger": "#D97777",
+        "success": "#8FB996",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "embers",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "So look at what antiquity quietly bequeathed to every song playing softly in the modern world. Babylon and Ugarit left written hints of intervals tucked gently below prayer. Greece left a luminous vocabulary of octaves, fifths, fourths, and modes, along with the humbling discovery that pure math leaves a tiny gap worth bending softly. China poured twelve chromatic pitches into ringing bronze. India honed vocal accuracy to jewel like permanence without a single drop of ink. Numbers gave melody bones, and those bones survived empires. Yet one crucial puzzle still remained unsolved as Rome dimmed and stone abbeys rose across misty European hills. Anyone could hear a singer and try to copy the tune by memory, yet a stranger a hundred miles away still could not open a parchment book and sight sing an unfamiliar song on the very first try. That quiet miracle was about to arrive by soft amber candlelight inside silent European abbeys.",
+      "durationInSeconds": 72.6,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "End of Chapter 02 · The Next Problem",
+          "lines": [
+            {
+              "text": "Numbers gave melody bones.",
+              "accentWord": "bones",
+              "size": "hero",
+              "tone": "ink",
+              "beatId": "b1"
+            },
+            {
+              "text": "Yet songs still could not travel reliably on a page.",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b2"
+            },
+            {
+              "text": "Next: monks, ink quills, and the birth of sheet music.",
+              "accentWord": "sheet music",
+              "size": "medium",
+              "tone": "accent",
+              "beatId": "b3"
+            }
+          ],
+          "footerNote": "Chapter 03 opens inside a stone abbey at dawn, circa 1025 CE",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "Numbers gave melody",
+              "atSec": 35,
+              "label": "Ancient Foundations"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "copy the tune",
+              "atSec": 51.2,
+              "label": "The Memory Bottleneck"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "soft amber candlelight",
+              "atSec": 68.7,
+              "label": "Next: Sacred Notation"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

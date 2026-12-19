@@ -1,0 +1,1153 @@
+{
+  "chapterIndex": 11,
+  "chapterTitle": "Country, Folk Revival & The Confessional Lyric",
+  "scenes": [
+    {
+      "id": "ch11_s01",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Picture a scuffed flat-top acoustic guitar leaning gently against the painted plaster wall beside a kitchen doorway, its brass strings catching the last pale copper of dusk. On the worn oak table rests an open spiral notebook, blue ink smudged at the margins, a half-cold cup of tea beside it. No velvet orchestra waits behind the curtain. No gilded brass band polishes its horns before the downbeat. Just wood, steel wire, plain honest grammar, and a human being brave enough to say out loud what hurts at two in the morning. Tonight we wander along the gravel roads and rain-blurred coffeehouses where three simple chords learned to carry the full weight of modern literature. From mountain porches to Dust Bowl highways to smoky Greenwich Village cellars, songwriters discovered a quiet secret that still anchors music today: when a song stops trying to impress the crowd, it finally begins telling the truth softly enough for a tired stranger to recognize their own reflection inside it.",
+      "durationInSeconds": 76.3,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "Chapter 11 · Era Three · Storytelling",
+          "headline": "Country, Folk Revival & The Confessional Lyric",
+          "accentWord": "Confessional",
+          "subline": "How three plain chords turned everyday heartbreak and witness into literature",
+          "timestampTag": "c. 1927 – 1968"
+        }
+      }
+    },
+    {
+      "id": "ch11_s02",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Our story begins in late July of nineteen twenty-seven, inside a sweltering upstairs room above a hat shop in Bristol, straddling the quiet border of Tennessee and Virginia. Record producer Ralph Peer had lugged new portable electrical recording gear into the Appalachian foothills, hoping to capture local voices before fast radio smoothed away every regional accent. Over two humid weeks, farmers, preachers, and railway workers climbed the wooden stairs with instruments wrapped in cloth. Out of those ordinary footsteps stepped two legends in a single afternoon: the Carter Family, weaving warm three-part mountain harmonies around parlor ballads, and Jimmie Rodgers, a former railroad brakeman who married guitar strumming to blues bending and crisp alpine yodeling. Historians often call the Bristol Sessions the big bang of country music. Yet it felt far humbler inside that dusty room — neighbors singing cleanly into a microphone so their old songs would not vanish with the season, preserving mountain phrasing and unhurried grace for grandchildren who had never seen that narrow stairway.",
+      "durationInSeconds": 78.1,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "warm_desk",
+          "locationTag": "Bristol, Tennessee–Virginia · July 1927",
+          "headline": "Upstairs above a hat shop, country found tape",
+          "accentWord": "hat shop",
+          "beats": [
+            {
+              "id": "ch11_s02_b1",
+              "triggerPhrase": "producer Ralph Peer",
+              "atSec": 13.4,
+              "label": "Ralph Peer",
+              "sublabel": "Portable electric gear enters the hills"
+            },
+            {
+              "id": "ch11_s02_b2",
+              "triggerPhrase": "the Carter Family",
+              "atSec": 39.6,
+              "label": "The Carter Family",
+              "sublabel": "Warm harmony guarding rural ballads"
+            },
+            {
+              "id": "ch11_s02_b3",
+              "triggerPhrase": "and Jimmie Rodgers",
+              "atSec": 44.7,
+              "label": "Jimmie Rodgers",
+              "sublabel": "Blues phrasing meets the blue yodel"
+            },
+            {
+              "id": "ch11_s02_b4",
+              "triggerPhrase": "the big bang",
+              "atSec": 55.8,
+              "label": "Bristol Sessions",
+              "sublabel": "Two weeks that seeded modern country"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch11_s03",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Trace the quiet trail that carried a centuries-old story song straight into the glowing speaker of an American barn dance radio. It began across the ocean as British, Irish, and Scottish broadside ballads — tales of lost sailors, stubborn lovers, and winter storms passed mouth to mouth with no copyright notice attached. When settlers climbed into Appalachian hollows, those melodies braided together with African banjo tunings, brisk mountain fiddling, and church hymnal harmonies. Once Ralph Peer's portable microphone pressed those porch songs onto shellac discs in Bristol, a new current swept them west and north. Soon powerhouse stations like Nashville's Grand Ole Opry blasted fiddle reels and plaintive vocal twang across hundreds of miles every Saturday evening. Step by step, private family keepsakes transformed into a national storytelling language, teaching millions of listeners that rural accents and ordinary jobs belonged proudly right inside the center of popular song, carrying cedar porches and rainstorms gently into crowded city apartments after dark.",
+      "durationInSeconds": 74.4,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "The Trail from Old Ballad to Barn Dance Radio",
+          "accentWord": "Ballad",
+          "nodes": [
+            {
+              "id": "old",
+              "label": "Old Ballads",
+              "sublabel": "Celtic & British lore",
+              "x": 220,
+              "y": 420,
+              "shape": "box",
+              "initialState": "active",
+              "revealBeatId": "ch11_s03_b1"
+            },
+            {
+              "id": "porch",
+              "label": "Mountain Porch",
+              "sublabel": "Fiddle meets banjo",
+              "x": 510,
+              "y": 300,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "ch11_s03_b2"
+            },
+            {
+              "id": "bristol",
+              "label": "Bristol Mic",
+              "sublabel": "1927 field studio",
+              "x": 800,
+              "y": 420,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "ch11_s03_b3"
+            },
+            {
+              "id": "opry",
+              "label": "Barn Dance Radio",
+              "sublabel": "Grand Ole Opry",
+              "x": 1090,
+              "y": 300,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "ch11_s03_b4"
+            },
+            {
+              "id": "country",
+              "label": "Country Song",
+              "sublabel": "Shared stories",
+              "x": 1380,
+              "y": 420,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "ch11_s03_b5"
+            }
+          ],
+          "edges": [
+            {
+              "id": "cf1",
+              "from": "old",
+              "to": "porch",
+              "label": "migration",
+              "animated": true,
+              "revealBeatId": "ch11_s03_b2",
+              "status": "active"
+            },
+            {
+              "id": "cf2",
+              "from": "porch",
+              "to": "bristol",
+              "label": "capture",
+              "animated": true,
+              "revealBeatId": "ch11_s03_b3",
+              "status": "active"
+            },
+            {
+              "id": "cf3",
+              "from": "bristol",
+              "to": "opry",
+              "label": "airwaves",
+              "animated": true,
+              "revealBeatId": "ch11_s03_b4",
+              "status": "normal"
+            },
+            {
+              "id": "cf4",
+              "from": "opry",
+              "to": "country",
+              "label": "identity",
+              "animated": true,
+              "revealBeatId": "ch11_s03_b5",
+              "status": "success"
+            }
+          ],
+          "beats": [
+            {
+              "id": "ch11_s03_b1",
+              "triggerPhrase": "broadside ballads",
+              "atSec": 14.3,
+              "label": "Origins · Old Ballads",
+              "sublabel": "Oral tales of storms, travel, and love",
+              "focusNodeId": "old",
+              "status": "accent"
+            },
+            {
+              "id": "ch11_s03_b2",
+              "triggerPhrase": "African banjo tunings",
+              "atSec": 29,
+              "label": "Synthesis · Appalachia",
+              "sublabel": "Banjo, fiddle, and hymns braided together",
+              "focusNodeId": "porch",
+              "status": "accent"
+            },
+            {
+              "id": "ch11_s03_b3",
+              "triggerPhrase": "portable microphone pressed",
+              "atSec": 35,
+              "label": "Moment · Bristol 1927",
+              "sublabel": "Porch songs preserved on spinning wax",
+              "focusNodeId": "bristol",
+              "status": "accent"
+            },
+            {
+              "id": "ch11_s03_b4",
+              "triggerPhrase": "Grand Ole Opry",
+              "atSec": 46.1,
+              "label": "Reach · Barn Dance",
+              "sublabel": "Clear-channel radio carried Twang far",
+              "focusNodeId": "opry",
+              "status": "neutral"
+            },
+            {
+              "id": "ch11_s03_b5",
+              "triggerPhrase": "national storytelling language",
+              "atSec": 58.1,
+              "label": "Legacy · Country Standard",
+              "sublabel": "Everyday lives worthy of the melody",
+              "focusNodeId": "country",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch11_s04",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "embers",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Country and folk songwriters famously joked that a great song takes only three chords and the truth. Pause for a quiet second to admire how sturdy that tiny three-chord toolkit really is. You start on the one chord, the resting tonic where a melody sits calmly like boots resting beside a porch door. Next comes the four chord, opening the screen door and leaning gently outward into change, regret, or memory. Then arrives the five chord, holding just enough unresolved longing to make the listener lean closer, waiting to hear the sentence close cleanly. Put together — one, four, and five — those three shapes cover every natural scale note in a major key. That means there is almost no story in human life you cannot sing over them. By keeping the harmony radically simple, the listener's entire attention slips away from clever fingerwork and settles squarely on the fragile beauty of the lyrics, where plain speech does all the heavy lifting.",
+      "durationInSeconds": 75.4,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "worked_math",
+          "title": "The Three-Chord Economy of Folk & Country",
+          "accentWord": "Three-Chord",
+          "subtitle": "Why stripping harmony back to I, IV, and V hands the spotlight straight to the lyric",
+          "mathSteps": [
+            {
+              "expression": "I Chord · Tonic (Home)",
+              "result": "Rest",
+              "note": "Grounds the verse so the voice speaks plainly",
+              "beatId": "ch11_s04_b1"
+            },
+            {
+              "expression": "IV Chord · Subdominant (Drift)",
+              "result": "Motion",
+              "note": "Steps outward toward reflection, travel, or memory",
+              "beatId": "ch11_s04_b2"
+            },
+            {
+              "expression": "V Chord · Dominant (Tension)",
+              "result": "Pull",
+              "note": "Creates gentle yearning that begs to return home",
+              "beatId": "ch11_s04_b3"
+            },
+            {
+              "expression": "I + IV + V (All 7 scale notes)",
+              "result": "3 chords",
+              "note": "Minimal structure — maximum room for honest words",
+              "beatId": "ch11_s04_b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "ch11_s04_b1",
+              "triggerPhrase": "resting tonic where",
+              "atSec": 18,
+              "label": "I · Home Base",
+              "sublabel": "Calm ground beneath plain speech"
+            },
+            {
+              "id": "ch11_s04_b2",
+              "triggerPhrase": "four chord, opening",
+              "atSec": 25.8,
+              "label": "IV · Opening Out",
+              "sublabel": "Harmony steps into memory or change"
+            },
+            {
+              "id": "ch11_s04_b3",
+              "triggerPhrase": "five chord, holding",
+              "atSec": 34.1,
+              "label": "V · Longing Pull",
+              "sublabel": "Gentle tension asking for closure"
+            },
+            {
+              "id": "ch11_s04_b4",
+              "triggerPhrase": "every natural scale",
+              "atSec": 48.8,
+              "label": "Complete Palette",
+              "sublabel": "Every note needed to tell the truth"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch11_s05",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "rain",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "No one proved that economy more devastatingly than Hank Williams, a gaunt Alabama songwriter whose short life seemed carved out of late rain on a motel windowpane. In barely five radiant years between nineteen forty-eight and nineteen fifty-three, Williams turned simple two-minute jukebox singles into haunting miniatures of loneliness. Listen to the famous opening line of I'm So Lonesome I Could Cry: silence of a falling star, a robin weeping because it lost the will to fly, a midnight train whining low. Notice he rarely reached for ornate college vocabulary or clever theater puns. Every image belongs to a sleepless person staring out past wet glass into the dark countryside. Steel guitar cried softly beneath his cracked tenor like wind slipping underneath a barn door. When Williams sang about heartbreak, it sounded less like polished entertainment and more like stumbling upon someone's unmailed letter lying damp beside the highway while headlights drifted slowly past into fog.",
+      "durationInSeconds": 72.6,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "rain_window",
+          "locationTag": "Montgomery, Alabama · 1949",
+          "headline": "Plainspoken lines like rain on wet glass",
+          "accentWord": "wet glass",
+          "beats": [
+            {
+              "id": "ch11_s05_b1",
+              "triggerPhrase": "than Hank Williams",
+              "atSec": 3.2,
+              "label": "Hank Williams",
+              "sublabel": "Five years that reshaped American lyric"
+            },
+            {
+              "id": "ch11_s05_b2",
+              "triggerPhrase": "silence of a",
+              "atSec": 28.6,
+              "label": "Imagery of Solitude",
+              "sublabel": "Falling stars, weeping birds, midnight trains"
+            },
+            {
+              "id": "ch11_s05_b3",
+              "triggerPhrase": "Steel guitar cried",
+              "atSec": 50.7,
+              "label": "Crying Steel",
+              "sublabel": "Sliding metal echoing human grief"
+            },
+            {
+              "id": "ch11_s05_b4",
+              "triggerPhrase": "someone's unmailed letter",
+              "atSec": 65,
+              "label": "Private Truth",
+              "sublabel": "More confession than performance"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch11_s06",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "embers",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Stop for a quiet moment to unlearn a common misunderstanding about simple music. Critics sometimes dismiss a three-chord ballad as effortless or shallow, assuming complexity automatically equals depth. Yet ask any poet which sentence is harder to write: a tangled paragraph decorated with fancy adjectives, or six ordinary words that make a stranger stop breathing in the dark. Simplicity is not poverty. Stripping away lush brass sections and tangled modulations removes every place a hollow lyric can hide. Out in that exposed wooden clearing, every syllable bears structural weight, every pause feels like a heartbeat, and every vowel reveals whether the singer truly means it. Hank Williams, Loretta Lynn, and Johnny Cash mastered that fierce discipline. Their melodies walked lightly on the surface, leaving their footprints quietly inside the ribcage long after the final strum faded back into stillness. No orchestra was needed when six simple words carried a lifetime of weather and honest ache inside one patient breath.",
+      "durationInSeconds": 74,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "The Craft of Restraint",
+          "lines": [
+            {
+              "text": "Simplicity is not",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "ch11_s06_b1"
+            },
+            {
+              "text": "poverty.",
+              "accentWord": "poverty.",
+              "size": "hero",
+              "tone": "ink",
+              "beatId": "ch11_s06_b2"
+            },
+            {
+              "text": "When ornament disappears,",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "ch11_s06_b3"
+            },
+            {
+              "text": "every syllable carries weight.",
+              "accentWord": "weight.",
+              "size": "large",
+              "tone": "accent",
+              "beatId": "ch11_s06_b4"
+            }
+          ],
+          "footerNote": "Three chords leave nowhere for a hollow line to hide",
+          "beats": [
+            {
+              "id": "ch11_s06_b1",
+              "triggerPhrase": "complexity automatically equals",
+              "atSec": 11.1,
+              "label": "A Quiet Myth",
+              "sublabel": "Fewer notes can cut much deeper"
+            },
+            {
+              "id": "ch11_s06_b2",
+              "triggerPhrase": "Simplicity is not",
+              "atSec": 26.7,
+              "label": "Radical Clarity",
+              "sublabel": "Restraint exposes honest craft"
+            },
+            {
+              "id": "ch11_s06_b3",
+              "triggerPhrase": "hollow lyric can",
+              "atSec": 34.1,
+              "label": "Nowhere to Hide",
+              "sublabel": "No orchestra disguises weak words"
+            },
+            {
+              "id": "ch11_s06_b4",
+              "triggerPhrase": "every syllable bears",
+              "atSec": 38.7,
+              "label": "Load-Bearing Words",
+              "sublabel": "Every pause resonates like breath"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch11_s07",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "While country sharpened the lyric of private heartbreak, Woody Guthrie walked dusty Oklahoma roads turning the folk song into a traveling newspaper. Watch how a single Dust Bowl melody took shape along that winding highway. First came lived witness — red sky choked with blown topsoil, migrant families packed beside rusting fenders heading west toward California orchards. Second, Guthrie jotted crisp documentary lines inside pocket notebooks, capturing names, prices, and stubborn dignity without preaching. Third, instead of inventing complicated fresh harmonies, he deliberately borrowed sturdy older hymn and ballad tunes people already knew by heart, making new verses singable the very first night around a campfire. Fourth, those songs echoed inside union halls, freight trains, and radio broadcasts before settling into national folk archives. By refusing to copyright the people's melody, Guthrie showed a younger generation that a wooden guitar could act as both mirror and compass during hard history, carrying news across highways wherever ordinary travelers gathered for warmth.",
+      "durationInSeconds": 74.4,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "How Woody Guthrie Turned Road Notes into Folk Memory",
+          "accentWord": "Road Notes",
+          "nodes": [
+            {
+              "id": "dust",
+              "label": "Dust Bowl Road",
+              "sublabel": "Lived witness",
+              "x": 220,
+              "y": 420,
+              "shape": "box",
+              "initialState": "active",
+              "revealBeatId": "ch11_s07_b1"
+            },
+            {
+              "id": "note",
+              "label": "Pocket Notebook",
+              "sublabel": "Documentary lines",
+              "x": 510,
+              "y": 300,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "ch11_s07_b2"
+            },
+            {
+              "id": "tune",
+              "label": "Borrowed Tune",
+              "sublabel": "Instant singability",
+              "x": 800,
+              "y": 420,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "ch11_s07_b3"
+            },
+            {
+              "id": "hall",
+              "label": "Campfire & Hall",
+              "sublabel": "Shared chorus",
+              "x": 1090,
+              "y": 300,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "ch11_s07_b4"
+            },
+            {
+              "id": "arch",
+              "label": "Folk Archive",
+              "sublabel": "Living history",
+              "x": 1380,
+              "y": 420,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "ch11_s07_b5"
+            }
+          ],
+          "edges": [
+            {
+              "id": "wg1",
+              "from": "dust",
+              "to": "note",
+              "label": "observe",
+              "animated": true,
+              "revealBeatId": "ch11_s07_b2",
+              "status": "active"
+            },
+            {
+              "id": "wg2",
+              "from": "note",
+              "to": "tune",
+              "label": "pair",
+              "animated": true,
+              "revealBeatId": "ch11_s07_b3",
+              "status": "active"
+            },
+            {
+              "id": "wg3",
+              "from": "tune",
+              "to": "hall",
+              "label": "sing out",
+              "animated": true,
+              "revealBeatId": "ch11_s07_b4",
+              "status": "normal"
+            },
+            {
+              "id": "wg4",
+              "from": "hall",
+              "to": "arch",
+              "label": "preserve",
+              "animated": true,
+              "revealBeatId": "ch11_s07_b5",
+              "status": "success"
+            }
+          ],
+          "beats": [
+            {
+              "id": "ch11_s07_b1",
+              "triggerPhrase": "came lived witness",
+              "atSec": 16.6,
+              "label": "Step 1 · Witness",
+              "sublabel": "Dust storms and migration seen firsthand",
+              "focusNodeId": "dust",
+              "status": "accent"
+            },
+            {
+              "id": "ch11_s07_b2",
+              "triggerPhrase": "crisp documentary lines",
+              "atSec": 27.6,
+              "label": "Step 2 · Road Notes",
+              "sublabel": "Concrete details over vague slogans",
+              "focusNodeId": "note",
+              "status": "accent"
+            },
+            {
+              "id": "ch11_s07_b3",
+              "triggerPhrase": "borrowed sturdy older",
+              "atSec": 38.2,
+              "label": "Step 3 · Shared Melody",
+              "sublabel": "Familiar hymns let crowds join fast",
+              "focusNodeId": "tune",
+              "status": "neutral"
+            },
+            {
+              "id": "ch11_s07_b4",
+              "triggerPhrase": "inside union halls",
+              "atSec": 50.7,
+              "label": "Step 4 · Living Chorus",
+              "sublabel": "Sung on freight cars and campfires",
+              "focusNodeId": "hall",
+              "status": "accent"
+            },
+            {
+              "id": "ch11_s07_b5",
+              "triggerPhrase": "mirror and compass",
+              "atSec": 66.4,
+              "label": "Step 5 · Folk Compass",
+              "sublabel": "Blueprints for the 1960s revival",
+              "focusNodeId": "arch",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch11_s08",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Behind Guthrie stood tireless collectors who refused to let vanishing voices drift into oblivion. Father and son Alan and John Lomax drove battered sedans down muddy southern lanes with heavy disc recorders bolted in the trunk, capturing prison work chants, Appalachian laments, and twelve-string giant Lead Belly inside rooms where commercial labels never looked. Decades later, in the late nineteen fifties, those archival field tapes ignited a remarkable torch inside dim Greenwich Village coffeehouses. Young students weary of glossy suburban pop crowded beneath low brick ceilings around candles and espresso cups, learning clawhammer banjo and fingerpicked blues from Pete Seeger, Odetta, and Joan Baez. Notice the quiet shift occurring inside those brick cellars. For the first time in the twentieth century, listening seriously to a song stopped being a passive escape from reality. It became an active conversation about conscience, memory, and what kind of world listeners wished to build when morning finally broke beyond the brick arches and rain-washed sidewalks of lower Manhattan.",
+      "durationInSeconds": 76.3,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "night_rooftop",
+          "locationTag": "Field Tapes to Greenwich Village · 1933 – 1961",
+          "headline": "Old field recordings lit a modern candle",
+          "accentWord": "candle",
+          "beats": [
+            {
+              "id": "ch11_s08_b1",
+              "triggerPhrase": "and John Lomax",
+              "atSec": 8.3,
+              "label": "The Lomax Archive",
+              "sublabel": "Heavy recorders hauled down backroads"
+            },
+            {
+              "id": "ch11_s08_b2",
+              "triggerPhrase": "twelve-string giant Lead",
+              "atSec": 19.8,
+              "label": "Lead Belly",
+              "sublabel": "Voices saved beyond commercial studios"
+            },
+            {
+              "id": "ch11_s08_b3",
+              "triggerPhrase": "Greenwich Village coffeehouses",
+              "atSec": 32.7,
+              "label": "Village Cellars",
+              "sublabel": "Odetta, Seeger, and Joan Baez"
+            },
+            {
+              "id": "ch11_s08_b4",
+              "triggerPhrase": "active conversation about",
+              "atSec": 62.7,
+              "label": "Songs of Conscience",
+              "sublabel": "Music stepped out of passive escape"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch11_s09",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "As lyrics grew bolder and more personal, watch how the physical blueprint of a song quietly stretched its limbs across three decades. An early Appalachian or Dust Bowl folk ballad ran in steady strophic waves — verse after verse after verse over the exact same melody, leaving room for a whole story to unfold gently without rushing toward a flashy refrain. By nineteen fifty, Nashville country tightened that weave into clean verse-chorus architecture, alternating narrative chapters with a soaring, unmistakable title hook designed to catch listeners beside a buzzing diner jukebox. Then arrived the nineteen sixties singer-songwriter boom, led by a restless Minnesotan named Bob Dylan. Suddenly, verses expanded into sprawling surreal paragraphs punctuated by defiant refrains, pushing past conventional radio clocks until a single song felt less like a tidy postcard and more like reading a vivid short story aloud at midnight, turning every verse into a glowing lamp illuminating corners older pop formulas had politely skipped.",
+      "durationInSeconds": 73.5,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "SongStructureTimeline",
+          "props": {
+            "title": "How Storytelling Stretched the Song Blueprint",
+            "rows": [
+              {
+                "era": "1930s · Strophic Folk Ballad",
+                "duration": "3:10",
+                "blocks": [
+                  {
+                    "label": "Verse 1",
+                    "weight": 20,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "Verse 2",
+                    "weight": 20,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "Verse 3",
+                    "weight": 20,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "Verse 4",
+                    "weight": 20,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "Verse 5",
+                    "weight": 20,
+                    "tone": "muted"
+                  }
+                ]
+              },
+              {
+                "era": "1950s · Country Verse–Chorus",
+                "duration": "2:50",
+                "blocks": [
+                  {
+                    "label": "Intro",
+                    "weight": 8,
+                    "tone": "muted"
+                  },
+                  {
+                    "label": "V1",
+                    "weight": 18,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "Chorus",
+                    "weight": 18,
+                    "tone": "accent"
+                  },
+                  {
+                    "label": "V2",
+                    "weight": 18,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "Steel",
+                    "weight": 14,
+                    "tone": "success"
+                  },
+                  {
+                    "label": "Chorus",
+                    "weight": 24,
+                    "tone": "accent"
+                  }
+                ]
+              },
+              {
+                "era": "1965 · Confessional Epic",
+                "duration": "6:13",
+                "blocks": [
+                  {
+                    "label": "Verse 1 (Story)",
+                    "weight": 18,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "Ch",
+                    "weight": 10,
+                    "tone": "accent"
+                  },
+                  {
+                    "label": "Verse 2",
+                    "weight": 16,
+                    "tone": "secondary"
+                  },
+                  {
+                    "label": "Ch",
+                    "weight": 10,
+                    "tone": "accent"
+                  },
+                  {
+                    "label": "Verse 3 & 4",
+                    "weight": 26,
+                    "tone": "danger"
+                  },
+                  {
+                    "label": "Chorus / Fade",
+                    "weight": 20,
+                    "tone": "accent"
+                  }
+                ]
+              }
+            ]
+          },
+          "beats": [
+            {
+              "id": "ch11_s09_b1",
+              "triggerPhrase": "steady strophic waves",
+              "atSec": 14.7,
+              "label": "1930s · Strophic Waves",
+              "sublabel": "One repeating tune carrying many verses"
+            },
+            {
+              "id": "ch11_s09_b2",
+              "triggerPhrase": "clean verse-chorus architecture",
+              "atSec": 32.3,
+              "label": "1950s · Verse–Chorus",
+              "sublabel": "Tight title hook tailored for jukeboxes"
+            },
+            {
+              "id": "ch11_s09_b3",
+              "triggerPhrase": "named Bob Dylan",
+              "atSec": 47.5,
+              "label": "1965 · Breaking the Clock",
+              "sublabel": "Long poetic verses reshaped pop form"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch11_s10",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "You can literally measure the exact night literary ambition shattered the old three-minute radio rule. For decades, programmers treated three minutes as sacred law — any song creeping past that border was politely trimmed or ignored. Hank Williams rarely needed even that long; his aching classic Cold, Cold Heart lands softly at roughly two minutes and fifty seconds, or one hundred seventy seconds total. Standard nineteen thirties folk ballads kept nearly the same polite length, around three full minutes. Then, in July of nineteen sixty-five, Bob Dylan released Like a Rolling Stone: six minutes and thirteen seconds — three hundred seventy-three relentless seconds — of organ swells, snare cracks, and jagged poetry. Radio directors protested at first, calling it too long to spin. Listeners jammed switchboards demanding to hear every second uncut. In a single summer, pop music learned it no longer had to fit politely inside a stopwatch, giving songwriters wide open silence and generous minutes whenever a story genuinely asked for room to breathe.",
+      "durationInSeconds": 77.2,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "comparison_bars",
+          "title": "Breaking the Three-Minute Radio Stopwatch",
+          "accentWord": "Stopwatch",
+          "subtitle": "Runtime comparison in seconds as confessional songwriting outgrew single limits",
+          "bars": [
+            {
+              "label": "Hank Williams · Cold, Cold Heart (1951)",
+              "value": 46,
+              "displayValue": "2:50 · 170 sec",
+              "tone": "secondary",
+              "beatId": "ch11_s10_b1"
+            },
+            {
+              "label": "Classic Folk / Radio Standard (1930s)",
+              "value": 48,
+              "displayValue": "3:00 · 180 sec",
+              "tone": "muted",
+              "beatId": "ch11_s10_b2"
+            },
+            {
+              "label": "Bob Dylan · Like a Rolling Stone (1965)",
+              "value": 100,
+              "displayValue": "6:13 · 373 sec",
+              "tone": "accent",
+              "beatId": "ch11_s10_b3"
+            }
+          ],
+          "beats": [
+            {
+              "id": "ch11_s10_b1",
+              "triggerPhrase": "two minutes and",
+              "atSec": 24.4,
+              "label": "1951 · Concise Ache",
+              "sublabel": "Complete heartbreak under three minutes"
+            },
+            {
+              "id": "ch11_s10_b2",
+              "triggerPhrase": "three full minutes",
+              "atSec": 35,
+              "label": "1930s · The Rule",
+              "sublabel": "78 RPM discs enforced strict brevity"
+            },
+            {
+              "id": "ch11_s10_b3",
+              "triggerPhrase": "six minutes and",
+              "atSec": 42.4,
+              "label": "1965 · Uncut Epic",
+              "sublabel": "More than double classic radio length"
+            },
+            {
+              "id": "ch11_s10_b4",
+              "triggerPhrase": "inside a stopwatch",
+              "atSec": 67.3,
+              "label": "Freedom Earned",
+              "sublabel": "Listeners demanded the whole story"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch11_s11",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "embers",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Behind the length lay an even deeper revolution: who actually owned the voice inside the lyric. For generations in Tin Pan Alley, professional writers crafted sleek romantic tunes designed for any handsome singer to wear like a rented tuxedo. Nobody asked whether the singer had truly stood on that snowy corner or felt that exact regret. Then Dylan arrived alongside peers like Leonard Cohen, Joni Mitchell, and Carole King, carrying notebooks soaked in unedited first-person interior life. Suddenly, the writer and the singer fused into one unmistakable witness. When Joni Mitchell painted fragile winter confessions over odd open guitar tunings, listeners felt less like customers buying a tune and more like friends invited gently into someone's quiet diary. From that evening onward, songwriting earned a permanent chair beside poetry and novels — proving popular melodies could carry private truth across entire lifetimes. A song no longer wore a borrowed suit tailored downtown; it stepped straight out of someone's quiet kitchen window with ink still drying on the sleeve.",
+      "durationInSeconds": 78.1,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "warm_desk",
+          "locationTag": "Notebook & Open Tuning · 1965 – 1971",
+          "headline": "Writer and singer fused into one witness",
+          "accentWord": "one witness",
+          "beats": [
+            {
+              "id": "ch11_s11_b1",
+              "triggerPhrase": "a rented tuxedo",
+              "atSec": 16.6,
+              "label": "Before · Hired Voice",
+              "sublabel": "Songs built to fit any performer"
+            },
+            {
+              "id": "ch11_s11_b2",
+              "triggerPhrase": "Leonard Cohen, Joni",
+              "atSec": 28.6,
+              "label": "First-Person Poets",
+              "sublabel": "Cohen, Mitchell, Dylan, Carole King"
+            },
+            {
+              "id": "ch11_s11_b3",
+              "triggerPhrase": "odd open guitar",
+              "atSec": 44.2,
+              "label": "Diary in Sound",
+              "sublabel": "Private harmony matching private lyrics"
+            },
+            {
+              "id": "ch11_s11_b4",
+              "triggerPhrase": "beside poetry and",
+              "atSec": 58.5,
+              "label": "Literature Found",
+              "sublabel": "Popular song earned lasting literary respect"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch11_s12",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "So let the acoustic strings fade gently back into the warm wood of the room, carrying everything country and folk left behind. They proved a song never requires marble columns or gilded arrangements to outlive its decade. A quiet line scribbled on a rain-damp napkin at midnight — anchored over three generous chords — can survive longer than skyscrapers and travel farther than kings. Today, whenever a solitary artist leans toward a phone microphone in a quiet bedroom to sing an awkward, unpolished truth, the bloodline runs straight back to Bristol, Montgomery, Oklahoma dust, and Greenwich Village candlelight. Yet while acoustic poets were deepening the lyric, a wilder cousin was already plugging steel wire into glowing glass amplifiers, turning up the volume knob, and handing control of the record charts to teenagers holding nickels beside chrome jukeboxes. Soon midnight diners would hum louder than folk cellars, yet the beating heart of honest plain speech never left the groove behind.",
+      "durationInSeconds": 74,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "Three Chords & The Truth",
+          "lines": [
+            {
+              "text": "One honest line",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "ch11_s12_b1"
+            },
+            {
+              "text": "written at midnight",
+              "size": "large",
+              "tone": "ink",
+              "beatId": "ch11_s12_b2"
+            },
+            {
+              "text": "outlives the quiet",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "ch11_s12_b3"
+            },
+            {
+              "text": "century that heard it.",
+              "accentWord": "heard it.",
+              "size": "hero",
+              "tone": "accent",
+              "beatId": "ch11_s12_b4"
+            }
+          ],
+          "footerNote": "Coming next · Chapter 12 · Rock and Roll, Jukeboxes & The 45 RPM Single",
+          "beats": [
+            {
+              "id": "ch11_s12_b1",
+              "triggerPhrase": "quiet line scribbled",
+              "atSec": 17.5,
+              "label": "Small Beginnings",
+              "sublabel": "Napkins, porches, and late-night rooms"
+            },
+            {
+              "id": "ch11_s12_b2",
+              "triggerPhrase": "anchored over three",
+              "atSec": 22.1,
+              "label": "Sturdy Roots",
+              "sublabel": "Bristol to Montgomery to Greenwich Village"
+            },
+            {
+              "id": "ch11_s12_b3",
+              "triggerPhrase": "glowing glass amplifiers",
+              "atSec": 53,
+              "label": "Electricity Arrives",
+              "sublabel": "The wooden guitar gets plugged in"
+            },
+            {
+              "id": "ch11_s12_b4",
+              "triggerPhrase": "beside chrome jukeboxes",
+              "atSec": 61.8,
+              "label": "Next · Rock and Roll",
+              "sublabel": "Teenagers and the seven-inch single"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

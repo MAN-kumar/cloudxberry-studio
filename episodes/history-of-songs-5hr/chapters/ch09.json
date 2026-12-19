@@ -1,0 +1,1291 @@
+{
+  "chapterIndex": 9,
+  "chapterTitle": "Spirituals, Blues & Jazz — The DNA of Modern Song",
+  "scenes": [
+    {
+      "id": "ch09_s01",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Picture the blue hour settling over a wooden porch in late summer, when the air finally stops shimmering and crickets begin tuning the night. Someone taps a slow heel against a pine floorboard, once, twice, finding the pulse that lives inside the silence before a melody ever arrives. Out of hard dusk and ordinary breathing, a single voice rises, unhurried and weathered, and another voice answers from the shadows across the yard. Almost every song you have ever loved — whether it drifted from a neon diner, a late-night radio, or a glowing pair of headphones — carries the quiet fingerprints of what grew in these hours. Spirituals, blues, and early jazz were not museum pieces locked behind glass. They were living shelter, built from memory, rhythm, grief, and wit. Tonight we stay low and listen closely to how human breath bent the shape of modern music forever, one patient measure at a time, until sorrow learned how to swing.",
+      "durationInSeconds": 74.4,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "Chapter 09 · Era Three · Foundations",
+          "headline": "Spirituals, Blues & Jazz",
+          "accentWord": "Blues",
+          "subline": "How call, ache, and swing became the living DNA of modern song",
+          "timestampTag": "c. 1860s – 1930s"
+        }
+      }
+    },
+    {
+      "id": "ch09_s02",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "To understand where modern songs learned to breathe, listen first to work songs echoing across open fields under wide southern skies. Long before printed sheet music reached those rows, enslaved Africans carried intricate rhythmic memories across the Atlantic, memories where rhythm was never a decorative backdrop but the very spine of speech and motion. A leader stepped forward and tossed a brief melodic line into the humid air, a phrase shaped like a question or a warning. A moment later, dozens of voices gathered it back together in unison or loose harmony, answering with steady weight as axes fell or oars pulled through dark water. In ring shouts after nightfall, feet shuffled counterclockwise against wooden floors while hands clapped layered cross-rhythms, turning an entire body into percussion. No conductor stood at a podium counting straight beats. The circle held its own clock, listening sideways to neighbors, letting time breathe inside a shared, unbroken pulse that warmed even the longest evening before dawn.",
+      "durationInSeconds": 75.4,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "night_rooftop",
+          "locationTag": "Open Fields & Dusk Meetings · 1800s",
+          "headline": "A circle holding its own clock",
+          "accentWord": "clock",
+          "beats": [
+            {
+              "id": "ch09_s02_b1",
+              "triggerPhrase": "across open fields",
+              "atSec": 6.5,
+              "label": "Work Songs",
+              "sublabel": "Voice synchronizing heavy labor"
+            },
+            {
+              "id": "ch09_s02_b2",
+              "triggerPhrase": "intricate rhythmic memories",
+              "atSec": 14.7,
+              "label": "Living Memory",
+              "sublabel": "Polyrhythm carried without notation"
+            },
+            {
+              "id": "ch09_s02_b3",
+              "triggerPhrase": "leader stepped forward",
+              "atSec": 25.3,
+              "label": "The Call",
+              "sublabel": "One voice poses a musical question"
+            },
+            {
+              "id": "ch09_s02_b4",
+              "triggerPhrase": "ring shouts after",
+              "atSec": 48.8,
+              "label": "The Ring Shout",
+              "sublabel": "Shuffling feet and layered handclaps"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch09_s03",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Follow that conversational spark as it travels from open fields into the quiet architecture of the spiritual. Every piece of the structure forms a chain of living trust. First sits the foundational polyrhythm, two or three interlocking patterns rubbing gently against one another so the groove feels buoyant rather than stiff. Next comes the leader call, a short flexible line that can stretch or shorten with the emotion of the evening. Immediately behind it blooms the collective response, reassuring the solo singer that no sorrow has to be carried alone. Inside the words themselves rested double meaning, coded solace speaking both of heaven above and of rivers, trains, and quiet roads leading north toward freedom. Notice how modern songwriting never abandoned this blueprint. Strip away the electric guitars and studio gloss of almost any twentieth-century anthem, and you still hear a lead vocalist tossing out a call while the crowd answers back in the chorus.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "Architecture of Call and Response",
+          "accentWord": "Response",
+          "nodes": [
+            {
+              "id": "poly",
+              "label": "Polyrhythm",
+              "sublabel": "Layered pulse",
+              "x": 220,
+              "y": 420,
+              "shape": "box",
+              "initialState": "active",
+              "revealBeatId": "ch09_s03_b1"
+            },
+            {
+              "id": "call",
+              "label": "Leader Call",
+              "sublabel": "Solo phrase",
+              "x": 510,
+              "y": 310,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "ch09_s03_b2"
+            },
+            {
+              "id": "resp",
+              "label": "Group Response",
+              "sublabel": "Shared answer",
+              "x": 800,
+              "y": 420,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "ch09_s03_b3"
+            },
+            {
+              "id": "code",
+              "label": "Double Meaning",
+              "sublabel": "Faith & freedom",
+              "x": 1090,
+              "y": 310,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "ch09_s03_b4"
+            },
+            {
+              "id": "hook",
+              "label": "Modern Chorus",
+              "sublabel": "Crowd singalong",
+              "x": 1380,
+              "y": 420,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "ch09_s03_b5"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "poly",
+              "to": "call",
+              "label": "pulse",
+              "animated": true,
+              "revealBeatId": "ch09_s03_b2",
+              "status": "active"
+            },
+            {
+              "id": "e2",
+              "from": "call",
+              "to": "resp",
+              "label": "answer",
+              "animated": true,
+              "revealBeatId": "ch09_s03_b3",
+              "status": "active"
+            },
+            {
+              "id": "e3",
+              "from": "resp",
+              "to": "code",
+              "label": "subtext",
+              "animated": true,
+              "revealBeatId": "ch09_s03_b4",
+              "status": "normal"
+            },
+            {
+              "id": "e4",
+              "from": "code",
+              "to": "hook",
+              "label": "lineage",
+              "animated": true,
+              "revealBeatId": "ch09_s03_b5",
+              "status": "success"
+            }
+          ],
+          "beats": [
+            {
+              "id": "ch09_s03_b1",
+              "triggerPhrase": "foundational polyrhythm, two",
+              "atSec": 14.3,
+              "label": "Step 1 · Polyrhythm",
+              "sublabel": "Interlocking grooves keep time buoyant",
+              "focusNodeId": "poly",
+              "status": "accent"
+            },
+            {
+              "id": "ch09_s03_b2",
+              "triggerPhrase": "the leader call",
+              "atSec": 24.4,
+              "label": "Step 2 · Leader Call",
+              "sublabel": "A flexible melodic opening",
+              "focusNodeId": "call",
+              "status": "accent"
+            },
+            {
+              "id": "ch09_s03_b3",
+              "triggerPhrase": "collective response, reassuring",
+              "atSec": 35,
+              "label": "Step 3 · Collective Answer",
+              "sublabel": "Community catches the phrase",
+              "focusNodeId": "resp",
+              "status": "accent"
+            },
+            {
+              "id": "ch09_s03_b4",
+              "triggerPhrase": "rested double meaning",
+              "atSec": 43.3,
+              "label": "Step 4 · Coded Lyric",
+              "sublabel": "Spiritual comfort and literal escape",
+              "focusNodeId": "code",
+              "status": "neutral"
+            },
+            {
+              "id": "ch09_s03_b5",
+              "triggerPhrase": "tossing out a",
+              "atSec": 65.9,
+              "label": "Step 5 · Modern Hook",
+              "sublabel": "The pop chorus descends from this loop",
+              "focusNodeId": "hook",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch09_s04",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "embers",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "When emancipation finally arrived in eighteen sixty-five, the spirituals stepped out of hidden clearings and onto concert stages, carried across America and Europe by ensembles like the Fisk Jubilee Singers. Audiences who had expected novelty went quiet in wooden pews, stunned by the austere beauty of voices blending grief with unbreakable poise. In their harmonies lived an astonishing emotional paradox that Western pop had rarely attempted before. Classical tradition often treated sadness as tragedy to be mourned in slow minor chords, cleanly separated from celebration. Spirituals refused that tidy border. A melody could sound bright enough to lift a ceiling while the text told of deep water and weary journeys, or ache low in the throat while assuring the room that morning would come. Once listeners heard sorrow and endurance braided inside the very same breath, simple cheerfulness felt thin. American song gained a deeper, truer gravity from that moment onward, one that would quietly steady generations of singers who needed honest beauty more than easy comfort.",
+      "durationInSeconds": 77.7,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "The Emotional Paradox",
+          "lines": [
+            {
+              "text": "Sorrow was not the opposite",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "ch09_s04_b1"
+            },
+            {
+              "text": "of endurance.",
+              "accentWord": "endurance.",
+              "size": "hero",
+              "tone": "accent",
+              "beatId": "ch09_s04_b2"
+            },
+            {
+              "text": "Both lived inside one breath,",
+              "size": "large",
+              "tone": "ink",
+              "beatId": "ch09_s04_b3"
+            },
+            {
+              "text": "turning grief into shelter.",
+              "accentWord": "shelter.",
+              "size": "medium",
+              "tone": "success",
+              "beatId": "ch09_s04_b4"
+            }
+          ],
+          "footerNote": "Fisk Jubilee Singers · first global tour, 1871",
+          "beats": [
+            {
+              "id": "ch09_s04_b1",
+              "triggerPhrase": "astonishing emotional paradox",
+              "atSec": 26.3,
+              "label": "A New Honesty",
+              "sublabel": "Refusing tidy emotional borders"
+            },
+            {
+              "id": "ch09_s04_b2",
+              "triggerPhrase": "refused that tidy",
+              "atSec": 39.6,
+              "label": "Braided Feeling",
+              "sublabel": "Bright cadence carrying heavy truth"
+            },
+            {
+              "id": "ch09_s04_b3",
+              "triggerPhrase": "sorrow and endurance",
+              "atSec": 58.5,
+              "label": "Shared Breath",
+              "sublabel": "Lament and resilience together"
+            },
+            {
+              "id": "ch09_s04_b4",
+              "triggerPhrase": "deeper, truer gravity",
+              "atSec": 66.4,
+              "label": "Lasting Shift",
+              "sublabel": "Modern song gained emotional weight"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch09_s05",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "As the nineteenth century turned toward the twentieth, solo voices broke away from the choir to tell private, unvarnished stories about money, trains, heartbreak, and stubborn pride. Out of that solitary honesty crystallized the most dependable architecture in popular music history: the twelve-bar blues. Listen to how balanced its three chords feel across a quiet cycle of twelve measures. The home chord, called the one chord, anchors six full bars, half the entire journey, giving the singer steady ground to plant a thought. The four chord rises softly for four bars, like stepping off the porch to look down the road and realizing something has changed. Finally, the five chord leans forward for just two bars, supplying bright harmonic tension before pulling the ear gently back home to start again. Six bars of shelter, four bars of drift, two bars of turnaround: twelve measures roomy enough for a hundred years of songs, simple enough to memorize in one evening and elastic enough to hold every lifetime.",
+      "durationInSeconds": 77.2,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "comparison_bars",
+          "title": "Harmonic Balance of the Twelve-Bar Blues",
+          "accentWord": "Twelve-Bar",
+          "subtitle": "How three basic chords share twelve measures to build gentle tension and release",
+          "bars": [
+            {
+              "label": "I Chord · Home Ground (Bars 1–4, 7–8)",
+              "value": 50,
+              "displayValue": "6 bars · 50%",
+              "tone": "accent",
+              "beatId": "ch09_s05_b1"
+            },
+            {
+              "label": "IV Chord · Rising Drift (Bars 5–6, 10)",
+              "value": 33,
+              "displayValue": "4 bars · 33%",
+              "tone": "secondary",
+              "beatId": "ch09_s05_b2"
+            },
+            {
+              "label": "V Chord · Turnaround Pull (Bars 9, 12)",
+              "value": 17,
+              "displayValue": "2 bars · 17%",
+              "tone": "success",
+              "beatId": "ch09_s05_b3"
+            }
+          ],
+          "beats": [
+            {
+              "id": "ch09_s05_b1",
+              "triggerPhrase": "one chord, anchors",
+              "atSec": 29.5,
+              "label": "The I Chord",
+              "sublabel": "Half the cycle rests on home ground"
+            },
+            {
+              "id": "ch09_s05_b2",
+              "triggerPhrase": "four chord rises",
+              "atSec": 38.7,
+              "label": "The IV Chord",
+              "sublabel": "Harmonic shift lifts the story"
+            },
+            {
+              "id": "ch09_s05_b3",
+              "triggerPhrase": "five chord leans",
+              "atSec": 49.8,
+              "label": "The V Chord",
+              "sublabel": "Brief tension pulling back to one"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch09_s06",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "embers",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "One damp evening in nineteen hundred and three, a classically trained bandleader named W. C. Handy sat waiting for a late train at Tutwiler station in the Mississippi Delta. Half asleep against a wooden bench, he woke to an unforgettable scrape of steel. Beside him sat a lean, ragged traveler pressing the flat back of a pocketknife along the neck of a weathered guitar as he sang about going where the southern cross the dog. The knife slid smoothly between pitches instead of jumping cleanly from fret to fret, making the metal strings sigh, groan, and plead almost like a human throat. Handy, who had spent years reading tidy ink dots on ruled staff paper, later wrote that it was the weirdest music he had ever heard — and also the most arresting. What astonished him was not virtuosity or volume. It was freedom from the rigid grid of the printed piano keyboard, an unhurried invitation for human sorrow to bend pitch like breath.",
+      "durationInSeconds": 76.3,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "warm_desk",
+          "locationTag": "Tutwiler Station, Mississippi · 1903",
+          "headline": "A pocketknife sliding between pitches",
+          "accentWord": "sliding",
+          "beats": [
+            {
+              "id": "ch09_s06_b1",
+              "triggerPhrase": "waiting for a",
+              "atSec": 7.8,
+              "label": "The Late Train",
+              "sublabel": "W. C. Handy meets Delta blues"
+            },
+            {
+              "id": "ch09_s06_b2",
+              "triggerPhrase": "flat back of",
+              "atSec": 24,
+              "label": "Slide Guitar",
+              "sublabel": "Steel turning frets into vocal glide"
+            },
+            {
+              "id": "ch09_s06_b3",
+              "triggerPhrase": "southern cross the",
+              "atSec": 32.7,
+              "label": "The Crossroads",
+              "sublabel": "Everyday rail junctions as myth"
+            },
+            {
+              "id": "ch09_s06_b4",
+              "triggerPhrase": "rigid grid of",
+              "atSec": 67.3,
+              "label": "Beyond the Keys",
+              "sublabel": "Pitch bends escape Western equal steps"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch09_s07",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "That sliding space between keys explains the magic of the blue note, one of the most expressive inventions in all of human music. On a standard piano, the third, fifth, and seventh notes of a major scale sit locked at fixed distances, either cheerfully bright or somberly dark. A blues singer ignores that neat boundary and bends straight into the crack between them. Imagine singing a slightly flattened third against a bright major chord underneath. Your ear hears gentle friction, a bittersweet rub where neither happiness nor despair wins completely. Slide that note upward a whisper toward the major third and suddenly tension blooms into raw human confession. That microtonal smudge is impossible to capture faithfully in conventional ink notation, which is why blues had to be passed ear to ear through living records and late-night rooms. Whenever a modern pop singer curls a single vowel into a sigh, this exact bend is whispering underneath.",
+      "durationInSeconds": 72.1,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "How a Blue Note Lives Between the Keys",
+          "accentWord": "Between",
+          "nodes": [
+            {
+              "id": "major",
+              "label": "Major Chord",
+              "sublabel": "Fixed bright third",
+              "x": 220,
+              "y": 420,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "ch09_s07_b1"
+            },
+            {
+              "id": "bend",
+              "label": "Flattened Bend",
+              "sublabel": "Into the crack",
+              "x": 510,
+              "y": 300,
+              "shape": "pill",
+              "initialState": "active",
+              "revealBeatId": "ch09_s07_b2"
+            },
+            {
+              "id": "rub",
+              "label": "Bittersweet Rub",
+              "sublabel": "Major meets minor",
+              "x": 800,
+              "y": 420,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "ch09_s07_b3"
+            },
+            {
+              "id": "sigh",
+              "label": "Vocal Curl",
+              "sublabel": "Microtonal glide",
+              "x": 1090,
+              "y": 300,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "ch09_s07_b4"
+            },
+            {
+              "id": "res",
+              "label": "Release",
+              "sublabel": "Back to root",
+              "x": 1380,
+              "y": 420,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "ch09_s07_b5"
+            }
+          ],
+          "edges": [
+            {
+              "id": "bn1",
+              "from": "major",
+              "to": "bend",
+              "label": "lower",
+              "animated": true,
+              "revealBeatId": "ch09_s07_b2",
+              "status": "active"
+            },
+            {
+              "id": "bn2",
+              "from": "bend",
+              "to": "rub",
+              "label": "friction",
+              "animated": true,
+              "revealBeatId": "ch09_s07_b3",
+              "status": "danger"
+            },
+            {
+              "id": "bn3",
+              "from": "rub",
+              "to": "sigh",
+              "label": "scoop up",
+              "animated": true,
+              "revealBeatId": "ch09_s07_b4",
+              "status": "active"
+            },
+            {
+              "id": "bn4",
+              "from": "sigh",
+              "to": "res",
+              "label": "resolve",
+              "animated": true,
+              "revealBeatId": "ch09_s07_b5",
+              "status": "success"
+            }
+          ],
+          "beats": [
+            {
+              "id": "ch09_s07_b1",
+              "triggerPhrase": "standard piano, the",
+              "atSec": 11.5,
+              "label": "Fixed Keys",
+              "sublabel": "Western scales lock pitch in place",
+              "focusNodeId": "major",
+              "status": "neutral"
+            },
+            {
+              "id": "ch09_s07_b2",
+              "triggerPhrase": "slightly flattened third",
+              "atSec": 30.4,
+              "label": "The Blue Bend",
+              "sublabel": "Voice drops between major and minor",
+              "focusNodeId": "bend",
+              "status": "accent"
+            },
+            {
+              "id": "ch09_s07_b3",
+              "triggerPhrase": "gentle friction, a",
+              "atSec": 35.9,
+              "label": "Bittersweet Tension",
+              "sublabel": "Neither purely glad nor purely sad",
+              "focusNodeId": "rub",
+              "status": "danger"
+            },
+            {
+              "id": "ch09_s07_b4",
+              "triggerPhrase": "Slide that note",
+              "atSec": 41.5,
+              "label": "Upward Glide",
+              "sublabel": "A vocal scoop lifts the chord",
+              "focusNodeId": "sigh",
+              "status": "accent"
+            },
+            {
+              "id": "ch09_s07_b5",
+              "triggerPhrase": "whispering underneath.",
+              "atSec": 70.5,
+              "label": "Living Legacy",
+              "sublabel": "Heard in soul, rock, and modern pop",
+              "focusNodeId": "res",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch09_s08",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Step back for a quiet moment and watch how these roots begin branching like a great nocturnal tree across the twentieth century. At the base sit work songs and West African polyrhythms, carrying beat and dialogue together. Soon two mighty limbs split open: spirituals echoing inside wooden churches, and solo Delta blues rising beside dusty railroad ties. Along the parlor side, syncopated piano ragtime enters the picture, borrowing cheerful brass march forms while displacing accents onto surprising off-beats. By the nineteen tens and twenties, those branches intertwine in bustling port cities to spark New Orleans jazz, where brass horns speak in the bending slang of blues singers. From jazz blooms the swaying pulse of big band swing, while deeper blues branches grow sideways into electric rhythm and blues, soul, and rock and roll. Almost nothing in modern playlists appeared out of thin air. Every shimmering new style is simply a fresh branch drinking from the same buried roots.",
+      "durationInSeconds": 73.5,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "GenreFamilyTreeCanvas",
+          "props": {
+            "title": "From Work Songs to Blues, Jazz & Modern Pop",
+            "nodes": [
+              {
+                "id": "work",
+                "label": "Work Songs & Pulse",
+                "era": "1700s",
+                "x": 150,
+                "y": 235,
+                "stage": 0
+              },
+              {
+                "id": "spirit",
+                "label": "Spirituals",
+                "era": "1850s",
+                "x": 400,
+                "y": 140,
+                "stage": 1
+              },
+              {
+                "id": "blues",
+                "label": "Delta Blues",
+                "era": "1890s",
+                "x": 400,
+                "y": 330,
+                "stage": 1
+              },
+              {
+                "id": "rag",
+                "label": "Ragtime Piano",
+                "era": "1899",
+                "x": 650,
+                "y": 100,
+                "stage": 2
+              },
+              {
+                "id": "jazz",
+                "label": "New Orleans Jazz",
+                "era": "1917",
+                "x": 650,
+                "y": 240,
+                "stage": 2
+              },
+              {
+                "id": "urban",
+                "label": "Classic Blues",
+                "era": "1920s",
+                "x": 650,
+                "y": 375,
+                "stage": 2
+              },
+              {
+                "id": "swing",
+                "label": "Big Band Swing",
+                "era": "1930s",
+                "x": 910,
+                "y": 165,
+                "stage": 3
+              },
+              {
+                "id": "rnb",
+                "label": "Rhythm & Blues",
+                "era": "1940s",
+                "x": 910,
+                "y": 325,
+                "stage": 3
+              },
+              {
+                "id": "modern",
+                "label": "Rock · Soul · Pop",
+                "era": "1950s+",
+                "x": 1120,
+                "y": 240,
+                "stage": 4
+              }
+            ],
+            "edges": [
+              {
+                "from": "work",
+                "to": "spirit",
+                "stage": 1
+              },
+              {
+                "from": "work",
+                "to": "blues",
+                "stage": 1
+              },
+              {
+                "from": "spirit",
+                "to": "rag",
+                "stage": 2
+              },
+              {
+                "from": "spirit",
+                "to": "jazz",
+                "stage": 2
+              },
+              {
+                "from": "blues",
+                "to": "jazz",
+                "stage": 2
+              },
+              {
+                "from": "blues",
+                "to": "urban",
+                "stage": 2
+              },
+              {
+                "from": "rag",
+                "to": "jazz",
+                "stage": 2
+              },
+              {
+                "from": "jazz",
+                "to": "swing",
+                "stage": 3
+              },
+              {
+                "from": "urban",
+                "to": "rnb",
+                "stage": 3
+              },
+              {
+                "from": "swing",
+                "to": "modern",
+                "stage": 4
+              },
+              {
+                "from": "rnb",
+                "to": "modern",
+                "stage": 4
+              }
+            ]
+          },
+          "beats": [
+            {
+              "id": "ch09_s08_b1",
+              "triggerPhrase": "base sit work",
+              "atSec": 11.1,
+              "label": "Stage 1 · Deep Roots",
+              "sublabel": "Polyrhythm and call-and-response"
+            },
+            {
+              "id": "ch09_s08_b2",
+              "triggerPhrase": "mighty limbs split",
+              "atSec": 18,
+              "label": "Stage 2 · Spirituals & Blues",
+              "sublabel": "Church choirs and solo guitarists"
+            },
+            {
+              "id": "ch09_s08_b3",
+              "triggerPhrase": "spark New Orleans",
+              "atSec": 42.4,
+              "label": "Stage 3 · Ragtime & Jazz",
+              "sublabel": "Syncopated horns meet blue notes"
+            },
+            {
+              "id": "ch09_s08_b4",
+              "triggerPhrase": "big band swing",
+              "atSec": 52.5,
+              "label": "Stage 4 · Swing & R&B",
+              "sublabel": "Dance halls and urban electricity"
+            },
+            {
+              "id": "ch09_s08_b5",
+              "triggerPhrase": "same buried roots",
+              "atSec": 71.4,
+              "label": "Stage 5 · Modern Tree",
+              "sublabel": "Every genre drinks from shared roots"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch09_s09",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "rain",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "No city could have invented jazz alone except New Orleans, a warm river port where rain glistened on iron balconies and languages spilled through open shutters. In Congo Square, drumming and dancing traditions had endured openly alongside Catholic hymns and Spanish guitar rhythms. Down the avenue stood Creole parlors where musicians mastered French opera arias and crisp sight-reading, while uptown brass bands learned to bend hymns into joyous street parades. After a funeral, the band walked solemnly toward the cemetery playing slow dirges filled with tender restraint. On the walk back, snare drums cracked open and trombones laughed, turning mourning directly into exuberant dancing beneath umbrellas. When those worlds brushed shoulders inside cramped dance halls and riverboat decks, something astonishing occurred. Precision met looseness. Classical harmony met blues phrasing. And for the first time, instruments stopped reciting someone else's finished script and began holding a real-time conversation right in the middle of the street, laughing, answering, and inventing memory together.",
+      "durationInSeconds": 74.4,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "rain_window",
+          "locationTag": "New Orleans, Louisiana · c. 1900 – 1920",
+          "headline": "Every street corner holding a conversation",
+          "accentWord": "conversation",
+          "beats": [
+            {
+              "id": "ch09_s09_b1",
+              "triggerPhrase": "warm river port",
+              "atSec": 5.1,
+              "label": "Sonic Crossroads",
+              "sublabel": "African, French, Spanish, and Creole streams"
+            },
+            {
+              "id": "ch09_s09_b2",
+              "triggerPhrase": "Creole parlors where",
+              "atSec": 21.7,
+              "label": "Two Traditions",
+              "sublabel": "Formal sight-reading meets street blues"
+            },
+            {
+              "id": "ch09_s09_b3",
+              "triggerPhrase": "walked solemnly toward",
+              "atSec": 34.6,
+              "label": "The Second Line",
+              "sublabel": "From slow dirge to joyous return"
+            },
+            {
+              "id": "ch09_s09_b4",
+              "triggerPhrase": "real-time conversation",
+              "atSec": 66.8,
+              "label": "Collective Improv",
+              "sublabel": "Instruments talking instead of reciting"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch09_s10",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Alongside that jazz pulse sits one of the simplest, cleverest poetic blueprints ever invented: the classic A-A-B lyric structure of the twelve-bar blues. Watch how gently the math mirrors the way people actually think when troubled late at night. In the first four bars, you state your plain complaint once: a thought spoken aloud to the quiet room. In the middle four bars, you repeat that exact same line, buying yourself precious seconds to let the feeling sink in while your mind quietly composes a response. Then, in the final four bars, you deliver the twist, the punchline, or the stubborn resolution that closes the circle. Statement, repetition, answer: four plus four plus four equals twelve. Because the middle line repeats, a singer standing before an expectant crowd can invent truthful poetry on the spot without losing the thread. Form was never a cage here. It was a hammock strung softly between beats, cradling memory and improvisation until dawn slowly arrived outside the window.",
+      "durationInSeconds": 76.3,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "worked_math",
+          "title": "The A-A-B Lyric Blueprint of the Blues",
+          "accentWord": "A-A-B",
+          "subtitle": "How repeating one line buys emotional breath and room for spontaneous poetry",
+          "mathSteps": [
+            {
+              "expression": "Bars 1–4 · Line A (Statement)",
+              "result": "4 bars",
+              "note": "Introduce the conflict, image, or midnight confession",
+              "beatId": "ch09_s10_b1"
+            },
+            {
+              "expression": "Bars 5–8 · Line A (Repeat)",
+              "result": "4 bars",
+              "note": "Deepen the ache and buy thinking time over the IV chord",
+              "beatId": "ch09_s10_b2"
+            },
+            {
+              "expression": "Bars 9–12 · Line B (Answer)",
+              "result": "4 bars",
+              "note": "Deliver the rhyming twist, humor, or resolve back home",
+              "beatId": "ch09_s10_b3"
+            },
+            {
+              "expression": "4 + 4 + 4",
+              "result": "12 bars",
+              "note": "One complete emotional cycle ready to turn around",
+              "beatId": "ch09_s10_b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "ch09_s10_b1",
+              "triggerPhrase": "first four bars",
+              "atSec": 18.9,
+              "label": "Line A · State",
+              "sublabel": "Speak the problem clearly"
+            },
+            {
+              "id": "ch09_s10_b2",
+              "triggerPhrase": "middle four bars",
+              "atSec": 27.6,
+              "label": "Line A · Repeat",
+              "sublabel": "Room to breathe and compose"
+            },
+            {
+              "id": "ch09_s10_b3",
+              "triggerPhrase": "final four bars",
+              "atSec": 41,
+              "label": "Line B · Answer",
+              "sublabel": "The closing twist or truth"
+            },
+            {
+              "id": "ch09_s10_b4",
+              "triggerPhrase": "equals twelve.",
+              "atSec": 52.5,
+              "label": "Complete Cycle",
+              "sublabel": "A hammock strung between beats"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch09_s11",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "embers",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "To a listener raised on strictly written scores, early jazz improvisation looked like wild magic, yet underneath the sparkle lived disciplined, cooperative craft. First, every player agreed on a shared chord map, the quiet architecture beneath the melody that told the room where home waited. Over that map sat a swaying swing pulse, stretching each pair of even eighth notes into a gentle limping lilt, like footsteps leaning forward into a breeze. Around that tide moved the collective frontline: trumpet stating the core theme, clarinet fluttering agile lace above, and trombone answering low underneath. Soon a soloist stepped into the clearing, led by trailblazers like young Louis Armstrong, whose phrasing turned simple tunes into radiant spontaneous speeches. Notice the crucial return at the end: the solo never drifts off into chaos. It folds gracefully back into the shared ensemble chorus, proving that individual freedom sounds richest when grounded inside generous listening and the steady heartbeat of everyone standing beside you.",
+      "durationInSeconds": 74.4,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "Inside Early Jazz Improvisation",
+          "accentWord": "Improvisation",
+          "nodes": [
+            {
+              "id": "map",
+              "label": "Chord Map",
+              "sublabel": "Shared harmony",
+              "x": 220,
+              "y": 420,
+              "shape": "box",
+              "initialState": "active",
+              "revealBeatId": "ch09_s11_b1"
+            },
+            {
+              "id": "swing",
+              "label": "Swing Pulse",
+              "sublabel": "Long-short lilt",
+              "x": 510,
+              "y": 300,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "ch09_s11_b2"
+            },
+            {
+              "id": "front",
+              "label": "Frontline Horns",
+              "sublabel": "Trumpet · Clarinet",
+              "x": 800,
+              "y": 420,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "ch09_s11_b3"
+            },
+            {
+              "id": "solo",
+              "label": "Solo Voice",
+              "sublabel": "Spontaneous speech",
+              "x": 1090,
+              "y": 300,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "ch09_s11_b4"
+            },
+            {
+              "id": "home",
+              "label": "Ensemble Return",
+              "sublabel": "Back to chorus",
+              "x": 1380,
+              "y": 420,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "ch09_s11_b5"
+            }
+          ],
+          "edges": [
+            {
+              "id": "jz1",
+              "from": "map",
+              "to": "swing",
+              "label": "feel",
+              "animated": true,
+              "revealBeatId": "ch09_s11_b2",
+              "status": "active"
+            },
+            {
+              "id": "jz2",
+              "from": "swing",
+              "to": "front",
+              "label": "weave",
+              "animated": true,
+              "revealBeatId": "ch09_s11_b3",
+              "status": "active"
+            },
+            {
+              "id": "jz3",
+              "from": "front",
+              "to": "solo",
+              "label": "spotlight",
+              "animated": true,
+              "revealBeatId": "ch09_s11_b4",
+              "status": "active"
+            },
+            {
+              "id": "jz4",
+              "from": "solo",
+              "to": "home",
+              "label": "rejoin",
+              "animated": true,
+              "revealBeatId": "ch09_s11_b5",
+              "status": "success"
+            }
+          ],
+          "beats": [
+            {
+              "id": "ch09_s11_b1",
+              "triggerPhrase": "shared chord map",
+              "atSec": 13.4,
+              "label": "Foundation · Map",
+              "sublabel": "Harmony tells everyone where home sits",
+              "focusNodeId": "map",
+              "status": "accent"
+            },
+            {
+              "id": "ch09_s11_b2",
+              "triggerPhrase": "swaying swing pulse",
+              "atSec": 23,
+              "label": "Feel · Swing Lilt",
+              "sublabel": "Uneven eighth notes leaning forward",
+              "focusNodeId": "swing",
+              "status": "accent"
+            },
+            {
+              "id": "ch09_s11_b3",
+              "triggerPhrase": "collective frontline",
+              "atSec": 35.5,
+              "label": "Weave · Frontline",
+              "sublabel": "Three horns talking at once",
+              "focusNodeId": "front",
+              "status": "neutral"
+            },
+            {
+              "id": "ch09_s11_b4",
+              "triggerPhrase": "young Louis Armstrong",
+              "atSec": 48.4,
+              "label": "Flight · The Solo",
+              "sublabel": "Melody reborn in real time",
+              "focusNodeId": "solo",
+              "status": "accent"
+            },
+            {
+              "id": "ch09_s11_b5",
+              "triggerPhrase": "shared ensemble chorus",
+              "atSec": 63.1,
+              "label": "Return · Together",
+              "sublabel": "Individual voice anchored in listening",
+              "focusNodeId": "home",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch09_s12",
+      "mode": "sleep_lecture",
+      "moodOverride": {
+        "canvas": "#090B11",
+        "surface": "#121722",
+        "surfaceBorder": "#232D42",
+        "ink": "#E4E7EE",
+        "muted": "#8E99AD",
+        "accent": "#D98E62",
+        "secondary": "#8CA6D9",
+        "danger": "#E58E8E",
+        "success": "#8AC4A4",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "By the late nineteen twenties, those riverboat horns and blues singers — voices like Bessie Smith, Ma Rainey, and Louis Armstrong — had quietly rewired the world's ear. They taught songwriters everywhere that perfect pitch means less than honest phrasing, and that the slight hesitation before a word lands can break a heart faster than a hundred violins. Before spirituals, blues, and jazz, songs lived mostly as polite paper objects copied cleanly for parlors and grand halls. Afterward, a song became a living body: bent, swung, answered, improvised, and unmistakably human. Even now, if you close your eyes and hum almost any chorus from the last century, you are borrowing from that porch after dusk. You hear the call waiting for its answer, the bent note leaning into the dark, and the steady foot tapping softly on pine wood. Next, a tiny metal ribbon is about to catch that intimate human breath and carry it clear across a sleeping continent.",
+      "durationInSeconds": 74.4,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "The Living Inheritance",
+          "lines": [
+            {
+              "text": "Before blues and jazz,",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "ch09_s12_b1"
+            },
+            {
+              "text": "a song lived on paper.",
+              "size": "large",
+              "tone": "ink",
+              "beatId": "ch09_s12_b2"
+            },
+            {
+              "text": "Afterward, it became",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "ch09_s12_b3"
+            },
+            {
+              "text": "a living human breath.",
+              "accentWord": "breath.",
+              "size": "hero",
+              "tone": "accent",
+              "beatId": "ch09_s12_b4"
+            }
+          ],
+          "footerNote": "Coming next · Chapter 10 · Microphones, Radio & The Intimate Voice",
+          "beats": [
+            {
+              "id": "ch09_s12_b1",
+              "triggerPhrase": "rewired the world's",
+              "atSec": 11.1,
+              "label": "A Permanent Shift",
+              "sublabel": "Honest phrasing over polite perfection"
+            },
+            {
+              "id": "ch09_s12_b2",
+              "triggerPhrase": "polite paper objects",
+              "atSec": 30.9,
+              "label": "From Page to Air",
+              "sublabel": "No longer confined to ruled sheets"
+            },
+            {
+              "id": "ch09_s12_b3",
+              "triggerPhrase": "became a living",
+              "atSec": 36.9,
+              "label": "A Living Body",
+              "sublabel": "Bent, swung, answered, improvised"
+            },
+            {
+              "id": "ch09_s12_b4",
+              "triggerPhrase": "tiny metal ribbon",
+              "atSec": 65,
+              "label": "Next · The Microphone",
+              "sublabel": "Preparing to amplify a whisper"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

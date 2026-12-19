@@ -1,0 +1,962 @@
+{
+  "chapterIndex": 5,
+  "chapterTitle": "Polyphony, Printing Press & The First Hit Songs",
+  "scenes": [
+    {
+      "id": "ch05_s01",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Picture Venice just before sunrise in the spring of fifteen oh one. Fog drifts softly off the dark canals, brushing against tall shuttered windows where the city is still half asleep. Inside one narrow workshop, a lantern glows over wooden tables smelling faintly of damp rag paper, warm linseed oil, and soot. Ottaviano Petrucci, a patient printer from the hill town of Fossombrone, lifts a single wet sheet from his heavy oak press and tilts it toward the yellow flame. On that page sit neat black lines, little diamond shaped notes, and lines of song laid down cleanly by metal type instead of a monk's tired quill. Until this quiet morning, almost every written song in Europe belonged to a single hand copied book locked behind monastery doors or palace walls. Within a few decades, songs would leave those guarded rooms forever, folding into coat pockets, crossing muddy trade roads, and beginning their long strange life as something ordinary strangers could buy and carry home.",
+      "durationInSeconds": 76.7,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "CHAPTER 05 · 1501 – 1607",
+          "headline": "Polyphony, Printing Press & The First Hit Songs",
+          "accentWord": "First Hit Songs",
+          "subline": "How Venetian ink lifted music off monastery vellum and placed it into ordinary hands",
+          "timestampTag": "VENICE · 1501"
+        }
+      }
+    },
+    {
+      "id": "ch05_s02",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "To understand what Petrucci changed, rest your eyes for a moment on how fragile a song used to be before his press groaned to life. A cathedral choirmaster might spend an entire winter composing a glowing piece of polyphony, weaving four or five independent human voices together like colored silk threads on a wooden loom. Composers like Josquin des Prez were treated almost like architects of air, balancing soaring soprano arches against sturdy bass pillars so every line felt alive on its own. Yet once that music dried onto stretched calfskin, it remained terribly scarce. A single choirbook took months of squinting candlelight to copy by hand, scraping away stray ink blots with a tiny curved knife. If a chapel burned, or a noble patron grew bored and packed away his library, whole melodies vanished quietly into dust. The Renaissance world already knew how to build astonishing sound; what it still lacked was a reliable bridge to multiply that sound without losing every detail.",
+      "durationInSeconds": 76.3,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "warm_desk",
+          "locationTag": "SCRIPTORIUM & CHAPEL · LATE 1400S",
+          "headline": "Songs Woven Like Silk, Trapped on Vellum",
+          "accentWord": "Silk",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "colored silk threads",
+              "atSec": 22.1,
+              "label": "Renaissance Polyphony",
+              "sublabel": "Four or five independent vocal lines interwoven with equal weight",
+              "status": "accent"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "architects of air",
+              "atSec": 29.5,
+              "label": "Josquin des Prez",
+              "sublabel": "Balanced arches of soprano, alto, tenor, and bass",
+              "status": "neutral"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "months of squinting",
+              "atSec": 45.6,
+              "label": "The Scarcity Bottleneck",
+              "sublabel": "Every single choirbook copied painfully by hand on calfskin",
+              "status": "danger"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "reliable bridge",
+              "atSec": 71,
+              "label": "Waiting for Print",
+              "sublabel": "Brilliant music existed, but distribution barely moved",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch05_s03",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Follow the quiet journey of a single Renaissance melody once the printing press turned music into paper. It begins at a wooden writing desk with a composer who hums a phrase under his breath, testing how the tenor answers the soprano before marking black ink on ruled paper. Next, that loose manuscript travels by mule cart or river barge straight to a Venetian printer, who locks tiny cast metal notes into iron frames and presses hundreds of matching sheets before sunset. From the workshop, stacks of unbound songbooks are tied inside waxed canvas bundles and handed to traveling booksellers moving north through mountain passes toward Antwerp, Paris, and London. Weeks later, those very pages lie flat across a tavern bench or beside candle dishes in a merchant's warm salon. Strangers who will never meet the composer suddenly breathe together on the same beat, forming Europe's earliest invisible listening public through folded paper and quiet ink alone, far from any cathedral stone wall.",
+      "durationInSeconds": 75.4,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "The First Printed Song Supply Chain",
+          "accentWord": "Supply Chain",
+          "nodes": [
+            {
+              "id": "composer",
+              "label": "Composer Desk",
+              "sublabel": "Original polyphonic score",
+              "x": 260,
+              "y": 400,
+              "shape": "box",
+              "initialState": "active",
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "printer",
+              "label": "Venetian Printer",
+              "sublabel": "Metal type & rag paper",
+              "x": 620,
+              "y": 400,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "merchant",
+              "label": "Bookseller",
+              "sublabel": "Waxed bundles on trade roads",
+              "x": 980,
+              "y": 400,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "salon",
+              "label": "Salon & Tavern",
+              "sublabel": "Strangers singing in sync",
+              "x": 1330,
+              "y": 400,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b4",
+              "fixBeatId": "b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "composer",
+              "to": "printer",
+              "label": "manuscript",
+              "animated": true,
+              "revealBeatId": "b2",
+              "status": "active"
+            },
+            {
+              "id": "e2",
+              "from": "printer",
+              "to": "merchant",
+              "label": "hundreds of copies",
+              "animated": true,
+              "revealBeatId": "b3",
+              "status": "active"
+            },
+            {
+              "id": "e3",
+              "from": "merchant",
+              "to": "salon",
+              "label": "trade routes",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "success"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "wooden writing desk",
+              "atSec": 9.7,
+              "label": "Origin: Single Manuscript",
+              "focusNodeId": "composer",
+              "status": "accent"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "Venetian printer",
+              "atSec": 28.6,
+              "label": "Duplication at Scale",
+              "focusNodeId": "printer",
+              "status": "accent"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "traveling booksellers",
+              "atSec": 44.7,
+              "label": "Crossing Europe",
+              "focusNodeId": "merchant",
+              "status": "neutral"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "warm salon",
+              "atSec": 58.5,
+              "label": "Shared Listening Public",
+              "focusNodeId": "salon",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch05_s04",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "none",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Comparing the reach of music before and after print feels almost like watching a candle turn into a lighthouse. A single illuminated choirbook drafted on vellum might reach perhaps one cathedral choir, costing as much as a small townhouse and consuming the labor of months. When Petrucci published his collection called Odhecaton in fifteen oh one, a print run jumped into the hundreds of copies, crisp and gorgeous, yet still priced mainly for wealthy nobles and thriving guild halls. Only two decades later, printers like Pierre Attaingnant in Paris discovered a single impression method that dropped the price sharply again, placing matching partbooks in middle class dining rooms. And out in the noisy cobblestone squares, rough woodcut broadside ballads cost scarcely a copper penny, allowing dockworkers, bakers, and apprentices to buy a fresh street song for the price of a small loaf of bread. Music had quietly stepped down from the marble pedestal and joined daily street life, turning listeners into active buyers.",
+      "durationInSeconds": 75.8,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "comparison_bars",
+          "title": "Relative Reach of a Single Song Edition",
+          "accentWord": "Reach",
+          "subtitle": "From one guarded cathedral manuscript to cheap penny broadsides in city squares",
+          "bars": [
+            {
+              "label": "Hand-Copied Vellum Choirbook (1400s)",
+              "value": 6,
+              "displayValue": "1 copy · elite",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "label": "Petrucci Triple-Impression Book (1501)",
+              "value": 34,
+              "displayValue": "Hundreds · nobles",
+              "tone": "secondary",
+              "beatId": "b2"
+            },
+            {
+              "label": "Attaingnant Single-Impression Partbook (1528)",
+              "value": 62,
+              "displayValue": "1,000+ · merchants",
+              "tone": "accent",
+              "beatId": "b3"
+            },
+            {
+              "label": "Woodcut Broadside Ballad Sheet (late 1500s)",
+              "value": 98,
+              "displayValue": "Tens of thousands · street",
+              "tone": "success",
+              "beatId": "b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "illuminated choirbook",
+              "atSec": 9.7,
+              "label": "Manuscript Era",
+              "sublabel": "Months of labor for one single copy"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "fifteen oh one",
+              "atSec": 24.4,
+              "label": "Petrucci Breakthrough",
+              "sublabel": "Sharp metal type multiplied editions into the hundreds"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "Pierre Attaingnant",
+              "atSec": 39.2,
+              "label": "Faster Presswork",
+              "sublabel": "One pass replaced three, cutting price for bourgeois homes"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "copper penny",
+              "atSec": 56.2,
+              "label": "Street Affordability",
+              "sublabel": "A fresh song now cost roughly one loaf of bread"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch05_s05",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Pause to imagine the sheer stubborn patience inside Petrucci's early method. Gutenberg had only needed lines of straight letters marching across a page, like soldiers standing shoulder to shoulder. Music refused to obey straight rows. Notes had to hover precisely over five thin horizontal lines, while lyrics sat calmly beneath them, aligned with every syllable. So Petrucci ran every precious sheet of paper through his oak press three separate times. On the first pass, only the empty five line staves kissed the ink. On the second pass, carefully spaced note heads landed right on or between those faint dry lines. On the third and final pass, the song titles, initials, and poetry settled cleanly below. If the damp paper slipped by even the thickness of a horsehair, every pitch looked hopelessly wrong and the sheet was spoiled. The perfection of those Venetian pages still looks quietly miraculous five centuries later, glowing cleanly beneath dim museum glass as quiet proof of Venetian craft.",
+      "durationInSeconds": 75.4,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "TRIPLE-IMPRESSION PRINTING · 1501",
+          "lines": [
+            {
+              "text": "Pass one printed five quiet lines.",
+              "accentWord": "five quiet lines",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "text": "Pass two placed every floating note.",
+              "accentWord": "floating note",
+              "size": "large",
+              "tone": "ink",
+              "beatId": "b2"
+            },
+            {
+              "text": "Pass three breathed words beneath the sound.",
+              "accentWord": "words",
+              "size": "hero",
+              "tone": "accent",
+              "beatId": "b3"
+            }
+          ],
+          "footerNote": "A slip smaller than a horsehair spoiled the entire page.",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "first pass",
+              "atSec": 33.2,
+              "label": "Pass 1: The Staff"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "second pass",
+              "atSec": 39.2,
+              "label": "Pass 2: The Notes"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "final pass",
+              "atSec": 47.9,
+              "label": "Pass 3: The Lyrics"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch05_s06",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "rain",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Once printed partbooks arrived inside private homes, a cozy new ritual bloomed across Italy and England after supper. Rain might tap softly against leaded glass windows while four or five friends cleared the fruit bowls, snuffed the brightest lamps, and opened their slender paper booklets. Nobody sat politely in the dark like a modern concert audience; everyone held a voice part and leaned inward toward the shared melody. This was the golden age of the madrigal, intimate storytelling sung for the sheer pleasure of the singers themselves. Composers began practicing a playful secret called word painting. When a poem whispered about climbing toward heaven, the melody lifted upward step by step. When the verse sighed about weeping, the harmony slipped into a tender descending half step that made the throat ache slightly. Listening to a madrigal felt less like hearing a distant sermon and more like sharing warm conversation beside candlelight, unhurried, personal, and deeply human around every lamp.",
+      "durationInSeconds": 74,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "rain_window",
+          "locationTag": "ITALIAN & ENGLISH PARLORS · 1530 – 1600",
+          "headline": "The Madrigal: Music Painted Directly by Words",
+          "accentWord": "Words",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "slender paper booklets",
+              "atSec": 19.4,
+              "label": "Music for Friends",
+              "sublabel": "Supper tables turned into intimate vocal circles",
+              "status": "neutral"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "golden age",
+              "atSec": 32.7,
+              "label": "No Audience Required",
+              "sublabel": "Madrigals were crafted first for the joy of singing them",
+              "status": "accent"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "called word painting",
+              "atSec": 42.9,
+              "label": "Word Painting",
+              "sublabel": "Pitch rose with 'heaven' and sighed downward on 'weeping'",
+              "status": "success"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "beside candlelight",
+              "atSec": 68.7,
+              "label": "Intimate Harmony",
+              "sublabel": "Private emotion replaced grand cathedral distance",
+              "status": "neutral"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch05_s07",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Beneath the gentle poetry of those Renaissance vocal lines, human ears were quietly falling in love with a warmer geometry of sound. Centuries earlier, medieval monks prized hollow, open intervals like the octave and the perfect fifth, whose vibration ratios lined up cleanly like twin stone columns echoing off tall cathedral vaults. Those intervals felt solemn, vast, and timeless, yet slightly cool to the touch. Gradually, English singers and continental masters leaned into sweeter intervals sitting just beside them, especially the major third and the sixth. When two voices vibrate at a five to four ratio, their overlapping ripples create a glowing, tender warmth that seems to breathe with ordinary human affection. By the time printed songbooks spread across Europe, composers were deliberately weaving mild tension and lush resolution together. Dissonance no longer sounded like an error; it became a fleeting shadow that made the returning chord glow brighter, like firelight warming a darkened winter wall across quiet parlors.",
+      "durationInSeconds": 74,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "AcousticWaveHarmonics",
+          "props": {
+            "title": "Why Thirds Softened the Medieval Fifth",
+            "subtitle": "Simpler ratios sounded hollow and solemn; closer ratios added human warmth",
+            "baseHz": 220,
+            "modes": [
+              {
+                "ratio": "2:1",
+                "label": "Open Octave",
+                "n": 2,
+                "note": "Solemn & pure"
+              },
+              {
+                "ratio": "3:2",
+                "label": "Perfect Fifth",
+                "n": 3,
+                "note": "Cathedral echo"
+              },
+              {
+                "ratio": "5:4",
+                "label": "Major Third",
+                "n": 4,
+                "note": "Warm Renaissance bloom"
+              }
+            ]
+          },
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "perfect fifth",
+              "atSec": 16.1,
+              "label": "Hollow Medieval Purity",
+              "sublabel": "2:1 and 3:2 ratios resonated like stone arches"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "major third",
+              "atSec": 37.3,
+              "label": "Sweetness Enters Harmony",
+              "sublabel": "The 5:4 ratio felt intimate and emotionally colored"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "fleeting shadow",
+              "atSec": 64.5,
+              "label": "Tension & Resolution",
+              "sublabel": "Mild dissonance made the home chord glow warmly"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch05_s08",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Out beyond polished dining rooms, printed song evolved into something wonderfully gritty and urgent: the street broadside ballad. Imagine a stormy morning in London when news spreads about a shipwreck, a royal wedding, or a clever highwayman caught near dusk. Within hours, a quick witted verse maker scribbled twenty rhyming stanzas recounting the drama and sold them to a back alley printer. Nobody needed to invent fresh musical notation, because printing notes stayed expensive for ordinary hawkers. Instead, the top corner carried one simple instruction: to be sung to the tune of Greensleeves, or another melody everybody already hummed in their sleep. Ballad sellers pinned bundles of damp single sheets onto market posts and sang the headlines loud enough to cut across rattling wooden carts. One memorable old melody could therefore wear dozens of new disguises, carrying fresh gossip across entire counties before week's end, turning the public square into Europe's earliest singing newspaper, echoing joyfully past open shutters and market stalls.",
+      "durationInSeconds": 75.4,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "How Street Ballads Recycled Hit Melodies",
+          "accentWord": "Recycled",
+          "nodes": [
+            {
+              "id": "event",
+              "label": "Breaking Event",
+              "sublabel": "Shipwreck, scandal, or wedding",
+              "x": 260,
+              "y": 300,
+              "shape": "box",
+              "initialState": "active",
+              "revealBeatId": "b1"
+            },
+            {
+              "id": "sheet",
+              "label": "Broadside Sheet",
+              "sublabel": "New lyrics, cheap woodcut",
+              "x": 620,
+              "y": 480,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b2"
+            },
+            {
+              "id": "hawker",
+              "label": "Market Hawker",
+              "sublabel": "Sang headlines for pennies",
+              "x": 980,
+              "y": 300,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "b3"
+            },
+            {
+              "id": "reuse",
+              "label": "Familiar Tune",
+              "sublabel": "e.g. Greensleeves melody",
+              "x": 1330,
+              "y": 480,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "b4",
+              "fixBeatId": "b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "from": "event",
+              "to": "sheet",
+              "label": "same-day verse",
+              "animated": true,
+              "revealBeatId": "b2",
+              "status": "active"
+            },
+            {
+              "id": "e2",
+              "from": "sheet",
+              "to": "hawker",
+              "label": "cheap ink",
+              "animated": true,
+              "revealBeatId": "b3",
+              "status": "active"
+            },
+            {
+              "id": "e3",
+              "from": "hawker",
+              "to": "reuse",
+              "label": "borrowed air",
+              "animated": true,
+              "revealBeatId": "b4",
+              "status": "success"
+            }
+          ],
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "shipwreck, a royal",
+              "atSec": 13.4,
+              "label": "News Becomes Lyric",
+              "focusNodeId": "event",
+              "status": "accent"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "back alley printer",
+              "atSec": 27.2,
+              "label": "Single Cheap Sheet",
+              "focusNodeId": "sheet",
+              "status": "neutral"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "tune of Greensleeves",
+              "atSec": 41.5,
+              "label": "Shared Melody Bank",
+              "focusNodeId": "reuse",
+              "status": "success"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "Ballad sellers",
+              "atSec": 47,
+              "label": "Singing the News",
+              "focusNodeId": "hawker",
+              "status": "accent"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch05_s09",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "none",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Something quietly revolutionary happens when a single melody can live simultaneously inside five hundred distant parlors before winter melts. Before movable type, a hit song died slowly whenever a traveling singer grew old or forgot the middle verse. After printing arrived, fame stopped belonging purely to the king's banquet table and started obeying velocity. A tune composed in northern France could be reprinted in Venice, rearranged softly for lute in Nuremberg, and whistled beside the docks in Bristol within a single busy season. In earlier centuries, copying a song demanded years of scarce patronage; print collapsed that waiting time down to days. Suddenly, composers began developing recognizable signatures because distant strangers actually knew their names printed across the title page. Music was no longer just a vanishing vibration fading into vaulted rafters. It had become intellectual cargo, portable, tradable, and capable of outliving its creator by hundreds of quiet years, whispering softly across fresh generations who had never seen Venice.",
+      "durationInSeconds": 74.4,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "stat_drop",
+          "title": "How Fast a Melody Crossed Europe",
+          "accentWord": "Melody",
+          "subtitle": "Time needed for a new song to reach distant cities after print took hold",
+          "fromValue": "YRS",
+          "fromLabel": "Hand-copied manuscripts (1400s)",
+          "toValue": "WKS",
+          "toLabel": "Printed editions & street broadsides (1500s)",
+          "dropBeatId": "b2",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "five hundred distant",
+              "atSec": 5.5,
+              "label": "Simultaneous Reach",
+              "sublabel": "One tune could echo across many cities at once"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "down to days",
+              "atSec": 45.6,
+              "label": "Collapsed Travel Time",
+              "sublabel": "Months and years shrank to weeks along river and sea routes",
+              "status": "accent"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "intellectual cargo",
+              "atSec": 62.2,
+              "label": "Named Authorship",
+              "sublabel": "Title pages turned invisible makers into famous composers"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch05_s10",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "Yet right as polyphony reached breathtaking complexity, a small circle of poets and musicians gathering in Florence felt quietly uneasy. Imagine listening to five gifted singers delivering five different lines of poetry at overlapping moments; the woven sound is heavenly, like sunlight splashing through stained glass, yet you can scarcely catch a single sentence of the story. Inside noble palaces during the late fifteen hundreds, this thoughtful group, later remembered as the Florentine Camerata, began asking a bold question. How had ancient Greek actors moved whole theaters to tears with nothing more than a single voice? Their answer stripped away the lush tangled curtains of Renaissance counterpoint. Let one solitary singer carry the natural rhythm and rise of human speech, supported simply by quiet, patient chords underneath from a lute or harpsichord. That stripped back invention, called monody, gently cleared the stage so the solo star could finally step forward, speaking every aching syllable clearly into the silent room above soft chords.",
+      "durationInSeconds": 75.4,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "horizon_minimal",
+          "locationTag": "FLORENCE · LATE 1590S",
+          "headline": "Clearing the Stage for One Solo Voice",
+          "accentWord": "Solo Voice",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "five different lines",
+              "atSec": 12.4,
+              "label": "The Clarity Problem",
+              "sublabel": "Lush overlapping voices obscured the actual story",
+              "status": "danger"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "Florentine Camerata",
+              "atSec": 33.2,
+              "label": "Looking Back to Greece",
+              "sublabel": "Scholars imagined ancient drama moved by pure speech-song",
+              "status": "neutral"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "natural rhythm",
+              "atSec": 52.1,
+              "label": "Birth of Monody",
+              "sublabel": "One expressive line carried over gentle, sparse chords",
+              "status": "accent"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "solo star",
+              "atSec": 66.4,
+              "label": "A New Hierarchy",
+              "sublabel": "Lead melody above harmony became Western pop's template",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch05_s11",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Then came a winter evening in Mantua in sixteen oh seven, when Claudio Monteverdi proved that monody could break a listener's heart. In his landmark drama Orfeo, widely treasured as the first great opera, a messenger arrives out of silence to tell the grieving musician that his beloved Eurydice has died. No swirling choir rushes in to soften the blow. Instead, one lone human voice climbs nervously over a dark hushed organ chord, halting between breathless phrases as if real tears had caught in the singer's chest. Every modern listener knows this exact emotional blueprint by instinct, because nearly every ballad, torch song, and late night heartbreak record ever cut descends from that quiet corridor. Melody rose above harmony. One fragile character stepped into the lamplight, while the entire orchestra bent down softly to cradle the weight of a single voice speaking plainly to the human heart across four unbroken centuries of longing, from candlelit theaters to glowing modern bedrooms.",
+      "durationInSeconds": 74.4,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "MANTUA · 1607 · CLAUDIO MONTEVERDI",
+          "lines": [
+            {
+              "text": "Polyphony built vast cathedrals of air.",
+              "size": "large",
+              "tone": "muted",
+              "beatId": "b1"
+            },
+            {
+              "text": "Opera turned down every lamp save one.",
+              "accentWord": "one",
+              "size": "large",
+              "tone": "ink",
+              "beatId": "b2"
+            },
+            {
+              "text": "A single voice could break the room.",
+              "accentWord": "single voice",
+              "size": "hero",
+              "tone": "accent",
+              "beatId": "b3"
+            }
+          ],
+          "footerNote": "Orfeo (1607) established the enduring template: lead voice forward, accompaniment supporting beneath.",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "swirling choir",
+              "atSec": 24,
+              "label": "Stepping Away from Complexity"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "breathless phrases",
+              "atSec": 34.6,
+              "label": "Raw Human Timing"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "emotional blueprint",
+              "atSec": 42.9,
+              "label": "Birth of the Lead Singer"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch05_s12",
+      "moodOverride": {
+        "canvas": "#0B0E14",
+        "surface": "#141923",
+        "surfaceBorder": "#263042",
+        "ink": "#E6E8EC",
+        "muted": "#949EB0",
+        "accent": "#D4AF6A",
+        "secondary": "#8FA8C8",
+        "danger": "#E08B8B",
+        "success": "#86C2A0",
+        "isDark": true,
+        "vignette": 0.45
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.04
+      },
+      "narration": "So before we drift forward into the polished chambers of the eighteenth century, rest one quiet moment on that wooden table in Venice. In the span of roughly a hundred years, music had changed its very skeleton. It learned how to survive on cheap pressed rag paper, multiplying one composer's afternoon thought into hundreds of shared suppers. It traded cold open stone echoes for warm thirds that felt like holding another person's hand. And out of Florence and Mantua, it discovered the magnetic power of one solitary singer standing clearly above quiet chords. Every printed song sheet resting in a candlelit parlor was now a silent promise waiting for morning. All it needed was a fresh pair of eyes, an unhurried breath, and somebody willing to turn black dots back into warm moving air. Soon, master architects of symmetry would take these very tools and build gleaming palaces of sound where melody and structure breathed as one quiet lasting language.",
+      "durationInSeconds": 74.4,
+      "visual": {
+        "kind": "story_stage",
+        "data": {
+          "backdrop": "warm_desk",
+          "locationTag": "CHAPTER 05 · REFLECTION",
+          "headline": "Ink Waiting Patiently for a Breath",
+          "accentWord": "Breath",
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "cheap pressed rag",
+              "atSec": 19.8,
+              "label": "Music Became Portable",
+              "sublabel": "One afternoon thought multiplied across Europe",
+              "status": "neutral"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "warm thirds",
+              "atSec": 29.5,
+              "label": "Harmony Turned Tender",
+              "sublabel": "Closer intervals colored human storytelling",
+              "status": "accent"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "solitary singer",
+              "atSec": 39.6,
+              "label": "The Spotlight Appeared",
+              "sublabel": "One clear melody anchored by quiet chords beneath",
+              "status": "success"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "palaces of sound",
+              "atSec": 67.7,
+              "label": "Next: Classical Architecture",
+              "sublabel": "Bach, Mozart, and Schubert refine the song blueprint",
+              "status": "neutral"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
