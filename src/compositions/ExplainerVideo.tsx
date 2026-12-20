@@ -10,7 +10,6 @@ import {
 import { EpisodeBlueprint } from '../types/episode';
 import { resolvePalette } from '../engine/palettes';
 import { SceneHost } from '../engine/SceneHost';
-import { ChannelWatermark } from '../engine/ChannelWatermark';
 
 export type ExplainerVideoProps = {
   blueprint: EpisodeBlueprint;
@@ -70,22 +69,6 @@ export const ExplainerVideo: React.FC<ExplainerVideoProps> = ({
   const rootPalette = resolvePalette(blueprint.meta.mode, blueprint.meta.paletteOverride);
   const progressPct = Math.min(100, Math.max(0, (frame / Math.max(1, totalFrames - 1)) * 100));
 
-  // Detect active scene palette so the dissolving watermark adapts cleanly to dark vs light scenes
-  let activeScene = blueprint.scenes[0];
-  for (let i = 0; i < schedule.length; i++) {
-    const slot = schedule[i];
-    if (frame >= slot.from && frame < slot.from + slot.durationInFrames) {
-      activeScene = blueprint.scenes[slot.index];
-      break;
-    }
-  }
-  const activeMode = activeScene?.mode ?? blueprint.meta.mode;
-  const activePalette = resolvePalette(
-    activeMode,
-    blueprint.meta.paletteOverride,
-    activeScene?.moodOverride,
-  );
-
   return (
     <AbsoluteFill style={{ backgroundColor: rootPalette.canvas }}>
       {hasMasterAudio && blueprint.meta.masterAudioFile ? (
@@ -111,13 +94,6 @@ export const ExplainerVideo: React.FC<ExplainerVideoProps> = ({
           </Sequence>
         );
       })}
-
-      <ChannelWatermark
-        config={blueprint.meta.watermark}
-        mode={activeMode}
-        isDark={activePalette.isDark}
-        totalFrames={totalFrames}
-      />
 
       <div
         style={{
