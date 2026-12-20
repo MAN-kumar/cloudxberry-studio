@@ -202,6 +202,20 @@ export interface SceneSpecV2 {
   visual: SceneVisual;
 }
 
+export interface WatermarkConfig {
+  enabled?: boolean;
+  src?: string;
+  darkSrc?: string;
+  position?: 'bottom-right' | 'bottom-left' | 'top-right' | 'top-left';
+  sizePx?: number;
+  maxOpacity?: number;
+  minOpacity?: number;
+  cycleSec?: number;
+  visibleSec?: number;
+  fadeSec?: number;
+  initialDelaySec?: number;
+}
+
 export interface EpisodeMeta {
   slug: string;
   title: string;
@@ -220,6 +234,7 @@ export interface EpisodeMeta {
   showCaptions?: boolean;
   paletteOverride?: Partial<MoodPalette>;
   masterAudioFile?: string;
+  watermark?: WatermarkConfig;
 }
 
 export interface ChapterFile {

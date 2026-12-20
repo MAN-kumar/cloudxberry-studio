@@ -43,3 +43,7 @@ git commit -m "video: <episode title>"
 git push origin main
 ```
 GitHub Actions automatically runs up to 16 parallel Kokoro TTS + faster-whisper runners (`-14 LUFS` FLAC), pre-bundles Remotion once, renders up to 20 parallel chunk runners, mixes ambient sound, and publishes the finished MP4, `chapters.txt`, and `subtitles.srt` to **GitHub Releases**.
+
+## Global Channel Watermark Safe Zone
+- `<ChannelWatermark />` is automatically mounted at the composition level (`src/compositions/ExplainerVideo.tsx`) across every video and dissolves in/out periodically.
+- Never duplicate a logo watermark manually inside custom scenes, and keep the bottom-right corner (`~150x150px`) clear of critical labels or captions.
