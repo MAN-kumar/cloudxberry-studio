@@ -1,0 +1,365 @@
+{
+  "chapterIndex": 1,
+  "chapterTitle": "Hidden Superpowers of the Animal Kingdom",
+  "scenes": [
+    {
+      "id": "animals_s01_opening",
+      "moodOverride": {
+        "canvas": "#070A12",
+        "surface": "#101626",
+        "surfaceBorder": "#222E47",
+        "ink": "#F1F5F9",
+        "muted": "#94A3B8",
+        "accent": "#38BDF8",
+        "secondary": "#A78BFA",
+        "danger": "#FB7185",
+        "success": "#34D399",
+        "isDark": true,
+        "vignette": 0.42
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1.0,
+        "endScale": 1.04
+      },
+      "narration": "We like to think our eyes and ears show us the whole world. They do not. Right now, all around you, animals are sensing colors, sounds, and invisible forces that humans can only dream of detecting.",
+      "durationInSeconds": 16.5,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "SensingBeyondHumanScene",
+          "props": {},
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "eyes and ears",
+              "atSec": 1.8,
+              "label": "The Human Sensory Window",
+              "sublabel": "A tiny slice of the physical spectrum"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "They do not",
+              "atSec": 5.2,
+              "label": "Reality Is Vastly Wider",
+              "sublabel": "Most signals pass straight through us unseen"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "animals are sensing",
+              "atSec": 8.6,
+              "label": "Four Hidden Animal Worlds",
+              "sublabel": "UV vision, sonar, living skin, and magnetic maps"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "invisible forces",
+              "atSec": 12.1,
+              "label": "Invisible Forces All Around",
+              "sublabel": "Fields and waves beyond human perception"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "animals_s02_mantis_shrimp",
+      "moodOverride": {
+        "canvas": "#06111B",
+        "surface": "#0E1D2B",
+        "surfaceBorder": "#1E3A4D",
+        "ink": "#F0FDFA",
+        "muted": "#94B2C2",
+        "accent": "#E879F9",
+        "secondary": "#2DD4BF",
+        "danger": "#FDE047",
+        "success": "#34D399",
+        "isDark": true,
+        "vignette": 0.42
+      },
+      "atmosphere": "dust",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1.0,
+        "endScale": 1.05
+      },
+      "narration": "Look down at a coral reef, and you will meet the mantis shrimp. While human eyes rely on three color receptors, a mantis shrimp packs sixteen. It sees ultraviolet light and polarized waves we cannot even imagine. Even wilder, its strike accelerates faster than a bullet, snapping water so hard it flashes with brief light.",
+      "durationInSeconds": 24.1,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "MantisShrimpSpectrumScene",
+          "props": {},
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "three color receptors",
+              "atSec": 6.4,
+              "label": "Human Retina: 3 Cones",
+              "sublabel": "Red, green, and blue channels"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "packs sixteen",
+              "atSec": 9.8,
+              "label": "Mantis Shrimp: 16 Receptors",
+              "sublabel": "Spanning ultraviolet through far red"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "polarized waves",
+              "atSec": 13.6,
+              "label": "Polarized Light Vision",
+              "sublabel": "Detects wave twist angles invisible to us"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "flashes with brief",
+              "atSec": 19.8,
+              "label": "Bullet-Speed Cavitation Strike",
+              "sublabel": "Collapsing bubble sparks sonoluminescent light"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "animals_s03_bat_echolocation",
+      "moodOverride": {
+        "canvas": "#05080D",
+        "surface": "#0C131C",
+        "surfaceBorder": "#1B2A38",
+        "ink": "#ECFDF5",
+        "muted": "#8AA4B5",
+        "accent": "#34D399",
+        "secondary": "#60A5FA",
+        "danger": "#FBBF24",
+        "success": "#34D399",
+        "isDark": true,
+        "vignette": 0.46
+      },
+      "atmosphere": "none",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1.0,
+        "endScale": 1.04
+      },
+      "narration": "Now step into a pitch-black cave at midnight. A tiny bat flies at full speed without touching a single rock. It fires up to two hundred ultrasonic clicks every second. As each echo bounces back, its brain measures tiny delays and paints a crisp three-dimensional map of every moth in the dark.",
+      "durationInSeconds": 23.2,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "BatEcholocationCaveScene",
+          "props": {},
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "pitch-black cave",
+              "atSec": 1.5,
+              "label": "Zero Visible Light",
+              "sublabel": "Full-speed navigation through jagged stone"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "two hundred ultrasonic",
+              "atSec": 9.2,
+              "label": "200 Clicks Per Second",
+              "sublabel": "High-frequency pulses probe the air ahead"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "echo bounces back",
+              "atSec": 13.8,
+              "label": "Return Echo Timing",
+              "sublabel": "Millisecond delays encode exact distance"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "three-dimensional map",
+              "atSec": 18.0,
+              "label": "Live 3D Acoustic Map",
+              "sublabel": "Locks onto flying moths in complete darkness"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "animals_s04_cuttlefish_skin",
+      "moodOverride": {
+        "canvas": "#081116",
+        "surface": "#101E26",
+        "surfaceBorder": "#213945",
+        "ink": "#FFFBEB",
+        "muted": "#9BB0BA",
+        "accent": "#F59E0B",
+        "secondary": "#2DD4BF",
+        "danger": "#FB7185",
+        "success": "#2DD4BF",
+        "isDark": true,
+        "vignette": 0.4
+      },
+      "atmosphere": "dust",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1.0,
+        "endScale": 1.03
+      },
+      "narration": "Beneath the ocean surface, the cuttlefish solves survival differently. Its skin holds millions of elastic pigment sacs called chromatophores. Within two hundred milliseconds, its nervous system fires across its body, rippling waves of light and texture that vanish against rock, sand, or coral, even though the cuttlefish itself is completely colorblind.",
+      "durationInSeconds": 22.8,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "CuttlefishSkinWaveScene",
+          "props": {},
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "solves survival differently",
+              "atSec": 2.4,
+              "label": "Dynamic Skin Display",
+              "sublabel": "Disappears into shifting ocean floors"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "pigment sacs called",
+              "atSec": 6.8,
+              "label": "Millions of Chromatophores",
+              "sublabel": "Elastic ink pixels wired straight to the brain"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "two hundred milliseconds",
+              "atSec": 10.6,
+              "label": "200 Millisecond Shift",
+              "sublabel": "Waves morph to rock, sand, or coral instantaneously"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "completely colorblind",
+              "atSec": 18.8,
+              "label": "The Colorblind Paradox",
+              "sublabel": "Matches backgrounds it cannot see in color"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "animals_s05_sea_turtle",
+      "moodOverride": {
+        "canvas": "#050B16",
+        "surface": "#0C182D",
+        "surfaceBorder": "#1D3456",
+        "ink": "#EFF6FF",
+        "muted": "#8FA6C7",
+        "accent": "#34D399",
+        "secondary": "#60A5FA",
+        "danger": "#FBBF24",
+        "success": "#34D399",
+        "isDark": true,
+        "vignette": 0.42
+      },
+      "atmosphere": "stars",
+      "transitionIn": "dip_black",
+      "camera": {
+        "startScale": 1.0,
+        "endScale": 1.05
+      },
+      "narration": "Finally, zoom out across the open ocean. A sea turtle hatches on a quiet beach, swims thousands of miles across featureless water, and returns decades later to the exact same stretch of sand. Specialized cells act like a living compass, reading the subtle tilt of Earth's magnetic field.",
+      "durationInSeconds": 21.1,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "SeaTurtleMagneticsScene",
+          "props": {},
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "quiet beach",
+              "atSec": 4.2,
+              "label": "Birth Coordinates Imprinted",
+              "sublabel": "Memorizes local magnetic signature at hatching"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "thousands of miles",
+              "atSec": 7.0,
+              "label": "Trans-Ocean Migration",
+              "sublabel": "Crosses open water with zero visual landmarks"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "returns decades later",
+              "atSec": 10.6,
+              "label": "Pinpoint Homecoming",
+              "sublabel": "Finds the exact same nesting shore decades later"
+            },
+            {
+              "id": "b4",
+              "triggerPhrase": "magnetic field",
+              "atSec": 17.4,
+              "label": "Biological Compass Cells",
+              "sublabel": "Reads Earth geomagnetic tilt and intensity"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "animals_s06_closing",
+      "moodOverride": {
+        "canvas": "#070912",
+        "surface": "#111626",
+        "surfaceBorder": "#252E4A",
+        "ink": "#F8FAFC",
+        "muted": "#9AA8C2",
+        "accent": "#FBBF24",
+        "secondary": "#38BDF8",
+        "danger": "#E879F9",
+        "success": "#34D399",
+        "isDark": true,
+        "vignette": 0.42
+      },
+      "atmosphere": "stars",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1.02,
+        "endScale": 1.0
+      },
+      "narration": "Four creatures, four completely different realities. Every time we think we understand nature, an animal reveals a hidden sense that rewrites what is possible. We are not looking at one world. We are sharing millions.",
+      "durationInSeconds": 15.6,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "SharedWorldsFinaleScene",
+          "props": {},
+          "beats": [
+            {
+              "id": "b1",
+              "triggerPhrase": "different realities",
+              "atSec": 2.0,
+              "label": "Four Distinct Umwelt Worlds",
+              "sublabel": "Same planet, radically different sensory maps"
+            },
+            {
+              "id": "b2",
+              "triggerPhrase": "hidden sense",
+              "atSec": 6.4,
+              "label": "Nature Keeps Rewriting Limits",
+              "sublabel": "Evolution invents sensors beyond imagination"
+            },
+            {
+              "id": "b3",
+              "triggerPhrase": "sharing millions",
+              "atSec": 11.4,
+              "label": "Millions of Parallel Realities",
+              "sublabel": "One shared Earth seen through countless lenses"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

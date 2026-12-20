@@ -1,0 +1,17 @@
+{
+  "slug": "animals-hidden-senses",
+  "title": "Hidden Superpowers of the Animal Kingdom",
+  "topic": "How Animals Sense UV Light, Echolocation, Camouflage, and Magnetic Fields",
+  "mode": "cinematic_story",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "brandName": "CloudXStudio",
+  "voice": "bm_george",
+  "voiceSpeed": 0.96,
+  "scenePauseSec": 0.55,
+  "ambiencePreset": "deep_night",
+  "ambienceVolumeDb": -28,
+  "showCaptions": true,
+  "masterAudioFile": ""
+}
