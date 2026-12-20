@@ -1,5 +1,4 @@
-﻿export * from './animalsFx';
-export * from './CharacterAvatar';
+﻿export * from './CharacterAvatar';
 export * from './HudChrome';
 export * from './math';
 export * from './PathDraw';
