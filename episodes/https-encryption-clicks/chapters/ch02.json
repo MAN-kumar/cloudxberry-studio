@@ -1,0 +1,163 @@
+{
+  "chapterIndex": 2,
+  "chapterTitle": "Symmetric Keys & The Courier Problem",
+  "scenes": [
+    {
+      "id": "ch02_s01",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Staring at that fake twelve-hundred-dollar receipt at Gate B14, Maya demands a simple upgrade. Turn her latte order into unreadable noise before it touches Free Airport Wi-Fi. Modern engineers already have a powerhouse for exactly this job: symmetric encryption, led by A-E-S. Think of it like a rugged lockbox where the exact same metal key both locks the lid and opens it back up. Maya's phone already carries dedicated A-E-S circuits built right into the processor, so scrambling her coffee checkout takes less than a millionth of a second. Eve looks at the wire and sees pure random junk. Problem solved forever, right? Not even close. Maya just hit the courier problem: before locking anything, how does CafePay get that exact same key?",
+      "durationInSeconds": 52.2,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "CHAPTER 02 · SYMMETRIC ENCRYPTION",
+          "headline": "The Courier Problem",
+          "accentWord": "Courier",
+          "subline": "AES locks Maya's $12 latte in microseconds — until she tries to send the key over airport Wi-Fi.",
+          "timestampTag": "03:07"
+        }
+      }
+    },
+    {
+      "id": "ch02_s02",
+      "atmosphere": "grid_dots",
+      "transitionIn": "slide_left",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Watch what happens on the whiteboard when Maya tries symmetric A-E-S alone. First, her phone generates a fresh secret key called K secret eight-eight-one and runs her twelve-dollar payment through A-E-S one hundred twenty-eight. In a blink, amount equals twelve dollars vanishes into gibberish that looks like smashed keyboard characters. Even if Eve owned every supercomputer on Earth, guessing that key by brute force would take longer than the age of the universe. Great news for the padlock, terrible news for delivery. Because CafePay has never met Maya before today, it has no idea what K secret eight-eight-one even is. So Maya's phone has to send that key across Free Airport Wi-Fi right alongside the scrambled box. Eve stops squinting at the gibberish and simply scoops up the key flying right underneath it. One quick copy later, Eve pastes K secret eight-eight-one into her own free A-E-S decoder, pops the lock wide open, reads Maya's full Visa number, and quietly unlocks every single future packet for the rest of her entire airport visit.",
+      "durationInSeconds": 73.2,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "SharedKeyTrapScene",
+          "props": {
+            "chapter": 2,
+            "cipher": "AES-128",
+            "keyLabel": "K_secret_881"
+          },
+          "beats": [
+            {
+              "id": "ch02_s02_b1",
+              "triggerPhrase": "vanishes into gibberish",
+              "atSec": 17.2,
+              "label": "AES-128 scrambles the payload",
+              "sublabel": "Bulk math runs at gigabytes per second on modern chips",
+              "status": "success"
+            },
+            {
+              "id": "ch02_s02_b2",
+              "triggerPhrase": "send that key",
+              "atSec": 44.1,
+              "label": "Maya mails K_secret_881 across Wi-Fi",
+              "sublabel": "CafePay cannot unlock the box without the matching key",
+              "status": "accent"
+            },
+            {
+              "id": "ch02_s02_b3",
+              "triggerPhrase": "scoops up the",
+              "atSec": 52.5,
+              "label": "Eve copies the shared key in transit",
+              "sublabel": "Key distribution over an untrusted network breaks AES instantly",
+              "status": "danger"
+            },
+            {
+              "id": "ch02_s02_b4",
+              "triggerPhrase": "pops the lock",
+              "atSec": 62.2,
+              "label": "Every future packet is exposed",
+              "sublabel": "A strong lock is worthless when the courier hands over the key",
+              "status": "danger"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch02_s03",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "This exposes a sharp split at the heart of internet security. Symmetric math is astonishingly strong and blazing fast. With hardware acceleration built into modern laptops and phones, A-E-S chews through ten gigabytes per second without draining your battery, and cracking a one hundred twenty-eight bit key outright is practically impossible. Wait, then why could we not just hand out keys in person before traveling? Think about real-world scale. That works for two spies sharing a locked briefcase once a year, not for Maya visiting a brand-new coffee shop, airline, and bank before her boarding group is even called. Manual couriers collapse across billions of daily web visits. And mailing the key across airport Wi-Fi drops your practical protection right back down to zero. We already have an incredible lock. What we still lack is a clever way for two total strangers to invent the exact same key while Eve watches.",
+      "durationInSeconds": 64,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "comparison_bars",
+          "title": "AES isn't the bottleneck — key sharing is",
+          "accentWord": "key sharing",
+          "subtitle": "Relative practical viability across billions of open-internet visits",
+          "bars": [
+            {
+              "label": "AES-128 Hardware Speed (AES-NI)",
+              "value": 95,
+              "displayValue": "10+ GB/s",
+              "tone": "success",
+              "beatId": "ch02_s03_b1"
+            },
+            {
+              "label": "Brute-Force Key Resistance",
+              "value": 98,
+              "displayValue": "2^128 keys",
+              "tone": "accent",
+              "beatId": "ch02_s03_b2"
+            },
+            {
+              "label": "Manual In-Person Key Sharing",
+              "value": 16,
+              "displayValue": "Won't scale",
+              "tone": "secondary",
+              "beatId": "ch02_s03_b3"
+            },
+            {
+              "label": "Sending Key Over Open Wi-Fi",
+              "value": 4,
+              "displayValue": "0% safe",
+              "tone": "danger",
+              "beatId": "ch02_s03_b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "ch02_s03_b1",
+              "triggerPhrase": "ten gigabytes per",
+              "atSec": 13,
+              "label": "Hardware AES runs effortlessly fast",
+              "status": "success"
+            },
+            {
+              "id": "ch02_s03_b2",
+              "triggerPhrase": "practically impossible",
+              "atSec": 20.6,
+              "label": "2^128 keyspace resists brute force",
+              "status": "accent"
+            },
+            {
+              "id": "ch02_s03_b3",
+              "triggerPhrase": "manual couriers collapse",
+              "atSec": 41.6,
+              "label": "In-person key exchange fails at web scale",
+              "status": "neutral"
+            },
+            {
+              "id": "ch02_s03_b4",
+              "triggerPhrase": "back down to",
+              "atSec": 50.4,
+              "label": "Transmitting keys openly defeats encryption",
+              "status": "danger"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

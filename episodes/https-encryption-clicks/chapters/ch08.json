@@ -1,0 +1,171 @@
+{
+  "chapterIndex": 8,
+  "chapterTitle": "Live 3-Attack Stress Test & Synthesis",
+  "scenes": [
+    {
+      "id": "ch08_s01",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "This is the moment everything finally clicks into one single picture. Back at Gate B-fourteen, Maya spent this whole story watching naive defenses shatter one by one: plain H-T-T-P postcards, stolen symmetric keys, split Diffie-Hellman tunnels, self-signed counterfeit passports, silent bit flips, bloated handshakes, and bare H-T-T-P redirects. Now every proven fix sits wired together cleanly on the exact same airport whiteboard. Maya raises her phone, checks her coffee order one last time, and taps Pay for that twelve-dollar iced oat latte. At that very instant, Eve stops taking turns politely and throws all three of her nastiest attacks across the free airport Wi-Fi simultaneously. Let us run the live stress test right now and watch every single layer earn its place.",
+      "durationInSeconds": 51.8,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "Chapter 08 · Final Stress Test",
+          "headline": "Three live attacks. Zero cracked packets.",
+          "accentWord": "Zero",
+          "subline": "Sniffing, tampering, and impersonation hit the complete HTTPS stack simultaneously while Maya pays $12.",
+          "timestampTag": "FULL STACK"
+        }
+      }
+    },
+    {
+      "id": "ch08_s02",
+      "atmosphere": "grid_dots",
+      "transitionIn": "slide_left",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Fire all three attacks together right now. Attack One is classic Wi-Fi sniffing: Eve listens silently to every frame crossing the router, hoping to scoop up card digits and archive the capture for later cracking. Ephemeral Diffie-Hellman paired with A-E-S G-C-M turns the whole wire into meaningless random noise, and because those throwaway session keys evaporate afterward, even stealing CafePay's private signing key next year unlocks zero bytes of today's recording. Attack Two is live tampering: Eve reaches into the stream and flips a single blind bit inside Maya's encrypted payment packet hoping to bend the final bill. Instantly, the one-twenty-eight-bit G-C-M authentication tag fails verification and CafePay drops the corrupted packet cold. Attack Three is a fake CafePay server plus a downgrade attempt: Eve flashes a forged passport and tries steering Maya back onto plain H-T-T-P. H-S-T-S Preload blocks plaintext before packet one leaves her phone, while the X-five-oh-nine trust chain and Certificate Transparency logs slam the fake certificate down. Zero of three succeed, and Maya's twelve-dollar iced oat latte clears safely!",
+      "durationInSeconds": 73.2,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "LiveStressTestFinaleScene",
+          "props": {},
+          "beats": [
+            {
+              "id": "ch08_b1",
+              "triggerPhrase": "classic Wi-Fi sniffing",
+              "atSec": 4.2,
+              "label": "Attack 1 blocked: Wi-Fi sniffing sees random noise only",
+              "sublabel": "ECDHE forward secrecy protects today and past captures",
+              "status": "success"
+            },
+            {
+              "id": "ch08_b2",
+              "triggerPhrase": "is live tampering",
+              "atSec": 30.7,
+              "label": "Attack 2 blocked: 1-bit flip caught by 128-bit GCM tag",
+              "sublabel": "Tampered packet dropped instantly before reaching ledger",
+              "status": "success"
+            },
+            {
+              "id": "ch08_b3",
+              "triggerPhrase": "fake CafePay server",
+              "atSec": 49.2,
+              "label": "Attack 3 blocked: fake server + HTTP downgrade rejected",
+              "sublabel": "HSTS Preload + X.509 Chain + CT SCT stop impersonation",
+              "status": "success"
+            },
+            {
+              "id": "ch08_b4",
+              "triggerPhrase": "clears safely",
+              "atSec": 71.8,
+              "label": "Result: $0 stolen · $12.00 iced oat latte paid safely!",
+              "sublabel": "Complete TLS 1.3 stack holds under simultaneous attack",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch08_s03",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Keep this five-line map in your head and H-T-T-P-S will never feel like black magic again. Confidentiality comes from ephemeral Diffie-Hellman and A-E-S G-C-M turning every postcard into unreadable noise. Integrity comes from the one-twenty-eight-bit G-C-M tag that drops a packet after even one single flipped bit. Authenticity comes from X-five-oh-nine chains and public Certificate Transparency logs proving CafePay is genuinely CafePay, never Eve. Forward secrecy comes from throwaway session keys that vanish when the latte clears, guarding recorded history against future leaks. And H-S-T-S Preload locks the front door locally before packet one ever touches open airport Wi-Fi. Every single one of those defenses happened in one quick round trip while Maya waited at the counter. So the next time your phone connects to free public Wi-Fi and you spot that tiny padlock, picture the paint beakers, the chain, the tag, and smile — your coffee just went through safely.",
+      "durationInSeconds": 64,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "The Complete HTTPS Mental Model",
+          "lines": [
+            {
+              "text": "Confidentiality — ECDHE + AES-GCM hide every byte.",
+              "accentWord": "Confidentiality",
+              "size": "large",
+              "tone": "ink",
+              "beatId": "ch08_s03_b1"
+            },
+            {
+              "text": "Integrity — 128-bit GCM tags drop any flipped bit.",
+              "accentWord": "Integrity",
+              "size": "large",
+              "tone": "ink",
+              "beatId": "ch08_s03_b2"
+            },
+            {
+              "text": "Authenticity — X.509 chains + CT logs prove who answers.",
+              "accentWord": "Authenticity",
+              "size": "large",
+              "tone": "ink",
+              "beatId": "ch08_s03_b3"
+            },
+            {
+              "text": "Forward Secrecy — Ephemeral keys protect past captures.",
+              "accentWord": "Forward",
+              "size": "large",
+              "tone": "accent",
+              "beatId": "ch08_s03_b4"
+            },
+            {
+              "text": "HSTS Preload — HTTPS before packet one leaves your phone.",
+              "accentWord": "HSTS",
+              "size": "large",
+              "tone": "success",
+              "beatId": "ch08_s03_b5"
+            }
+          ],
+          "footerNote": "Maya paid $12.00 · Eve stole $0.00 · All inside 1-RTT TLS 1.3.",
+          "beats": [
+            {
+              "id": "ch08_s03_b1",
+              "triggerPhrase": "Confidentiality comes from",
+              "atSec": 6.7,
+              "label": "1. Confidentiality",
+              "status": "accent"
+            },
+            {
+              "id": "ch08_s03_b2",
+              "triggerPhrase": "Integrity comes from",
+              "atSec": 12.6,
+              "label": "2. Integrity",
+              "status": "accent"
+            },
+            {
+              "id": "ch08_s03_b3",
+              "triggerPhrase": "Authenticity comes from",
+              "atSec": 19.7,
+              "label": "3. Authenticity",
+              "status": "accent"
+            },
+            {
+              "id": "ch08_s03_b4",
+              "triggerPhrase": "Forward secrecy comes",
+              "atSec": 26.9,
+              "label": "4. Forward Secrecy",
+              "status": "accent"
+            },
+            {
+              "id": "ch08_s03_b5",
+              "triggerPhrase": "Preload locks the",
+              "atSec": 35.7,
+              "label": "5. HSTS Preload",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

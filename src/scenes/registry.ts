@@ -19,6 +19,14 @@ import { LlmKeyDriftTwistScene, DeterministicKeyFunnelScene } from './LlmKeyDrif
 import { OutboxCdcFlowScene } from './OutboxCdcFlowScene';
 import { FencingTokenGateScene } from './FencingTokenGateScene';
 import { SafetyCircuitBreakerScene } from './SafetyCircuitBreakerScene';
+import { HttpPlaintextLeakScene } from './HttpPlaintextLeakScene';
+import { SharedKeyTrapScene } from './SharedKeyTrapScene';
+import { DiffieHellmanBeakersScene } from './DiffieHellmanBeakersScene';
+import { MitmExchangeAttackScene } from './MitmExchangeAttackScene';
+import { CertificateChainScene } from './CertificateChainScene';
+import { AesGcmTamperTagScene } from './AesGcmTamperTagScene';
+import { Tls13HandshakeScene } from './Tls13HandshakeScene';
+import { LiveStressTestFinaleScene } from './LiveStressTestFinaleScene';
 
 export interface CustomSceneComponentProps {
   scene: SceneSpecV2;
@@ -50,4 +58,12 @@ export const CUSTOM_SCENE_REGISTRY: Record<string, React.FC<CustomSceneComponent
   FencingTokenGateScene,
   SafetyCircuitBreakerScene,
   FullCircleFinaleScene,
+  HttpPlaintextLeakScene,
+  SharedKeyTrapScene,
+  DiffieHellmanBeakersScene,
+  MitmExchangeAttackScene,
+  CertificateChainScene,
+  AesGcmTamperTagScene,
+  Tls13HandshakeScene,
+  LiveStressTestFinaleScene,
 };

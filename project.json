@@ -2,7 +2,7 @@
   "name": "cloudxberry-studio-v2",
   "compositionId": "ExplainerVideo",
   "entryPoint": "src/index.ts",
-  "activeEpisode": "episodes/ai-agent-double-charge-fix",
+  "activeEpisode": "episodes/https-encryption-clicks",
   "blueprintPath": "src/data/blueprint.json",
   "outputDir": "out",
   "rawVideoPath": "out/raw_video.mp4",

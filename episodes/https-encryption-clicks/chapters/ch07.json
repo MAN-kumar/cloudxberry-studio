@@ -1,0 +1,134 @@
+{
+  "chapterIndex": 7,
+  "chapterTitle": "TLS 1.3 (1-RTT) & HSTS Preload",
+  "scenes": [
+    {
+      "id": "ch07_s01",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Step back and admire our whiteboard now. Diffie-Hellman hides the traffic. X-five-oh-nine chains and public logs confirm CafePay's identity. A-E-S with G-C-M catches even one flipped bit. Cryptographically, it is a fortress — until Maya checks the clock while standing impatiently in the airport coffee line. Older T-L-S one point two bolted these pieces together cautiously, spending extra back-and-forth round trips over sluggish Wi-Fi while dragging along aging cipher options that nobody should ever touch anymore. Worse still, Eve discovered one final sneaky door right before encryption even begins. When Maya types bare cafepay dot com into her phone browser, old browsers knock on plain H-T-T-P first, handing Eve a golden chance to block the upgrade altogether. Let us close both gaps cleanly right now.",
+      "durationInSeconds": 53.1,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "Chapter 07 · Speed & First-Visit Safety",
+          "headline": "One round trip, zero HTTP fallback",
+          "accentWord": "One",
+          "subline": "TLS 1.3 slashes handshake latency to 1-RTT while HSTS Preload shuts down SSL stripping on visit number one.",
+          "timestampTag": "RFC 8446 · HSTS"
+        }
+      }
+    },
+    {
+      "id": "ch07_s02",
+      "atmosphere": "grid_dots",
+      "transitionIn": "slide_left",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Here is how T-L-S one point three streamlines the entire handshake down to one-R-T-T. In Flight One, Maya's browser stops negotiating politely over extra trips. Her ClientHello lists supported A-E-S G-C-M cipher suites and immediately predicts the elliptic curve group, sending her fresh ephemeral X-two-five-five-one-nine key share right on packet one. In Flight Two, CafePay picks its suite, attaches its own ephemeral key share, and both sides calculate the exact session keys instantly. Because those keys are already live, CafePay encrypts the rest of its response — its certificate, signature proof, and Finished message — hiding identity metadata from eavesdroppers on the router. Immediately after that single round trip finishes, Maya's encrypted twelve-dollar coffee payment flies safely across open Wi-Fi. One loophole remains before Flight One ever fires. If a user types bare cafepay dot com, plain H-T-T-P invites an S-S-L stripping attack where Eve silently blocks the redirect to H-T-T-P-S. Adding the H-S-T-S header — and baking domains into the browser H-S-T-S Preload list — forces H-T-T-P-S locally before a single packet leaves the phone.",
+      "durationInSeconds": 74.5,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "Tls13HandshakeScene",
+          "props": {},
+          "beats": [
+            {
+              "id": "ch07_b1",
+              "triggerPhrase": "ClientHello lists supported",
+              "atSec": 10.9,
+              "label": "Flight 1: ClientHello + X25519 key_share sent upfront",
+              "sublabel": "Browser guesses the elliptic curve group on trip one",
+              "status": "accent"
+            },
+            {
+              "id": "ch07_b2",
+              "triggerPhrase": "CafePay picks its",
+              "atSec": 22.7,
+              "label": "Flight 2: ServerHello + encrypted Certificate & Verify",
+              "sublabel": "Both sides derive session keys immediately at 1-RTT",
+              "status": "success"
+            },
+            {
+              "id": "ch07_b3",
+              "triggerPhrase": "single round trip",
+              "atSec": 44.5,
+              "label": "Encrypted POST /pay $12.00 flows right after 1-RTT",
+              "sublabel": "Zero wasted trips across high-latency airport Wi-Fi",
+              "status": "success"
+            },
+            {
+              "id": "ch07_b4",
+              "triggerPhrase": "Preload list",
+              "atSec": 68.5,
+              "label": "HSTS Preload blocks plain-HTTP SSL stripping",
+              "sublabel": "Browser upgrades to HTTPS locally before touching Wi-Fi",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch07_s03",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Put the old handshake and the modern one side by side and the difference jumps right off the board. T-L-S one point two normally needed two-R-T-T before a single byte of protected application data could leave Maya's phone. On slow airport or mobile networks where one round trip can take a hundred milliseconds, that wasted trip made secure websites feel noticeably sluggish. T-L-S one point three cuts handshake overhead straight down to one-R-T-T, trimming setup wait time right in half while throwing out broken historical luggage like R-C-four, three-D-E-S, and static R-S-A key transport forever. Security got simpler, faster, and dramatically harder to misconfigure at the exact same time. Pair that lean handshake with H-S-T-S Preload hardcoded directly inside the browser binary, and even Maya's very first visit to cafepay dot com skips insecure plain H-T-T-P completely, leaving Eve zero room on the wire to strip the green padlock away.",
+      "durationInSeconds": 63.6,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "stat_drop",
+          "title": "Handshake trips cut in half by TLS 1.3",
+          "accentWord": "half",
+          "subtitle": "Less latency on airport Wi-Fi, legacy ciphers deleted, and HSTS Preload closes visit-one SSL stripping",
+          "fromValue": "2-RTT",
+          "fromLabel": "TLS 1.2 · Extra trip + legacy ciphers",
+          "toValue": "1-RTT",
+          "toLabel": "TLS 1.3 · Modern AEAD + HSTS Preload",
+          "dropBeatId": "ch07_s03_b2",
+          "beats": [
+            {
+              "id": "ch07_s03_b1",
+              "triggerPhrase": "needed two-R-T-T",
+              "atSec": 10.1,
+              "label": "TLS 1.2 required 2 round trips before app data",
+              "status": "accent"
+            },
+            {
+              "id": "ch07_s03_b2",
+              "triggerPhrase": "straight down to",
+              "atSec": 29,
+              "label": "TLS 1.3 slashes setup latency down to 1-RTT",
+              "status": "success"
+            },
+            {
+              "id": "ch07_s03_b3",
+              "triggerPhrase": "broken historical luggage",
+              "atSec": 34.9,
+              "label": "RC4, 3DES, and static RSA removed forever",
+              "status": "accent"
+            },
+            {
+              "id": "ch07_s03_b4",
+              "triggerPhrase": "hardcoded directly inside",
+              "atSec": 48.7,
+              "label": "HSTS Preload shuts down first-visit SSL stripping",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

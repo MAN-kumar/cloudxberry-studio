@@ -1,736 +1,1435 @@
 {
   "schemaVersion": 2,
   "meta": {
-    "slug": "ai-agent-double-charge-fix",
-    "title": "How an Autonomous AI Agent Almost Double-Charged 10,000 Customers",
-    "topic": "Five-Layer Crash-Safe Architecture for AI Billing Agents",
-    "mode": "narrative_system_story",
+    "slug": "https-encryption-clicks",
+    "title": "Give Me 25 Minutes, I'll Make How HTTPS & Encryption Actually Work Click Forever",
+    "topic": "Whiteboard Evolution of HTTPS, Diffie-Hellman, X.509 Certificates, AES-GCM, TLS 1.3 & HSTS",
+    "mode": "whiteboard_evolution",
     "fps": 24,
     "width": 1920,
     "height": 1080,
     "brandName": "CloudXStudio",
-    "voice": "am_michael",
-    "voiceSpeed": 0.98,
+    "voice": "am_adam",
+    "voiceSpeed": 0.96,
     "scenePauseSec": 0.55,
-    "ambiencePreset": "warm_room",
+    "ambiencePreset": "none",
     "ambienceVolumeDb": -28,
     "showCaptions": true,
     "masterAudioFile": ""
   },
   "scenes": [
     {
-      "id": "agent_s01_hook",
-      "moodOverride": {
-        "canvas": "#0C111B",
-        "surface": "#151D2E",
-        "surfaceBorder": "#2A3750",
-        "ink": "#F8FAFC",
-        "muted": "#94A3B8",
-        "accent": "#38BDF8",
-        "secondary": "#818CF8",
-        "danger": "#F43F5E",
-        "success": "#10B981",
-        "isDark": true,
-        "vignette": 0.35
-      },
+      "id": "ch01_s01",
       "atmosphere": "grid_dots",
       "transitionIn": "fade",
-      "camera": {
-        "startScale": 1,
-        "endScale": 1.04
-      },
-      "narration": "It was two fourteen in the morning when a single button almost cost my company four point nine million dollars. On my laptop sat a crisp Slack message from our new autonomous billing agent, Nova. Ten thousand annual renewals were queued for Friday morning, worth four hundred ninety dollars each. My head of finance, Devon, had green-lit the rollout after staging passed without a single glitch. I almost tapped approve and went straight back to sleep. Instead, I opened the shadow-replay logs for one quick sanity check. Within thirty seconds, a red toast flashed across my screen. One network timeout during our dry run had just charged the same simulated customer twice. Multiply that silent bug across ten thousand real accounts, and Friday morning would have turned into a catastrophe. Here is exactly what happened, and the five-layer architecture that stopped it.",
-      "durationInSeconds": 58.8,
-      "visual": {
-        "kind": "custom_tsx",
-        "data": {
-          "componentName": "SlackApprovalHookScene",
-          "props": {},
-          "beats": [
-            {
-              "id": "b1",
-              "triggerPhrase": "two fourteen in",
-              "atSec": 1.2,
-              "label": "02:14 AM — Slack Approval Arrived",
-              "sublabel": "Batch #884 queued for Friday morning"
-            },
-            {
-              "id": "b2",
-              "triggerPhrase": "four point nine",
-              "atSec": 4.5,
-              "label": "$4.9M Exposure on the Line",
-              "sublabel": "10,000 annual renewals × $490.00"
-            },
-            {
-              "id": "b3",
-              "triggerPhrase": "tapped approve",
-              "atSec": 21,
-              "label": "One Click Away From Shipping",
-              "sublabel": "Shadow-replay logs checked before approving"
-            },
-            {
-              "id": "b4",
-              "triggerPhrase": "red toast flashed",
-              "atSec": 31,
-              "label": "Shadow Alert: Duplicate Charge",
-              "sublabel": "Customer #4,182 charged twice on timeout"
-            },
-            {
-              "id": "b5",
-              "triggerPhrase": "five-layer architecture",
-              "atSec": 52,
-              "label": "Five Shields That Stopped It",
-              "sublabel": "Idempotency, deterministic key, outbox, fencing, breaker"
-            }
-          ]
-        }
-      },
-      "chapterIndex": 1,
-      "chapterTotal": 1,
-      "chapterTitle": "How an Autonomous AI Agent Almost Double-Charged 10,000 Customers"
-    },
-    {
-      "id": "agent_s02_naive_loop",
-      "moodOverride": {
-        "canvas": "#0C111B",
-        "surface": "#151D2E",
-        "surfaceBorder": "#2A3750",
-        "ink": "#F8FAFC",
-        "muted": "#94A3B8",
-        "accent": "#38BDF8",
-        "secondary": "#818CF8",
-        "danger": "#F43F5E",
-        "success": "#10B981",
-        "isDark": true,
-        "vignette": 0.35
-      },
-      "atmosphere": "grid_dots",
-      "transitionIn": "dip_black",
-      "camera": {
-        "startScale": 1,
-        "endScale": 1.03,
-        "startX": -10,
-        "endX": 10
-      },
-      "narration": "To understand how a smart agent breaks billing, look at the four-step loop Nova originally ran. Step one, fetch overdue invoices from our Postgres database. Step two, pass the invoice history to a language model and ask whether retrying the payment makes sense. Step three, call the payment processor tool to charge the card. Step four, write the receipt back into our local ledger. In staging, with ten clean test accounts and zero latency spikes, every single step turned green in under a second. That is the dangerous illusion of small tests. On a spotless local network, happy-path code looks indistinguishable from resilient code. Nobody notices that step three talks to an outside bank over an unreliable internet pipe, and step four happens in a completely separate call afterward. When traffic climbs from ten invoices to ten thousand, rare hiccups become guaranteed events.",
-      "durationInSeconds": 62.1,
-      "visual": {
-        "kind": "custom_tsx",
-        "data": {
-          "componentName": "AgentNaiveLoopScene",
-          "props": {},
-          "beats": [
-            {
-              "id": "b1",
-              "triggerPhrase": "four-step loop",
-              "atSec": 4.2,
-              "label": "Four-Step Linear Workflow",
-              "sublabel": "Fetch, LLM reason, charge bank, update DB"
-            },
-            {
-              "id": "b2",
-              "triggerPhrase": "language model",
-              "atSec": 12.6,
-              "label": "Step 2: LLM Decides Retry",
-              "sublabel": "Probabilistic reasoning meets billing"
-            },
-            {
-              "id": "b3",
-              "triggerPhrase": "step three",
-              "atSec": 18.8,
-              "label": "Step 3: External Bank Call",
-              "sublabel": "Crosses an unreliable public internet pipe"
-            },
-            {
-              "id": "b4",
-              "triggerPhrase": "ten clean test",
-              "atSec": 28.4,
-              "label": "Staging Illusion: 10/10 Green",
-              "sublabel": "Small spotless tests hide rare timeouts"
-            },
-            {
-              "id": "b5",
-              "triggerPhrase": "guaranteed events",
-              "atSec": 56,
-              "label": "Scale Turns Rare Into Certain",
-              "sublabel": "At 10,000 invoices, hiccups always happen"
-            }
-          ]
-        }
-      },
-      "chapterIndex": 1,
-      "chapterTotal": 1,
-      "chapterTitle": "How an Autonomous AI Agent Almost Double-Charged 10,000 Customers"
-    },
-    {
-      "id": "agent_s03_timeout_trap",
-      "moodOverride": {
-        "canvas": "#100B11",
-        "surface": "#1B121D",
-        "surfaceBorder": "#3B2235",
-        "ink": "#F8FAFC",
-        "muted": "#A899AA",
-        "accent": "#F59E0B",
-        "secondary": "#38BDF8",
-        "danger": "#F43F5E",
-        "success": "#10B981",
-        "isDark": true,
-        "vignette": 0.4
-      },
-      "atmosphere": "none",
-      "transitionIn": "fade",
-      "camera": {
-        "startScale": 1,
-        "endScale": 1.05
-      },
-      "narration": "Now zoom all the way into customer four thousand one hundred eighty-two. Let us call him Sam. Sam is on an annual plan worth four hundred ninety dollars. Nova sends a charge request across the network to our payment processor. The bank receives it, approves the card, and pulls four hundred ninety dollars out of Sam's account. Then a tiny router hiccup drops the confirmation packet before it reaches Nova. From Nova's perspective, waiting ten seconds with silence feels identical to a request that never left the building. So Nova does what every helpful retry loop does: it sends the charge again. The bank gladly pulls a second four hundred ninety dollars. Sam wakes up to a nine hundred eighty dollar overdraft alert and zero patience for our excuse. In distributed systems, a timeout never means no. It always means maybe.",
-      "durationInSeconds": 61.3,
-      "visual": {
-        "kind": "custom_tsx",
-        "data": {
-          "componentName": "AmbiguousTimeoutScene",
-          "props": {},
-          "beats": [
-            {
-              "id": "b1",
-              "triggerPhrase": "call him Sam",
-              "atSec": 5.2,
-              "label": "Customer #4,182: Sam",
-              "sublabel": "Annual renewal invoice for $490.00"
-            },
-            {
-              "id": "b2",
-              "triggerPhrase": "pulls four hundred",
-              "atSec": 17,
-              "label": "Charge #1 Succeeds at Bank",
-              "sublabel": "$490.00 debited silently on remote side"
-            },
-            {
-              "id": "b3",
-              "triggerPhrase": "drops the confirmation",
-              "atSec": 23.8,
-              "label": "Confirmation Packet Lost",
-              "sublabel": "10.0s timeout masks the real outcome"
-            },
-            {
-              "id": "b4",
-              "triggerPhrase": "sends the charge",
-              "atSec": 36.5,
-              "label": "Nova Retries Blindly",
-              "sublabel": "Second identical charge crosses the wire"
-            },
-            {
-              "id": "b5",
-              "triggerPhrase": "nine hundred eighty",
-              "atSec": 45.2,
-              "label": "Sam Charged Twice ($980)",
-              "sublabel": "A timeout never means no — only maybe"
-            }
-          ]
-        }
-      },
-      "chapterIndex": 1,
-      "chapterTotal": 1,
-      "chapterTitle": "How an Autonomous AI Agent Almost Double-Charged 10,000 Customers"
-    },
-    {
-      "id": "agent_s04_idempotency",
-      "moodOverride": {
-        "canvas": "#0B121D",
-        "surface": "#131F31",
-        "surfaceBorder": "#253A57",
-        "ink": "#F8FAFC",
-        "muted": "#94A3B8",
-        "accent": "#38BDF8",
-        "secondary": "#818CF8",
-        "danger": "#F43F5E",
-        "success": "#10B981",
-        "isDark": true,
-        "vignette": 0.35
-      },
-      "atmosphere": "grid_dots",
-      "transitionIn": "dip_black",
       "camera": {
         "startScale": 1,
         "endScale": 1.03
       },
-      "narration": "Shield number one is the gold standard of payment engineering: atomic idempotency keys. Before touching a card, the caller attaches one unique key representing the intent to charge Sam. On the server side, we never run a lazy check-then-insert query, because two simultaneous retries can sneak through the gap between read and write. Instead, we rely on a database unique constraint and an atomic insert with on conflict do nothing. The key moves cleanly through three states: absent, started while in flight, and completed with the saved receipt. If a duplicate arrives while the first call is still running, the server returns a four oh nine conflict instead of charging again. Once finished, any retry within twenty-four hours simply replays the exact original receipt byte for byte. If the request amount mutates mid-flight, a saved request fingerprint rejects it immediately. In our first replay, Sam gets charged once.",
-      "durationInSeconds": 64.2,
+      "narration": "Maya is standing at Gate B14, rushing for a delayed flight and craving a twelve-dollar iced oat latte. Her phone drops to one bar of signal, so she taps an open network called Free Airport Wi-Fi and opens CafePay dot com. She picks her saved Visa ending in four-two-four-two and hits pay. Everything looks completely calm. There is no warning banner, no broken icon, and no flashing alarm on the glass. Yet three rows behind her, leaning beside a charging pillar with an ordinary laptop, sits Eve. Over the next twenty-five minutes, every single defense we draw on this whiteboard will earn its place only after Eve breaks the design right before it. First, watch what plain H-T-T-P sends through the open air.",
+      "durationInSeconds": 52.2,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "CHAPTER 01 · PLAIN HTTP",
+          "headline": "Postcards at Gate B14",
+          "accentWord": "Postcards",
+          "subline": "Maya buys a $12 iced oat latte on FREE_AIRPORT_WIFI — while Eve sits three rows behind her.",
+          "timestampTag": "00:00"
+        }
+      },
+      "chapterIndex": 1,
+      "chapterTotal": 8,
+      "chapterTitle": "Plain HTTP: Postcards at the Airport"
+    },
+    {
+      "id": "ch01_s02",
+      "atmosphere": "grid_dots",
+      "transitionIn": "slide_left",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "When Maya taps that blue pay button, her phone opens a plain H-T-T-P connection on port eighty and pushes a POST request toward CafePay dot com. Notice the big surprise: there is no locked wrapper around that message at all. Every single method, header, cookie, and form field leaves her phone as readable text. Inside the body sit the exact characters amount equals twelve dollars, card equals four-two-four-two. That request hops straight into the Free Airport Wi-Fi router, where Eve is quietly watching traffic pass through. Because plain H-T-T-P has zero privacy, Eve reads Maya's card digits just like a postcard lying face up on a coffee table. Worse, Eve is not limited to peeking. Before forwarding the packet onward to CafePay, she edits amount from twelve dollars to twelve hundred dollars and swaps in her own payout account. CafePay receives a totally normal form, verifies nothing extra, charges twelve hundred dollars, and prints a cheerful confirmation receipt. Maya ordered one small iced oat latte and accidentally funded Eve's entire weekend.",
+      "durationInSeconds": 72.4,
       "visual": {
         "kind": "custom_tsx",
         "data": {
-          "componentName": "IdempotencyStateMachineScene",
+          "componentName": "HttpPlaintextLeakScene",
+          "props": {
+            "chapter": 1,
+            "network": "FREE_AIRPORT_WIFI",
+            "originalAmount": "$12.00",
+            "tamperedAmount": "$1,200.00"
+          },
+          "beats": [
+            {
+              "id": "ch01_s02_b1",
+              "triggerPhrase": "plain H-T-T-P connection",
+              "atSec": 4.6,
+              "label": "Maya sends POST /pay in plaintext",
+              "sublabel": "Readable UTF-8 text leaves Maya's phone on port 80",
+              "status": "neutral"
+            },
+            {
+              "id": "ch01_s02_b2",
+              "triggerPhrase": "quietly watching traffic",
+              "atSec": 34,
+              "label": "Eve reads card 4242 on the router",
+              "sublabel": "Open Wi-Fi exposes every header, cookie, and body byte",
+              "status": "danger"
+            },
+            {
+              "id": "ch01_s02_b3",
+              "triggerPhrase": "edits amount from",
+              "atSec": 51.7,
+              "label": "Eve rewrites $12 to $1,200",
+              "sublabel": "Nothing stops an attacker from modifying plaintext in flight",
+              "status": "danger"
+            },
+            {
+              "id": "ch01_s02_b4",
+              "triggerPhrase": "charges twelve hundred",
+              "atSec": 62.2,
+              "label": "CafePay accepts the forged charge",
+              "sublabel": "Maya gets billed $1,200 for one iced oat latte",
+              "status": "danger"
+            }
+          ]
+        }
+      },
+      "chapterIndex": 1,
+      "chapterTotal": 8,
+      "chapterTitle": "Plain HTTP: Postcards at the Airport"
+    },
+    {
+      "id": "ch01_s03",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "So why does plain H-T-T-P collapse the second you leave your living room? Because the public internet was never one private wire running directly from your thumb to a coffee shop server. Your coffee order bounces across hotel hotspots, airport access points, coffee shop routers, and stranger-owned switches along the entire route. On open Wi-Fi, anyone sharing that radio channel can silently collect every unscrambled frame floating past. That gives an eavesdropper two devastating superpowers at the exact same moment. First comes passive theft: stealing passwords, session cookies, and credit card numbers without leaving a single trace behind. Second comes active rewriting: catching your message mid-flight, altering the numbers inside, and forwarding the counterfeit onward as if you typed it yourself. Plain H-T-T-P fails because it blindly trusts every hop in the middle. So our very first repair feels painfully obvious: scramble Maya's postcard before it ever leaves her phone.",
+      "durationInSeconds": 63.6,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "WHY PLAIN HTTP FAILS",
+          "lines": [
+            {
+              "text": "HTTP sends readable postcards across shared hops.",
+              "accentWord": "postcards",
+              "size": "large",
+              "tone": "ink",
+              "beatId": "ch01_s03_b1"
+            },
+            {
+              "text": "Open Wi-Fi hands every frame to nearby listeners.",
+              "accentWord": "every frame",
+              "size": "medium",
+              "tone": "muted",
+              "beatId": "ch01_s03_b2"
+            },
+            {
+              "text": "Passive theft steals cards, cookies, and passwords.",
+              "accentWord": "Passive theft",
+              "size": "medium",
+              "tone": "danger",
+              "beatId": "ch01_s03_b3"
+            },
+            {
+              "text": "Active rewriting swaps $12 into $1,200 mid-flight.",
+              "accentWord": "$1,200",
+              "size": "large",
+              "tone": "danger",
+              "beatId": "ch01_s03_b4"
+            }
+          ],
+          "footerNote": "FIRST INSTINCT: SCRAMBLE THE MESSAGE BEFORE IT EVER LEAVES MAYA'S PHONE",
+          "beats": [
+            {
+              "id": "ch01_s03_b1",
+              "triggerPhrase": "one private wire",
+              "atSec": 8,
+              "label": "Multi-hop public internet",
+              "status": "neutral"
+            },
+            {
+              "id": "ch01_s03_b2",
+              "triggerPhrase": "collect every unscrambled",
+              "atSec": 26.1,
+              "label": "Shared radio channel exposure",
+              "status": "accent"
+            },
+            {
+              "id": "ch01_s03_b3",
+              "triggerPhrase": "passive theft",
+              "atSec": 34.5,
+              "label": "Zero-trace credential theft",
+              "status": "danger"
+            },
+            {
+              "id": "ch01_s03_b4",
+              "triggerPhrase": "active rewriting",
+              "atSec": 42,
+              "label": "Mid-flight tampering",
+              "status": "danger"
+            }
+          ]
+        }
+      },
+      "chapterIndex": 1,
+      "chapterTotal": 8,
+      "chapterTitle": "Plain HTTP: Postcards at the Airport"
+    },
+    {
+      "id": "ch02_s01",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Staring at that fake twelve-hundred-dollar receipt at Gate B14, Maya demands a simple upgrade. Turn her latte order into unreadable noise before it touches Free Airport Wi-Fi. Modern engineers already have a powerhouse for exactly this job: symmetric encryption, led by A-E-S. Think of it like a rugged lockbox where the exact same metal key both locks the lid and opens it back up. Maya's phone already carries dedicated A-E-S circuits built right into the processor, so scrambling her coffee checkout takes less than a millionth of a second. Eve looks at the wire and sees pure random junk. Problem solved forever, right? Not even close. Maya just hit the courier problem: before locking anything, how does CafePay get that exact same key?",
+      "durationInSeconds": 52.2,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "CHAPTER 02 · SYMMETRIC ENCRYPTION",
+          "headline": "The Courier Problem",
+          "accentWord": "Courier",
+          "subline": "AES locks Maya's $12 latte in microseconds — until she tries to send the key over airport Wi-Fi.",
+          "timestampTag": "03:07"
+        }
+      },
+      "chapterIndex": 2,
+      "chapterTotal": 8,
+      "chapterTitle": "Symmetric Keys & The Courier Problem"
+    },
+    {
+      "id": "ch02_s02",
+      "atmosphere": "grid_dots",
+      "transitionIn": "slide_left",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Watch what happens on the whiteboard when Maya tries symmetric A-E-S alone. First, her phone generates a fresh secret key called K secret eight-eight-one and runs her twelve-dollar payment through A-E-S one hundred twenty-eight. In a blink, amount equals twelve dollars vanishes into gibberish that looks like smashed keyboard characters. Even if Eve owned every supercomputer on Earth, guessing that key by brute force would take longer than the age of the universe. Great news for the padlock, terrible news for delivery. Because CafePay has never met Maya before today, it has no idea what K secret eight-eight-one even is. So Maya's phone has to send that key across Free Airport Wi-Fi right alongside the scrambled box. Eve stops squinting at the gibberish and simply scoops up the key flying right underneath it. One quick copy later, Eve pastes K secret eight-eight-one into her own free A-E-S decoder, pops the lock wide open, reads Maya's full Visa number, and quietly unlocks every single future packet for the rest of her entire airport visit.",
+      "durationInSeconds": 73.2,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "SharedKeyTrapScene",
+          "props": {
+            "chapter": 2,
+            "cipher": "AES-128",
+            "keyLabel": "K_secret_881"
+          },
+          "beats": [
+            {
+              "id": "ch02_s02_b1",
+              "triggerPhrase": "vanishes into gibberish",
+              "atSec": 17.2,
+              "label": "AES-128 scrambles the payload",
+              "sublabel": "Bulk math runs at gigabytes per second on modern chips",
+              "status": "success"
+            },
+            {
+              "id": "ch02_s02_b2",
+              "triggerPhrase": "send that key",
+              "atSec": 44.1,
+              "label": "Maya mails K_secret_881 across Wi-Fi",
+              "sublabel": "CafePay cannot unlock the box without the matching key",
+              "status": "accent"
+            },
+            {
+              "id": "ch02_s02_b3",
+              "triggerPhrase": "scoops up the",
+              "atSec": 52.5,
+              "label": "Eve copies the shared key in transit",
+              "sublabel": "Key distribution over an untrusted network breaks AES instantly",
+              "status": "danger"
+            },
+            {
+              "id": "ch02_s02_b4",
+              "triggerPhrase": "pops the lock",
+              "atSec": 62.2,
+              "label": "Every future packet is exposed",
+              "sublabel": "A strong lock is worthless when the courier hands over the key",
+              "status": "danger"
+            }
+          ]
+        }
+      },
+      "chapterIndex": 2,
+      "chapterTotal": 8,
+      "chapterTitle": "Symmetric Keys & The Courier Problem"
+    },
+    {
+      "id": "ch02_s03",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "This exposes a sharp split at the heart of internet security. Symmetric math is astonishingly strong and blazing fast. With hardware acceleration built into modern laptops and phones, A-E-S chews through ten gigabytes per second without draining your battery, and cracking a one hundred twenty-eight bit key outright is practically impossible. Wait, then why could we not just hand out keys in person before traveling? Think about real-world scale. That works for two spies sharing a locked briefcase once a year, not for Maya visiting a brand-new coffee shop, airline, and bank before her boarding group is even called. Manual couriers collapse across billions of daily web visits. And mailing the key across airport Wi-Fi drops your practical protection right back down to zero. We already have an incredible lock. What we still lack is a clever way for two total strangers to invent the exact same key while Eve watches.",
+      "durationInSeconds": 64,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "comparison_bars",
+          "title": "AES isn't the bottleneck — key sharing is",
+          "accentWord": "key sharing",
+          "subtitle": "Relative practical viability across billions of open-internet visits",
+          "bars": [
+            {
+              "label": "AES-128 Hardware Speed (AES-NI)",
+              "value": 95,
+              "displayValue": "10+ GB/s",
+              "tone": "success",
+              "beatId": "ch02_s03_b1"
+            },
+            {
+              "label": "Brute-Force Key Resistance",
+              "value": 98,
+              "displayValue": "2^128 keys",
+              "tone": "accent",
+              "beatId": "ch02_s03_b2"
+            },
+            {
+              "label": "Manual In-Person Key Sharing",
+              "value": 16,
+              "displayValue": "Won't scale",
+              "tone": "secondary",
+              "beatId": "ch02_s03_b3"
+            },
+            {
+              "label": "Sending Key Over Open Wi-Fi",
+              "value": 4,
+              "displayValue": "0% safe",
+              "tone": "danger",
+              "beatId": "ch02_s03_b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "ch02_s03_b1",
+              "triggerPhrase": "ten gigabytes per",
+              "atSec": 13,
+              "label": "Hardware AES runs effortlessly fast",
+              "status": "success"
+            },
+            {
+              "id": "ch02_s03_b2",
+              "triggerPhrase": "practically impossible",
+              "atSec": 20.6,
+              "label": "2^128 keyspace resists brute force",
+              "status": "accent"
+            },
+            {
+              "id": "ch02_s03_b3",
+              "triggerPhrase": "manual couriers collapse",
+              "atSec": 41.6,
+              "label": "In-person key exchange fails at web scale",
+              "status": "neutral"
+            },
+            {
+              "id": "ch02_s03_b4",
+              "triggerPhrase": "back down to",
+              "atSec": 50.4,
+              "label": "Transmitting keys openly defeats encryption",
+              "status": "danger"
+            }
+          ]
+        }
+      },
+      "chapterIndex": 2,
+      "chapterTotal": 8,
+      "chapterTitle": "Symmetric Keys & The Courier Problem"
+    },
+    {
+      "id": "ch03_s01",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Here is the riddle that broke Maya's brain at Gate B14. Imagine Eve is sitting quietly on Free Airport Wi-Fi recording every single byte Maya and CafePay ever exchange. Can two total strangers agree on one identical secret key right in front of Eve without sending the secret itself? It sounds like magic, yet two researchers named Whitfield Diffie and Martin Hellman solved it with one-way math that behaves just like stirring paint. Even better, suppose Eve keeps those recorded Wi-Fi packets on a hard drive for five years, waiting to hack CafePay later. If the key were permanent, one future leak would unlock every single old latte. So modern connections add a second clever twist: mix a brand-new key per visit, then destroy it.",
+      "durationInSeconds": 53.1,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "CHAPTER 03 · DIFFIE-HELLMAN & ECDHE",
+          "headline": "Mixing Secrets in Plain Sight",
+          "accentWord": "Plain Sight",
+          "subline": "Two strangers derive the exact same key openly — then shred it when Maya finishes checkout.",
+          "timestampTag": "06:16"
+        }
+      },
+      "chapterIndex": 3,
+      "chapterTotal": 8,
+      "chapterTitle": "Diffie-Hellman & Forward Secrecy"
+    },
+    {
+      "id": "ch03_s02",
+      "atmosphere": "grid_dots",
+      "transitionIn": "slide_left",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Picture four glass beakers lined up on our whiteboard. First, Maya and CafePay loudly agree on one shared starting color right over airport Wi-Fi: bright yellow. Eve writes down yellow in her notebook, and nobody cares. Next, each side picks a private color and never tells a single soul. Maya pours secret red into yellow and stirs up orange. CafePay pours secret blue into yellow and stirs up teal. Now comes the genius swap. Maya sends her orange mixture straight across Free Airport Wi-Fi, while CafePay sends teal right back the other way. Eve intercepts both jars, staring closely at yellow, orange, and teal. Because stirring paint is effortless forward and brutally hard to un-mix backward, Eve cannot recover Maya's hidden red or CafePay's hidden blue. Finally, Maya pours her hidden red into CafePay's teal, and CafePay pours its hidden blue into Maya's orange. Yellow plus red plus blue produces the exact same muddy brown secret key on both ends. Passive Eve gets completely locked out without that final brown key ever crossing the open air.",
+      "durationInSeconds": 74.5,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "DiffieHellmanBeakersScene",
+          "props": {
+            "chapter": 3,
+            "publicColor": "Yellow",
+            "mayaSecret": "Red",
+            "serverSecret": "Blue",
+            "group": "X25519"
+          },
+          "beats": [
+            {
+              "id": "ch03_s02_b1",
+              "triggerPhrase": "shared starting color",
+              "atSec": 7.1,
+              "label": "Shared public base color: Yellow",
+              "sublabel": "Public parameters are safe for Eve to read openly",
+              "status": "neutral"
+            },
+            {
+              "id": "ch03_s02_b2",
+              "triggerPhrase": "private color and",
+              "atSec": 17.2,
+              "label": "Private secrets stay off the wire",
+              "sublabel": "Maya mixes Red → Orange; CafePay mixes Blue → Teal",
+              "status": "accent"
+            },
+            {
+              "id": "ch03_s02_b3",
+              "triggerPhrase": "the genius swap",
+              "atSec": 29.8,
+              "label": "Swap Orange and Teal on open Wi-Fi",
+              "sublabel": "One-way math prevents Eve from un-mixing either secret",
+              "status": "danger"
+            },
+            {
+              "id": "ch03_s02_b4",
+              "triggerPhrase": "same muddy brown",
+              "atSec": 63.9,
+              "label": "Identical final secret key derived!",
+              "sublabel": "The shared key itself never travels across the network",
+              "status": "success"
+            }
+          ]
+        }
+      },
+      "chapterIndex": 3,
+      "chapterTotal": 8,
+      "chapterTitle": "Diffie-Hellman & Forward Secrecy"
+    },
+    {
+      "id": "ch03_s03",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Real browsers swap paint buckets using sleek elliptic-curve math rather than giant prime numbers, most commonly a fast curve called X-two-five-five-one-nine. And in T-L-S one point three, that key exchange is strictly ephemeral, meaning every single visit spins up a brand-new disposable pair of keys. Walk the full four-step loop on our canvas. Step one: Maya and CafePay each generate brand-new temporary private secrets inside memory right before the latte order. Step two: they swap only their public mixtures openly across the airport router and derive the matching session key. Step three: that fresh key drives super-fast A-E-S to encrypt the twelve-dollar checkout. Step four: the very instant Maya gets her receipt, both sides shred those temporary secrets straight out of memory. Even if Eve steals CafePay's main server key next year, all her saved airport recordings stay permanently dark forever. That remarkable shield is called forward secrecy.",
+      "durationInSeconds": 62.7,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "Ephemeral X25519 lifecycle (Forward Secrecy)",
+          "accentWord": "Forward Secrecy",
+          "nodes": [
+            {
+              "id": "generate",
+              "label": "1. Generate",
+              "sublabel": "Fresh X25519 pair",
+              "x": 430,
+              "y": 260,
+              "shape": "box",
+              "initialState": "active",
+              "revealBeatId": "ch03_s03_b1"
+            },
+            {
+              "id": "mix",
+              "label": "2. Mix Shares",
+              "sublabel": "ECDHE public swap",
+              "x": 1170,
+              "y": 260,
+              "shape": "box",
+              "initialState": "active",
+              "revealBeatId": "ch03_s03_b2"
+            },
+            {
+              "id": "encrypt",
+              "label": "3. Encrypt $12",
+              "sublabel": "Fast AES session key",
+              "x": 1170,
+              "y": 520,
+              "shape": "box",
+              "initialState": "success",
+              "revealBeatId": "ch03_s03_b3"
+            },
+            {
+              "id": "shred",
+              "label": "4. Shred Keys",
+              "sublabel": "Wiped from RAM",
+              "x": 430,
+              "y": 520,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "ch03_s03_b4",
+              "fixBeatId": "ch03_s03_b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e_gen_mix",
+              "from": "generate",
+              "to": "mix",
+              "label": "public share",
+              "animated": true,
+              "revealBeatId": "ch03_s03_b2",
+              "status": "active"
+            },
+            {
+              "id": "e_mix_enc",
+              "from": "mix",
+              "to": "encrypt",
+              "label": "shared secret",
+              "animated": true,
+              "revealBeatId": "ch03_s03_b3",
+              "status": "success"
+            },
+            {
+              "id": "e_enc_shred",
+              "from": "encrypt",
+              "to": "shred",
+              "label": "checkout done",
+              "animated": true,
+              "revealBeatId": "ch03_s03_b4",
+              "status": "danger"
+            },
+            {
+              "id": "e_shred_gen",
+              "from": "shred",
+              "to": "generate",
+              "label": "next session",
+              "animated": true,
+              "revealBeatId": "ch03_s03_b4",
+              "status": "normal"
+            }
+          ],
+          "beats": [
+            {
+              "id": "ch03_s03_b1",
+              "triggerPhrase": "brand-new temporary private",
+              "atSec": 25.2,
+              "label": "1. Generate fresh X25519 keys",
+              "focusNodeId": "generate",
+              "status": "accent"
+            },
+            {
+              "id": "ch03_s03_b2",
+              "triggerPhrase": "swap only their",
+              "atSec": 31.1,
+              "label": "2. Exchange public shares openly",
+              "focusNodeId": "mix",
+              "status": "accent"
+            },
+            {
+              "id": "ch03_s03_b3",
+              "triggerPhrase": "drives super-fast",
+              "atSec": 39.9,
+              "label": "3. Encrypt the $12 checkout",
+              "focusNodeId": "encrypt",
+              "status": "success"
+            },
+            {
+              "id": "ch03_s03_b4",
+              "triggerPhrase": "shred those temporary",
+              "atSec": 47.9,
+              "label": "4. Shred keys → Forward Secrecy",
+              "focusNodeId": "shred",
+              "status": "success"
+            }
+          ]
+        }
+      },
+      "chapterIndex": 3,
+      "chapterTotal": 8,
+      "chapterTitle": "Diffie-Hellman & Forward Secrecy"
+    },
+    {
+      "id": "ch04_s01",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "For about ten glorious seconds at Gate B14, Maya genuinely feels unstoppable. Her phone is no longer broadcasting plain postcards. It is no longer mailing a secret key across open air. It just ran Diffie-Hellman over Free Airport Wi-Fi, mixed a disposable shared secret that vanishes after checkout, and snapped a neat green padlock over her twelve-dollar oat latte. Against a quiet eavesdropper who only sits back and watches packets roll by, that design truly works. There is just one fatal assumption hiding right underneath the math. Maya imagined Eve silently taking notes in the back row. On public Wi-Fi, Eve does not just watch the router. Eve controls the entire router. And now she is about to split Diffie-Hellman right down the middle.",
+      "durationInSeconds": 52.7,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "CHAPTER 04 · ACTIVE INTERCEPTION",
+          "headline": "The Man-in-the-Middle Split",
+          "accentWord": "Split",
+          "subline": "Eve defeats naive Diffie-Hellman by standing in the center and running two separate locked tunnels.",
+          "timestampTag": "09:27"
+        }
+      },
+      "chapterIndex": 4,
+      "chapterTotal": 8,
+      "chapterTitle": "The Man-in-the-Middle Split"
+    },
+    {
+      "id": "ch04_s02",
+      "atmosphere": "grid_dots",
+      "transitionIn": "slide_left",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Watch Eve dismantle unauthenticated Diffie-Hellman without breaking a single equation. When Maya sends her orange mixture toward CafePay dot com, Eve catches it right at the airport router and drops it in her pocket. She never passes it onward. Instead, Eve pretends to be CafePay and hands Maya her own fake teal mixture. Meanwhile, on the far side, Eve pretends to be Maya and completes a totally different color mix with the real CafePay server. Look closely at our whiteboard now. There is no single private tunnel anywhere here. Eve just built two completely separate locked tunnels: Key A linking Maya to Eve, and Key B linking Eve to CafePay. Both screens happily display a reassuring green padlock. Maya encrypts her twelve-dollar latte under Key A and sends it off across the airport. Eve unlocks it cleanly inside her laptop, rewrites twelve dollars into twelve hundred dollars, locks the forged order under Key B, and forwards it onward to CafePay. Zero math was ever cracked, yet Maya still got completely robbed.",
+      "durationInSeconds": 72.4,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "MitmExchangeAttackScene",
+          "props": {
+            "chapter": 4,
+            "tunnelLeft": "KEY A (Maya ↔ Eve)",
+            "tunnelRight": "KEY B (Eve ↔ CafePay)",
+            "tamperedAmount": "$1,200.00"
+          },
+          "beats": [
+            {
+              "id": "ch04_s02_b1",
+              "triggerPhrase": "catches it right",
+              "atSec": 8.8,
+              "label": "Eve intercepts Maya's public share",
+              "sublabel": "Active router attacker drops the real message mid-flight",
+              "status": "danger"
+            },
+            {
+              "id": "ch04_s02_b2",
+              "triggerPhrase": "two completely separate",
+              "atSec": 38.7,
+              "label": "Two locked tunnels: Key A and Key B",
+              "sublabel": "Maya locks with Eve; Eve re-locks with the real CafePay",
+              "status": "danger"
+            },
+            {
+              "id": "ch04_s02_b3",
+              "triggerPhrase": "unlocks it cleanly",
+              "atSec": 56.3,
+              "label": "Eve decrypts and edits $12 → $1,200",
+              "sublabel": "Not a single equation broke — Eve just stood in the middle",
+              "status": "danger"
+            },
+            {
+              "id": "ch04_s02_b4",
+              "triggerPhrase": "zero math was",
+              "atSec": 67.2,
+              "label": "Need proof of WHO holds the other key",
+              "sublabel": "Secrecy without verified identity locks you in with Eve",
+              "status": "accent"
+            }
+          ]
+        }
+      },
+      "chapterIndex": 4,
+      "chapterTotal": 8,
+      "chapterTitle": "The Man-in-the-Middle Split"
+    },
+    {
+      "id": "ch04_s03",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Pause and let that lesson burn into memory, because most people deeply misunderstand what a green padlock actually promises. Diffie-Hellman is brilliant at one job: hiding your paint mixture from a quiet listener watching the wire. What it completely ignores is identity. There is no face, no passport, and no official signature attached to the beaker arriving over airport Wi-Fi. Anyone sitting right between you and your coffee shop can cheerfully offer to mix paint with both sides at once. And the result is darkly funny: your phone proudly builds an unbreakable encrypted vault directly with the attacker sitting right behind you. Encryption without identity just locks you inside a soundproof room with Eve. So before Maya pours a single drop of color, her phone needs an answer to a brand-new question: how can she prove beyond a shadow of a doubt who actually owns CafePay dot com?",
+      "durationInSeconds": 62.7,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "THE MISSING PIECE",
+          "lines": [
+            {
+              "text": "Diffie-Hellman stops passive listeners.",
+              "accentWord": "passive",
+              "size": "large",
+              "tone": "success",
+              "beatId": "ch04_s03_b1"
+            },
+            {
+              "text": "It never checks who holds the other beaker.",
+              "accentWord": "never checks",
+              "size": "medium",
+              "tone": "muted",
+              "beatId": "ch04_s03_b2"
+            },
+            {
+              "text": "Encryption without identity locks you in with Eve.",
+              "accentWord": "identity",
+              "size": "hero",
+              "tone": "danger",
+              "beatId": "ch04_s03_b3"
+            },
+            {
+              "text": "Next: prove who truly owns CafePay.com.",
+              "accentWord": "prove",
+              "size": "medium",
+              "tone": "accent",
+              "beatId": "ch04_s03_b4"
+            }
+          ],
+          "footerNote": "LESSON: A PADLOCK MEANS NOTHING UNTIL YOU VERIFY WHO HANDED YOU THE KEY",
+          "beats": [
+            {
+              "id": "ch04_s03_b1",
+              "triggerPhrase": "hiding your paint",
+              "atSec": 10.5,
+              "label": "Secrecy against passive eavesdropping",
+              "status": "success"
+            },
+            {
+              "id": "ch04_s03_b2",
+              "triggerPhrase": "completely ignores is",
+              "atSec": 16,
+              "label": "Zero identity check on key exchange",
+              "status": "neutral"
+            },
+            {
+              "id": "ch04_s03_b3",
+              "triggerPhrase": "encryption without identity",
+              "atSec": 42.9,
+              "label": "Locked inside a vault with Eve",
+              "status": "danger"
+            },
+            {
+              "id": "ch04_s03_b4",
+              "triggerPhrase": "prove beyond a",
+              "atSec": 56.7,
+              "label": "Next question: verifiable ownership",
+              "status": "accent"
+            }
+          ]
+        }
+      },
+      "chapterIndex": 4,
+      "chapterTotal": 8,
+      "chapterTitle": "The Man-in-the-Middle Split"
+    },
+    {
+      "id": "ch05_s01",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Back at Gate B-fourteen, Maya stares at the green padlock from Chapter Four and feels briefly relieved. Wait a second. That padlock fooled us. Over on the open airport Wi-Fi router, Eve is still sitting comfortably right between two encrypted tunnels, reading every word of Maya's twelve-dollar iced oat latte order, editing the receipt amount, and sealing it right back up. The paint-mixing math solved secrecy from a passive listener, yet it never solved identity. Talking privately to a stranger in a ski mask is still a disaster. So before we touch another lock, Maya needs an answer to one simple question. When CafePay answers across open airport Wi-Fi, who actually vouches that this server is really CafePay and not Eve wearing a clever disguise?",
+      "durationInSeconds": 53.1,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "Chapter 05 · Identity & PKI",
+          "headline": "Who vouches for CafePay's identity?",
+          "accentWord": "vouches",
+          "subline": "X.509 certificates, the three-tier trust chain, and public Certificate Transparency logs stop Eve's fake server.",
+          "timestampTag": "PKI & CT"
+        }
+      },
+      "chapterIndex": 5,
+      "chapterTotal": 8,
+      "chapterTitle": "Certificates, CAs & Chain of Trust"
+    },
+    {
+      "id": "ch05_s02",
+      "atmosphere": "grid_dots",
+      "transitionIn": "slide_left",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Let us break the naive fix first. Suppose CafePay simply writes an X-five-oh-nine certificate — a digital passport binding its domain name to its public key — and signs that passport itself. Seconds later, Eve mints a forged self-signed certificate claiming she is cafepay dot com, slaps it onto the router, and smiles. Anyone can vouch for themselves, so self-signing fails immediately. That is why Maya's phone operating system ships with a curated trust store containing offline Root Certificate Authorities, locked safely inside physical vaults away from the live internet. Instead of exposing the Root key daily, that Root signs an Intermediate Certificate Authority, and the Intermediate signs CafePay's everyday leaf certificate. CafePay then proves live ownership by signing the handshake transcript with its matching private key. When Maya's phone rejects Eve's fake, Eve hits a bright red authority error. Wait — what if a rogue authority secretly misissues a real-looking certificate for CafePay? Public Certificate Transparency logs fix that too, demanding an append-only Signed Certificate Timestamp, called an S-C-T, before Maya's phone ever trusts the leaf.",
+      "durationInSeconds": 74.9,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "CertificateChainScene",
           "props": {},
           "beats": [
             {
-              "id": "b1",
-              "triggerPhrase": "Shield number one",
-              "atSec": 0.8,
-              "label": "Shield 01: Atomic Idempotency",
-              "sublabel": "One unique key per logical payment intent"
+              "id": "ch05_b1",
+              "triggerPhrase": "forged self-signed certificate",
+              "atSec": 15.5,
+              "label": "Break it: Eve sends a forged self-signed certificate",
+              "sublabel": "Anyone can vouch for themselves — rejected immediately",
+              "status": "danger"
             },
             {
-              "id": "b2",
-              "triggerPhrase": "on conflict do",
+              "id": "ch05_b2",
+              "triggerPhrase": "Root Certificate Authorities",
+              "atSec": 32.4,
+              "label": "OS Trust Store anchors offline Root CAs",
+              "sublabel": "Pre-installed roots stay offline away from everyday traffic",
+              "status": "accent"
+            },
+            {
+              "id": "ch05_b3",
+              "triggerPhrase": "Intermediate Certificate Authority",
+              "atSec": 42.4,
+              "label": "Root -> Intermediate -> Leaf X.509 chain verified",
+              "sublabel": "Server proves live ownership by signing the handshake transcript",
+              "status": "success"
+            },
+            {
+              "id": "ch05_b4",
+              "triggerPhrase": "Signed Certificate Timestamp",
+              "atSec": 68.9,
+              "label": "Public CT log stamps an append-only SCT receipt",
+              "sublabel": "Missing SCT proof blocks silent rogue issuance",
+              "status": "success"
+            }
+          ]
+        }
+      },
+      "chapterIndex": 5,
+      "chapterTotal": 8,
+      "chapterTitle": "Certificates, CAs & Chain of Trust"
+    },
+    {
+      "id": "ch05_s03",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Zoom into how Certificate Transparency keeps even trusted authorities honest. Suppose a rogue authority somewhere gets compromised and quietly stamps a counterfeit certificate for cafepay dot com. Under the old web, nobody noticed until real money disappeared. Today, before a leaf certificate counts as valid, the issuing authority submits it to public append-only Certificate Transparency logs. Those logs work like a permanent cryptographic ledger where entries can only be added, never erased or secretly rewritten after the fact. Once the certificate is recorded, the log hands back a cryptographic receipt called an S-C-T — proof that the whole world can audit that issuance right now. CafePay's real security team monitors those logs and spots any bogus domain entry within hours. Meanwhile, Maya's phone demands valid S-C-T receipts right inside the handshake. Without public proof stamped on the ledger, even a perfectly signed fake certificate gets stopped dead at the airport gate.",
+      "durationInSeconds": 64,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "Certificate Transparency catches rogue CAs",
+          "accentWord": "catches",
+          "nodes": [
+            {
+              "id": "rogue_ca",
+              "label": "Rogue CA",
+              "sublabel": "Fake cafepay.com",
+              "x": 260,
+              "y": 250,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "ch05_s03_b1",
+              "dangerBeatId": "ch05_s03_b1"
+            },
+            {
+              "id": "ca_issuer",
+              "label": "Trusted CA",
+              "sublabel": "Valid Issuance",
+              "x": 260,
+              "y": 520,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "ch05_s03_b2"
+            },
+            {
+              "id": "ct_log",
+              "label": "CT Public Log",
+              "sublabel": "Append-Only Ledger",
+              "x": 620,
+              "y": 385,
+              "shape": "cylinder",
+              "initialState": "idle",
+              "revealBeatId": "ch05_s03_b2"
+            },
+            {
+              "id": "sct_receipt",
+              "label": "SCT Receipt",
+              "sublabel": "Signed Timestamp",
+              "x": 980,
+              "y": 385,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "ch05_s03_b3",
+              "fixBeatId": "ch05_s03_b3"
+            },
+            {
+              "id": "maya_phone",
+              "label": "Maya's Phone",
+              "sublabel": "Demands Valid SCT",
+              "x": 1340,
+              "y": 385,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "ch05_s03_b4",
+              "fixBeatId": "ch05_s03_b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e_rogue_ct",
+              "from": "rogue_ca",
+              "to": "ct_log",
+              "label": "Exposed Fake",
+              "animated": true,
+              "revealBeatId": "ch05_s03_b1",
+              "status": "danger"
+            },
+            {
+              "id": "e_ca_ct",
+              "from": "ca_issuer",
+              "to": "ct_log",
+              "label": "Submit Cert",
+              "animated": true,
+              "revealBeatId": "ch05_s03_b2",
+              "status": "active"
+            },
+            {
+              "id": "e_ct_sct",
+              "from": "ct_log",
+              "to": "sct_receipt",
+              "label": "Audit Stamp",
+              "animated": true,
+              "revealBeatId": "ch05_s03_b3",
+              "status": "success"
+            },
+            {
+              "id": "e_sct_maya",
+              "from": "sct_receipt",
+              "to": "maya_phone",
+              "label": "SCT Proof",
+              "animated": true,
+              "revealBeatId": "ch05_s03_b4",
+              "status": "success"
+            }
+          ],
+          "beats": [
+            {
+              "id": "ch05_s03_b1",
+              "triggerPhrase": "rogue authority somewhere",
+              "atSec": 5,
+              "label": "Attack: compromised CA stamps a fake cert",
+              "focusNodeId": "rogue_ca",
+              "status": "danger"
+            },
+            {
+              "id": "ch05_s03_b2",
+              "triggerPhrase": "append-only Certificate Transparency",
               "atSec": 21.8,
-              "label": "UNIQUE + ON CONFLICT DO NOTHING",
-              "sublabel": "Closes the SELECT-then-INSERT race window"
+              "label": "Public CT log records every issuance permanently",
+              "focusNodeId": "ct_log",
+              "status": "accent"
             },
             {
-              "id": "b3",
-              "triggerPhrase": "three states",
+              "id": "ch05_s03_b3",
+              "triggerPhrase": "cryptographic receipt called",
+              "atSec": 37,
+              "label": "Log issues signed SCT timestamp receipt",
+              "focusNodeId": "sct_receipt",
+              "status": "success"
+            },
+            {
+              "id": "ch05_s03_b4",
+              "triggerPhrase": "valid S-C-T receipts",
+              "atSec": 52.1,
+              "label": "Maya's browser rejects certs missing SCTs",
+              "focusNodeId": "maya_phone",
+              "status": "success"
+            }
+          ]
+        }
+      },
+      "chapterIndex": 5,
+      "chapterTotal": 8,
+      "chapterTitle": "Certificates, CAs & Chain of Trust"
+    },
+    {
+      "id": "ch06_s01",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Maya finally feels like she is winning. Diffie-Hellman defeated passive eavesdropping on the open airport Wi-Fi. The X-five-oh-nine certificate chain and public transparency logs shut down Eve's fake CafePay server cold. Her twelve-dollar payment now rides inside super-fast A-E-S ciphertext that looks like total random gibberish. Surely we are completely done, right? Hold on. Eve still owns the middle of the wire. She cannot read the payment and she cannot fake CafePay's digital signature. So she reaches for a quieter, nastier weapon. Even when you cannot read a locked box, you can still reach out, dent a corner, and forward it onward. What happens if Eve flips just one random bit inside Maya's encrypted payment packet and lets the router send it straight to CafePay?",
+      "durationInSeconds": 53.1,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "Chapter 06 · AEAD Integrity",
+          "headline": "Flip one bit, break the whole seal",
+          "accentWord": "one",
+          "subline": "Fast encryption alone hides words, not silent edits. AES-GCM binds ciphertext to a 128-bit tamper tag.",
+          "timestampTag": "AES-128-GCM"
+        }
+      },
+      "chapterIndex": 6,
+      "chapterTotal": 8,
+      "chapterTitle": "AES-GCM: Stopping Silent Tampering"
+    },
+    {
+      "id": "ch06_s02",
+      "atmosphere": "grid_dots",
+      "transitionIn": "slide_left",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Watch Eve break plain confidentiality first. Old unauthenticated encryption hides the readable characters inside a packet, yet leaves those bytes completely oblivious to silent modification in transit. So while Maya's encrypted payment flies across the airport router, Eve flips one single blind bit — changing a zero into a one — hoping to corrupt the total or trigger a weird glitch. That is why T-L-S one point three bans legacy unauthenticated modes and mandates A-E-A-D, meaning Authenticated Encryption with Associated Data. Its workhorse cipher is A-E-S with G-C-M, short for Galois Counter Mode. Alongside the encrypted bytes, Maya's phone computes a compact one-twenty-eight-bit authentication tag covering both the ciphertext and the unencrypted packet headers. When the altered packet lands, CafePay runs that exact same tag calculation locally. One flipped bit scrambles the expected tag completely, so the check fails instantaneously. Zero silent edits sneak past, zero garbled twelve-dollar charges ever hit the ledger, and the tampered packet gets dropped on the floor immediately. A-E-S keeps secrets; G-C-M catches tampering in the very same pass.",
+      "durationInSeconds": 73.7,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "AesGcmTamperTagScene",
+          "props": {},
+          "beats": [
+            {
+              "id": "ch06_b1",
+              "triggerPhrase": "one single blind",
+              "atSec": 16.4,
+              "label": "Break it: Eve flips 1 blind bit inside encrypted ciphertext",
+              "sublabel": "Plain encryption hides words, not silent bit edits",
+              "status": "danger"
+            },
+            {
+              "id": "ch06_b2",
+              "triggerPhrase": "one-twenty-eight-bit authentication tag",
+              "atSec": 42.9,
+              "label": "CafePay recomputes the 128-bit GCM authentication tag",
+              "sublabel": "Single changed bit produces a completely mismatched tag",
+              "status": "accent"
+            },
+            {
+              "id": "ch06_b3",
+              "triggerPhrase": "tampered packet gets",
+              "atSec": 65.1,
+              "label": "Tag mismatch — packet dropped before decryption",
+              "sublabel": "Zero garbled charges or silent edits reach CafePay's ledger",
+              "status": "success"
+            },
+            {
+              "id": "ch06_b4",
+              "triggerPhrase": "very same pass",
+              "atSec": 71.8,
+              "label": "AEAD = AES confidentiality + GCM integrity in one pass",
+              "sublabel": "Hardware AES-NI + CLMUL run at gigabytes per second",
+              "status": "success"
+            }
+          ]
+        }
+      },
+      "chapterIndex": 6,
+      "chapterTotal": 8,
+      "chapterTitle": "AES-GCM: Stopping Silent Tampering"
+    },
+    {
+      "id": "ch06_s03",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "At this point a sharp listener always asks a fair question. Could Eve simply flip that bit, then guess a replacement G-C-M tag that happens to match? Let us put real math on the whiteboard. A standard G-C-M authentication tag is sixteen bytes long, which equals one hundred twenty-eight bits. That creates two to the power of one hundred twenty-eight distinct tags — roughly three point four followed by thirty-eight zeros. Even if Eve owned a sci-fi rig firing one trillion guesses every single second, she would check only about three times ten to the nineteenth tags per year. At that absurd speed, landing just one lucky forged packet would take around ten to the nineteenth years — hundreds of millions of times longer than the universe has existed. Better yet, T-L-S one point three aborts the session on the very first bad tag, slamming the door shut immediately.",
+      "durationInSeconds": 63.2,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "worked_math",
+          "title": "Why Eve cannot forge a 128-bit GCM tag",
+          "accentWord": "cannot",
+          "subtitle": "RFC 8446 mandates AEAD tags and tears down the connection on the very first mismatch",
+          "mathSteps": [
+            {
+              "expression": "16 bytes × 8 bits per byte",
+              "result": "128 bits",
+              "note": "Standard AES-GCM authentication tag size",
+              "beatId": "ch06_s03_b1"
+            },
+            {
+              "expression": "2^128 possible tag values",
+              "result": "3.4 × 10^38",
+              "note": "Search space Eve must guess blindly",
+              "beatId": "ch06_s03_b2"
+            },
+            {
+              "expression": "10^12 tries/sec × 31,536,000 sec/yr",
+              "result": "3.15 × 10^19/yr",
+              "note": "Even at 1 trillion guesses every single second",
+              "beatId": "ch06_s03_b3"
+            },
+            {
+              "expression": "Average time for 1 lucky forgery",
+              "result": "~10^19 years",
+              "note": "Plus TLS 1.3 kills the session on bad tag #1",
+              "beatId": "ch06_s03_b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "ch06_s03_b1",
+              "triggerPhrase": "sixteen bytes long",
+              "atSec": 17.2,
+              "label": "16-byte authentication tag = 128 bits",
+              "status": "accent"
+            },
+            {
+              "id": "ch06_s03_b2",
+              "triggerPhrase": "thirty-eight zeros",
               "atSec": 29,
-              "label": "ABSENT -> STARTED -> COMPLETED",
-              "sublabel": "Strict lifecycle inside PostgreSQL"
+              "label": "3.4 × 10^38 possible GCM tags",
+              "status": "accent"
             },
             {
-              "id": "b4",
-              "triggerPhrase": "four oh nine",
-              "atSec": 39.2,
-              "label": "In-Flight Duplicate -> HTTP 409",
-              "sublabel": "Concurrent retry backs off safely"
+              "id": "ch06_s03_b3",
+              "triggerPhrase": "one trillion guesses",
+              "atSec": 33.2,
+              "label": "1 trillion tries/sec still barely scratches the surface",
+              "status": "danger"
             },
             {
-              "id": "b5",
-              "triggerPhrase": "twenty-four hours",
-              "atSec": 48,
-              "label": "24h Exact Receipt Replay",
-              "sublabel": "Fingerprint check stops mutated retries"
+              "id": "ch06_s03_b4",
+              "triggerPhrase": "first bad tag",
+              "atSec": 59.2,
+              "label": "Session aborts on the very first bad tag",
+              "status": "success"
             }
           ]
         }
       },
-      "chapterIndex": 1,
-      "chapterTotal": 1,
-      "chapterTitle": "How an Autonomous AI Agent Almost Double-Charged 10,000 Customers"
+      "chapterIndex": 6,
+      "chapterTotal": 8,
+      "chapterTitle": "AES-GCM: Stopping Silent Tampering"
     },
     {
-      "id": "agent_s05_key_drift",
-      "moodOverride": {
-        "canvas": "#120A0E",
-        "surface": "#201118",
-        "surfaceBorder": "#432130",
-        "ink": "#F8FAFC",
-        "muted": "#B097A0",
-        "accent": "#F59E0B",
-        "secondary": "#38BDF8",
-        "danger": "#F43F5E",
-        "success": "#10B981",
-        "isDark": true,
-        "vignette": 0.42
-      },
-      "atmosphere": "none",
-      "transitionIn": "dip_black",
-      "camera": {
-        "startScale": 1,
-        "endScale": 1.06
-      },
-      "narration": "At three oh eight in the morning, Devon messaged asking if we were finally safe. I wish I had said yes. Instead, I killed Nova's container halfway through a shadow test and let it restart. That is when I caught the bug that almost ruins every AI agent team on earth. A normal HTTP client retries by resending the exact same bytes and the exact same UUID. An autonomous language model does not think like a dumb retry wrapper. When Nova woke up from the crash, it re-read the invoice history, decided to try again, generated a brand-new random UUID, and politely changed the memo field to retry attempt two. To our payment server, both keys looked completely unique, and both fingerprints looked brand new. Our shiny idempotency shield sat wide open while the agent happily charged Sam twice. Non-deterministic brains break client-side keys.",
-      "durationInSeconds": 63.8,
-      "visual": {
-        "kind": "custom_tsx",
-        "data": {
-          "componentName": "LlmKeyDriftTwistScene",
-          "props": {},
-          "beats": [
-            {
-              "id": "b1",
-              "triggerPhrase": "three oh eight",
-              "atSec": 1,
-              "label": "03:08 AM — False Relief",
-              "sublabel": "One more crash test before approving"
-            },
-            {
-              "id": "b2",
-              "triggerPhrase": "killed Nova's container",
-              "atSec": 8.6,
-              "label": "Container Killed Mid-Flight",
-              "sublabel": "Agent wakes up and re-evaluates history"
-            },
-            {
-              "id": "b3",
-              "triggerPhrase": "normal HTTP client",
-              "atSec": 18,
-              "label": "Classic SDK Replays Identical UUID",
-              "sublabel": "Blocked cleanly by Shield 01"
-            },
-            {
-              "id": "b4",
-              "triggerPhrase": "brand-new random",
-              "atSec": 36.2,
-              "label": "LLM Key Drift Detected!",
-              "sublabel": "New uuid_c40b + mutated memo field"
-            },
-            {
-              "id": "b5",
-              "triggerPhrase": "happily charged Sam",
-              "atSec": 53.5,
-              "label": "Naive Shield Bypassed (2x Charge)",
-              "sublabel": "Non-deterministic agents break client UUIDs"
-            }
-          ]
-        }
-      },
-      "chapterIndex": 1,
-      "chapterTotal": 1,
-      "chapterTitle": "How an Autonomous AI Agent Almost Double-Charged 10,000 Customers"
-    },
-    {
-      "id": "agent_s06_determ_key",
-      "moodOverride": {
-        "canvas": "#0B131F",
-        "surface": "#132135",
-        "surfaceBorder": "#253D5E",
-        "ink": "#F8FAFC",
-        "muted": "#94A3B8",
-        "accent": "#38BDF8",
-        "secondary": "#818CF8",
-        "danger": "#F43F5E",
-        "success": "#10B981",
-        "isDark": true,
-        "vignette": 0.35
-      },
-      "atmosphere": "grid_dots",
-      "transitionIn": "dip_black",
-      "camera": {
-        "startScale": 1.04,
-        "endScale": 1
-      },
-      "narration": "Shield number two fixes that flaw permanently: never let a language model invent its own idempotency key. You strip key generation out of the prompt and move it straight inside the deterministic tool runtime. Whenever Nova requests a charge, the runtime ignores any random UUID or creative memo text the model wrote. Instead, it hashes strictly immutable business facts: the tenant ID, the invoice ID, the billing cycle, and the action version using SHA two fifty-six. Now Nova can crash five times, rewrite its reasoning in three different paragraphs, or swap models overnight. As long as it targets Sam's twenty twenty-six annual renewal, the runtime produces the exact same locked key down to the final bit. Randomness stays on the creative side of the wall; money stays strictly deterministic.",
-      "durationInSeconds": 57.6,
-      "visual": {
-        "kind": "custom_tsx",
-        "data": {
-          "componentName": "DeterministicKeyFunnelScene",
-          "props": {},
-          "beats": [
-            {
-              "id": "b1",
-              "triggerPhrase": "Shield number two",
-              "atSec": 0.8,
-              "label": "Shield 02: Deterministic Runtime",
-              "sublabel": "Remove key generation from LLM prompts"
-            },
-            {
-              "id": "b2",
-              "triggerPhrase": "strip key generation",
-              "atSec": 8.6,
-              "label": "Hard Runtime Boundary Wall",
-              "sublabel": "Strips random UUIDs and free-form memos"
-            },
-            {
-              "id": "b3",
-              "triggerPhrase": "hashes strictly immutable",
-              "atSec": 22.8,
-              "label": "SHA-256 of Business Facts",
-              "sublabel": "tenant_42 : inv_4182 : 2026-annual : v1"
-            },
-            {
-              "id": "b4",
-              "triggerPhrase": "crash five times",
-              "atSec": 35.5,
-              "label": "5 Crashes -> 1 Identical Hash",
-              "sublabel": "Every retry outputs k_8f3d91c2a7"
-            },
-            {
-              "id": "b5",
-              "triggerPhrase": "money stays strictly",
-              "atSec": 51,
-              "label": "Creativity Separated From Money",
-              "sublabel": "Zero key drift across model restarts"
-            }
-          ]
-        }
-      },
-      "chapterIndex": 1,
-      "chapterTotal": 1,
-      "chapterTitle": "How an Autonomous AI Agent Almost Double-Charged 10,000 Customers"
-    },
-    {
-      "id": "agent_s07_outbox",
-      "moodOverride": {
-        "canvas": "#0A111B",
-        "surface": "#141D2F",
-        "surfaceBorder": "#29395C",
-        "ink": "#F8FAFC",
-        "muted": "#94A3B8",
-        "accent": "#818CF8",
-        "secondary": "#38BDF8",
-        "danger": "#F43F5E",
-        "success": "#10B981",
-        "isDark": true,
-        "vignette": 0.35
-      },
-      "atmosphere": "grid_dots",
-      "transitionIn": "fade",
-      "camera": {
-        "startScale": 1,
-        "endScale": 1.03,
-        "startX": -12,
-        "endX": 12
-      },
-      "narration": "Now ask the next uncomfortable question. What if our server records intent, calls the bank successfully, and dies before marking Sam's invoice paid inside Postgres? That classic failure is called a dual write. Two separate systems cannot magically commit together without heavy, fragile locking. Shield number three eliminates the gap with the transactional outbox pattern. Inside one single Postgres ACID transaction, we mark the invoice pending and insert a charge intent row into an outbox table at the exact same instant. Either both rows save together, or neither exists. Then a change-data-capture worker like Debezium tails Postgres's write-ahead log and reliably streams every outbox intent onto our execution queue. It guarantees at-least-once delivery—and because shields one and two already locked the key, every downstream retry lands safely.",
-      "durationInSeconds": 59.7,
-      "visual": {
-        "kind": "custom_tsx",
-        "data": {
-          "componentName": "OutboxCdcFlowScene",
-          "props": {},
-          "beats": [
-            {
-              "id": "b1",
-              "triggerPhrase": "dual write",
-              "atSec": 12.2,
-              "label": "Dual Write Blind Spot",
-              "sublabel": "Bank paid while local DB stays unpaid"
-            },
-            {
-              "id": "b2",
-              "triggerPhrase": "Shield number three",
-              "atSec": 21.6,
-              "label": "Shield 03: Transactional Outbox",
-              "sublabel": "Atomic local boundary eliminates the gap"
-            },
-            {
-              "id": "b3",
-              "triggerPhrase": "exact same instant",
-              "atSec": 31.8,
-              "label": "One Postgres ACID Transaction",
-              "sublabel": "invoices + outbox commit or roll back together"
-            },
-            {
-              "id": "b4",
-              "triggerPhrase": "Debezium tails",
-              "atSec": 42.2,
-              "label": "Debezium WAL Streaming",
-              "sublabel": "Reliably feeds queue at-least-once"
-            },
-            {
-              "id": "b5",
-              "triggerPhrase": "every downstream retry",
-              "atSec": 53,
-              "label": "Effectively-Once Pipeline",
-              "sublabel": "At-least-once delivery + locked sink keys"
-            }
-          ]
-        }
-      },
-      "chapterIndex": 1,
-      "chapterTotal": 1,
-      "chapterTitle": "How an Autonomous AI Agent Almost Double-Charged 10,000 Customers"
-    },
-    {
-      "id": "agent_s08_fencing",
-      "moodOverride": {
-        "canvas": "#0B111C",
-        "surface": "#141D2E",
-        "surfaceBorder": "#293852",
-        "ink": "#F8FAFC",
-        "muted": "#94A3B8",
-        "accent": "#38BDF8",
-        "secondary": "#818CF8",
-        "danger": "#F43F5E",
-        "success": "#10B981",
-        "isDark": true,
-        "vignette": 0.35
-      },
-      "atmosphere": "none",
-      "transitionIn": "dip_black",
-      "camera": {
-        "startScale": 1,
-        "endScale": 1.04
-      },
-      "narration": "Even a clean queue still has one sneaky ghost lurking inside it: the zombie worker. Imagine Worker A grabs Sam's outbox job with a lock lease, then freezes for fourteen seconds during a garbage-collection pause. Seeing silence, the orchestrator assumes Worker A is dead and assigns Invoice four thousand one hundred eighty-two to Worker B. Worker B completes the job quickly. Then suddenly Worker A wakes up, still convinced it owns the lock, and tries to execute the stale work. Shield number four slams the door using fencing tokens. Every time a job is reassigned, our coordinator increments a monotonically rising epoch number—one, then two, then three. The downstream gate stores the highest epoch it has ever seen. When zombie Worker A arrives waving token one, the gate sees two already recorded and rejects it instantly.",
-      "durationInSeconds": 59.3,
-      "visual": {
-        "kind": "custom_tsx",
-        "data": {
-          "componentName": "FencingTokenGateScene",
-          "props": {},
-          "beats": [
-            {
-              "id": "b1",
-              "triggerPhrase": "zombie worker",
-              "atSec": 4.4,
-              "label": "Shield 04: Zombie Worker Threat",
-              "sublabel": "Delayed lock holder wakes up late"
-            },
-            {
-              "id": "b2",
-              "triggerPhrase": "freezes for fourteen",
-              "atSec": 12,
-              "label": "Worker A Paused 14s (GC)",
-              "sublabel": "Holds stale lease epoch = 1"
-            },
-            {
-              "id": "b3",
-              "triggerPhrase": "assigns Invoice",
-              "atSec": 21.8,
-              "label": "Worker B Assigned (Epoch 2)",
-              "sublabel": "Completes charge & bumps gate max to 2"
-            },
-            {
-              "id": "b4",
-              "triggerPhrase": "wakes up",
-              "atSec": 33,
-              "label": "Zombie A Resumes Execution",
-              "sublabel": "Tries to commit stale token = 1"
-            },
-            {
-              "id": "b5",
-              "triggerPhrase": "rejects it instantly",
-              "atSec": 53,
-              "label": "Blocked: 1 < 2 at Gatekeeper",
-              "sublabel": "Stale writes neutralized mathematically"
-            }
-          ]
-        }
-      },
-      "chapterIndex": 1,
-      "chapterTotal": 1,
-      "chapterTitle": "How an Autonomous AI Agent Almost Double-Charged 10,000 Customers"
-    },
-    {
-      "id": "agent_s09_breaker",
-      "moodOverride": {
-        "canvas": "#0C121D",
-        "surface": "#162033",
-        "surfaceBorder": "#2A3A57",
-        "ink": "#F8FAFC",
-        "muted": "#94A3B8",
-        "accent": "#F59E0B",
-        "secondary": "#38BDF8",
-        "danger": "#F43F5E",
-        "success": "#10B981",
-        "isDark": true,
-        "vignette": 0.35
-      },
+      "id": "ch07_s01",
       "atmosphere": "grid_dots",
       "transitionIn": "fade",
       "camera": {
         "startScale": 1,
         "endScale": 1.03
       },
-      "narration": "Technical correctness handles individual invoices; shield number five protects the whole business when reality invents a surprise we never imagined. We wrap Nova inside three hard blast-radius walls. First, a circuit breaker watches live timeout and error rates. If five-xx responses cross five percent over sixty seconds, the breaker snaps open automatically instead of chewing through all ten thousand customers. Second, a zero-tolerance duplicate detector pauses the entire batch the instant even one conflicting charge attempt appears. Third, a financial policy gate enforces human-in-the-loop approval for any autonomous run exceeding ten thousand dollars, backed by scoped read-only dry runs first. Remember: an AI agent should earn autonomy one bounded batch at a time, never hold the keys to the whole treasury unattended.",
-      "durationInSeconds": 54.3,
+      "narration": "Step back and admire our whiteboard now. Diffie-Hellman hides the traffic. X-five-oh-nine chains and public logs confirm CafePay's identity. A-E-S with G-C-M catches even one flipped bit. Cryptographically, it is a fortress — until Maya checks the clock while standing impatiently in the airport coffee line. Older T-L-S one point two bolted these pieces together cautiously, spending extra back-and-forth round trips over sluggish Wi-Fi while dragging along aging cipher options that nobody should ever touch anymore. Worse still, Eve discovered one final sneaky door right before encryption even begins. When Maya types bare cafepay dot com into her phone browser, old browsers knock on plain H-T-T-P first, handing Eve a golden chance to block the upgrade altogether. Let us close both gaps cleanly right now.",
+      "durationInSeconds": 53.1,
       "visual": {
-        "kind": "custom_tsx",
+        "kind": "milestone_card",
         "data": {
-          "componentName": "SafetyCircuitBreakerScene",
-          "props": {},
-          "beats": [
-            {
-              "id": "b1",
-              "triggerPhrase": "shield number five",
-              "atSec": 3,
-              "label": "Shield 05: Blast-Radius Controls",
-              "sublabel": "Protects the whole treasury from unknowns"
-            },
-            {
-              "id": "b2",
-              "triggerPhrase": "circuit breaker watches",
-              "atSec": 12.2,
-              "label": "5% Error Circuit Breaker",
-              "sublabel": "Snaps OPEN automatically before scaling harm"
-            },
-            {
-              "id": "b3",
-              "triggerPhrase": "duplicate detector",
-              "atSec": 26.8,
-              "label": "Zero-Tolerance Conflict Cap",
-              "sublabel": "One duplicate anomaly halts entire batch"
-            },
-            {
-              "id": "b4",
-              "triggerPhrase": "human-in-the-loop",
-              "atSec": 36.5,
-              "label": "$10,000+ Human Approval Gate",
-              "sublabel": "Scoped read-only dry run before release"
-            },
-            {
-              "id": "b5",
-              "triggerPhrase": "earn autonomy",
-              "atSec": 47,
-              "label": "Bounded Autonomy Wins",
-              "sublabel": "Agents never hold unattended treasury keys"
-            }
-          ]
+          "kicker": "Chapter 07 · Speed & First-Visit Safety",
+          "headline": "One round trip, zero HTTP fallback",
+          "accentWord": "One",
+          "subline": "TLS 1.3 slashes handshake latency to 1-RTT while HSTS Preload shuts down SSL stripping on visit number one.",
+          "timestampTag": "RFC 8446 · HSTS"
         }
       },
-      "chapterIndex": 1,
-      "chapterTotal": 1,
-      "chapterTitle": "How an Autonomous AI Agent Almost Double-Charged 10,000 Customers"
+      "chapterIndex": 7,
+      "chapterTotal": 8,
+      "chapterTitle": "TLS 1.3 (1-RTT) & HSTS Preload"
     },
     {
-      "id": "agent_s10_finale",
-      "moodOverride": {
-        "canvas": "#0A121B",
-        "surface": "#12202E",
-        "surfaceBorder": "#223D54",
-        "ink": "#F8FAFC",
-        "muted": "#94A3B8",
-        "accent": "#10B981",
-        "secondary": "#38BDF8",
-        "danger": "#F43F5E",
-        "success": "#10B981",
-        "isDark": true,
-        "vignette": 0.35
-      },
-      "atmosphere": "stars",
-      "transitionIn": "dip_black",
+      "id": "ch07_s02",
+      "atmosphere": "grid_dots",
+      "transitionIn": "slide_left",
       "camera": {
-        "startScale": 1.04,
-        "endScale": 1
+        "startScale": 1,
+        "endScale": 1.03
       },
-      "narration": "Three hours later, as pale morning light crept through my window, I finally clicked approve on batch eight eighty-four. Ten thousand renewals flowed straight through all five shields. Three hundred twelve network timeouts hit during peak morning traffic. Fourteen crashed workers restarted mid-flight. Every single retry replayed safely, zero zombie calls slipped through, and zero customers were double-charged. Sam paid four hundred ninety dollars once, got his receipt, and never even noticed the storm beneath the surface. Autonomous agents are incredible teammates—as long as your architecture assumes they will crash, retry, and surprise you. Now I am curious: if you woke up to that two fourteen AM approve button, which single guardrail would you refuse to ship without? Tell me down in the comments.",
-      "durationInSeconds": 54.7,
+      "narration": "Here is how T-L-S one point three streamlines the entire handshake down to one-R-T-T. In Flight One, Maya's browser stops negotiating politely over extra trips. Her ClientHello lists supported A-E-S G-C-M cipher suites and immediately predicts the elliptic curve group, sending her fresh ephemeral X-two-five-five-one-nine key share right on packet one. In Flight Two, CafePay picks its suite, attaches its own ephemeral key share, and both sides calculate the exact session keys instantly. Because those keys are already live, CafePay encrypts the rest of its response — its certificate, signature proof, and Finished message — hiding identity metadata from eavesdroppers on the router. Immediately after that single round trip finishes, Maya's encrypted twelve-dollar coffee payment flies safely across open Wi-Fi. One loophole remains before Flight One ever fires. If a user types bare cafepay dot com, plain H-T-T-P invites an S-S-L stripping attack where Eve silently blocks the redirect to H-T-T-P-S. Adding the H-S-T-S header — and baking domains into the browser H-S-T-S Preload list — forces H-T-T-P-S locally before a single packet leaves the phone.",
+      "durationInSeconds": 74.5,
       "visual": {
         "kind": "custom_tsx",
         "data": {
-          "componentName": "FullCircleFinaleScene",
+          "componentName": "Tls13HandshakeScene",
           "props": {},
           "beats": [
             {
-              "id": "b1",
-              "triggerPhrase": "finally clicked approve",
-              "atSec": 5.5,
-              "label": "Batch #884 Approved Safely",
-              "sublabel": "10,000 renewals processed cleanly"
+              "id": "ch07_b1",
+              "triggerPhrase": "ClientHello lists supported",
+              "atSec": 10.9,
+              "label": "Flight 1: ClientHello + X25519 key_share sent upfront",
+              "sublabel": "Browser guesses the elliptic curve group on trip one",
+              "status": "accent"
             },
             {
-              "id": "b2",
-              "triggerPhrase": "three hundred twelve",
-              "atSec": 14.8,
-              "label": "312 Timeouts & 14 Crashes Absorbed",
-              "sublabel": "0 double charges · $0.00 leaked"
+              "id": "ch07_b2",
+              "triggerPhrase": "CafePay picks its",
+              "atSec": 22.7,
+              "label": "Flight 2: ServerHello + encrypted Certificate & Verify",
+              "sublabel": "Both sides derive session keys immediately at 1-RTT",
+              "status": "success"
             },
             {
-              "id": "b3",
-              "triggerPhrase": "paid four hundred",
-              "atSec": 26.8,
-              "label": "Sam Charged $490.00 Once",
-              "sublabel": "Never noticed the storm underneath"
+              "id": "ch07_b3",
+              "triggerPhrase": "single round trip",
+              "atSec": 44.5,
+              "label": "Encrypted POST /pay $12.00 flows right after 1-RTT",
+              "sublabel": "Zero wasted trips across high-latency airport Wi-Fi",
+              "status": "success"
             },
             {
-              "id": "b4",
-              "triggerPhrase": "assumes they will",
-              "atSec": 36.5,
-              "label": "All 5 Shields Active in Prod",
-              "sublabel": "Design for crashes, retries, and drift"
-            },
-            {
-              "id": "b5",
-              "triggerPhrase": "single guardrail would",
-              "atSec": 46,
-              "label": "Viewer Question",
-              "sublabel": "Which guardrail is non-negotiable for you?"
+              "id": "ch07_b4",
+              "triggerPhrase": "Preload list",
+              "atSec": 68.5,
+              "label": "HSTS Preload blocks plain-HTTP SSL stripping",
+              "sublabel": "Browser upgrades to HTTPS locally before touching Wi-Fi",
+              "status": "success"
             }
           ]
         }
       },
-      "chapterIndex": 1,
-      "chapterTotal": 1,
-      "chapterTitle": "How an Autonomous AI Agent Almost Double-Charged 10,000 Customers"
+      "chapterIndex": 7,
+      "chapterTotal": 8,
+      "chapterTitle": "TLS 1.3 (1-RTT) & HSTS Preload"
+    },
+    {
+      "id": "ch07_s03",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Put the old handshake and the modern one side by side and the difference jumps right off the board. T-L-S one point two normally needed two-R-T-T before a single byte of protected application data could leave Maya's phone. On slow airport or mobile networks where one round trip can take a hundred milliseconds, that wasted trip made secure websites feel noticeably sluggish. T-L-S one point three cuts handshake overhead straight down to one-R-T-T, trimming setup wait time right in half while throwing out broken historical luggage like R-C-four, three-D-E-S, and static R-S-A key transport forever. Security got simpler, faster, and dramatically harder to misconfigure at the exact same time. Pair that lean handshake with H-S-T-S Preload hardcoded directly inside the browser binary, and even Maya's very first visit to cafepay dot com skips insecure plain H-T-T-P completely, leaving Eve zero room on the wire to strip the green padlock away.",
+      "durationInSeconds": 63.6,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "stat_drop",
+          "title": "Handshake trips cut in half by TLS 1.3",
+          "accentWord": "half",
+          "subtitle": "Less latency on airport Wi-Fi, legacy ciphers deleted, and HSTS Preload closes visit-one SSL stripping",
+          "fromValue": "2-RTT",
+          "fromLabel": "TLS 1.2 · Extra trip + legacy ciphers",
+          "toValue": "1-RTT",
+          "toLabel": "TLS 1.3 · Modern AEAD + HSTS Preload",
+          "dropBeatId": "ch07_s03_b2",
+          "beats": [
+            {
+              "id": "ch07_s03_b1",
+              "triggerPhrase": "needed two-R-T-T",
+              "atSec": 10.1,
+              "label": "TLS 1.2 required 2 round trips before app data",
+              "status": "accent"
+            },
+            {
+              "id": "ch07_s03_b2",
+              "triggerPhrase": "straight down to",
+              "atSec": 29,
+              "label": "TLS 1.3 slashes setup latency down to 1-RTT",
+              "status": "success"
+            },
+            {
+              "id": "ch07_s03_b3",
+              "triggerPhrase": "broken historical luggage",
+              "atSec": 34.9,
+              "label": "RC4, 3DES, and static RSA removed forever",
+              "status": "accent"
+            },
+            {
+              "id": "ch07_s03_b4",
+              "triggerPhrase": "hardcoded directly inside",
+              "atSec": 48.7,
+              "label": "HSTS Preload shuts down first-visit SSL stripping",
+              "status": "success"
+            }
+          ]
+        }
+      },
+      "chapterIndex": 7,
+      "chapterTotal": 8,
+      "chapterTitle": "TLS 1.3 (1-RTT) & HSTS Preload"
+    },
+    {
+      "id": "ch08_s01",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "This is the moment everything finally clicks into one single picture. Back at Gate B-fourteen, Maya spent this whole story watching naive defenses shatter one by one: plain H-T-T-P postcards, stolen symmetric keys, split Diffie-Hellman tunnels, self-signed counterfeit passports, silent bit flips, bloated handshakes, and bare H-T-T-P redirects. Now every proven fix sits wired together cleanly on the exact same airport whiteboard. Maya raises her phone, checks her coffee order one last time, and taps Pay for that twelve-dollar iced oat latte. At that very instant, Eve stops taking turns politely and throws all three of her nastiest attacks across the free airport Wi-Fi simultaneously. Let us run the live stress test right now and watch every single layer earn its place.",
+      "durationInSeconds": 51.8,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "Chapter 08 · Final Stress Test",
+          "headline": "Three live attacks. Zero cracked packets.",
+          "accentWord": "Zero",
+          "subline": "Sniffing, tampering, and impersonation hit the complete HTTPS stack simultaneously while Maya pays $12.",
+          "timestampTag": "FULL STACK"
+        }
+      },
+      "chapterIndex": 8,
+      "chapterTotal": 8,
+      "chapterTitle": "Live 3-Attack Stress Test & Synthesis"
+    },
+    {
+      "id": "ch08_s02",
+      "atmosphere": "grid_dots",
+      "transitionIn": "slide_left",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Fire all three attacks together right now. Attack One is classic Wi-Fi sniffing: Eve listens silently to every frame crossing the router, hoping to scoop up card digits and archive the capture for later cracking. Ephemeral Diffie-Hellman paired with A-E-S G-C-M turns the whole wire into meaningless random noise, and because those throwaway session keys evaporate afterward, even stealing CafePay's private signing key next year unlocks zero bytes of today's recording. Attack Two is live tampering: Eve reaches into the stream and flips a single blind bit inside Maya's encrypted payment packet hoping to bend the final bill. Instantly, the one-twenty-eight-bit G-C-M authentication tag fails verification and CafePay drops the corrupted packet cold. Attack Three is a fake CafePay server plus a downgrade attempt: Eve flashes a forged passport and tries steering Maya back onto plain H-T-T-P. H-S-T-S Preload blocks plaintext before packet one leaves her phone, while the X-five-oh-nine trust chain and Certificate Transparency logs slam the fake certificate down. Zero of three succeed, and Maya's twelve-dollar iced oat latte clears safely!",
+      "durationInSeconds": 73.2,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "LiveStressTestFinaleScene",
+          "props": {},
+          "beats": [
+            {
+              "id": "ch08_b1",
+              "triggerPhrase": "classic Wi-Fi sniffing",
+              "atSec": 4.2,
+              "label": "Attack 1 blocked: Wi-Fi sniffing sees random noise only",
+              "sublabel": "ECDHE forward secrecy protects today and past captures",
+              "status": "success"
+            },
+            {
+              "id": "ch08_b2",
+              "triggerPhrase": "is live tampering",
+              "atSec": 30.7,
+              "label": "Attack 2 blocked: 1-bit flip caught by 128-bit GCM tag",
+              "sublabel": "Tampered packet dropped instantly before reaching ledger",
+              "status": "success"
+            },
+            {
+              "id": "ch08_b3",
+              "triggerPhrase": "fake CafePay server",
+              "atSec": 49.2,
+              "label": "Attack 3 blocked: fake server + HTTP downgrade rejected",
+              "sublabel": "HSTS Preload + X.509 Chain + CT SCT stop impersonation",
+              "status": "success"
+            },
+            {
+              "id": "ch08_b4",
+              "triggerPhrase": "clears safely",
+              "atSec": 71.8,
+              "label": "Result: $0 stolen · $12.00 iced oat latte paid safely!",
+              "sublabel": "Complete TLS 1.3 stack holds under simultaneous attack",
+              "status": "success"
+            }
+          ]
+        }
+      },
+      "chapterIndex": 8,
+      "chapterTotal": 8,
+      "chapterTitle": "Live 3-Attack Stress Test & Synthesis"
+    },
+    {
+      "id": "ch08_s03",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Keep this five-line map in your head and H-T-T-P-S will never feel like black magic again. Confidentiality comes from ephemeral Diffie-Hellman and A-E-S G-C-M turning every postcard into unreadable noise. Integrity comes from the one-twenty-eight-bit G-C-M tag that drops a packet after even one single flipped bit. Authenticity comes from X-five-oh-nine chains and public Certificate Transparency logs proving CafePay is genuinely CafePay, never Eve. Forward secrecy comes from throwaway session keys that vanish when the latte clears, guarding recorded history against future leaks. And H-S-T-S Preload locks the front door locally before packet one ever touches open airport Wi-Fi. Every single one of those defenses happened in one quick round trip while Maya waited at the counter. So the next time your phone connects to free public Wi-Fi and you spot that tiny padlock, picture the paint beakers, the chain, the tag, and smile — your coffee just went through safely.",
+      "durationInSeconds": 64,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "The Complete HTTPS Mental Model",
+          "lines": [
+            {
+              "text": "Confidentiality — ECDHE + AES-GCM hide every byte.",
+              "accentWord": "Confidentiality",
+              "size": "large",
+              "tone": "ink",
+              "beatId": "ch08_s03_b1"
+            },
+            {
+              "text": "Integrity — 128-bit GCM tags drop any flipped bit.",
+              "accentWord": "Integrity",
+              "size": "large",
+              "tone": "ink",
+              "beatId": "ch08_s03_b2"
+            },
+            {
+              "text": "Authenticity — X.509 chains + CT logs prove who answers.",
+              "accentWord": "Authenticity",
+              "size": "large",
+              "tone": "ink",
+              "beatId": "ch08_s03_b3"
+            },
+            {
+              "text": "Forward Secrecy — Ephemeral keys protect past captures.",
+              "accentWord": "Forward",
+              "size": "large",
+              "tone": "accent",
+              "beatId": "ch08_s03_b4"
+            },
+            {
+              "text": "HSTS Preload — HTTPS before packet one leaves your phone.",
+              "accentWord": "HSTS",
+              "size": "large",
+              "tone": "success",
+              "beatId": "ch08_s03_b5"
+            }
+          ],
+          "footerNote": "Maya paid $12.00 · Eve stole $0.00 · All inside 1-RTT TLS 1.3.",
+          "beats": [
+            {
+              "id": "ch08_s03_b1",
+              "triggerPhrase": "Confidentiality comes from",
+              "atSec": 6.7,
+              "label": "1. Confidentiality",
+              "status": "accent"
+            },
+            {
+              "id": "ch08_s03_b2",
+              "triggerPhrase": "Integrity comes from",
+              "atSec": 12.6,
+              "label": "2. Integrity",
+              "status": "accent"
+            },
+            {
+              "id": "ch08_s03_b3",
+              "triggerPhrase": "Authenticity comes from",
+              "atSec": 19.7,
+              "label": "3. Authenticity",
+              "status": "accent"
+            },
+            {
+              "id": "ch08_s03_b4",
+              "triggerPhrase": "Forward secrecy comes",
+              "atSec": 26.9,
+              "label": "4. Forward Secrecy",
+              "status": "accent"
+            },
+            {
+              "id": "ch08_s03_b5",
+              "triggerPhrase": "Preload locks the",
+              "atSec": 35.7,
+              "label": "5. HSTS Preload",
+              "status": "success"
+            }
+          ]
+        }
+      },
+      "chapterIndex": 8,
+      "chapterTotal": 8,
+      "chapterTitle": "Live 3-Attack Stress Test & Synthesis"
     }
   ]
 }

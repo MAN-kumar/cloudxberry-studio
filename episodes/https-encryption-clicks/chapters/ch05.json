@@ -1,0 +1,224 @@
+{
+  "chapterIndex": 5,
+  "chapterTitle": "Certificates, CAs & Chain of Trust",
+  "scenes": [
+    {
+      "id": "ch05_s01",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Back at Gate B-fourteen, Maya stares at the green padlock from Chapter Four and feels briefly relieved. Wait a second. That padlock fooled us. Over on the open airport Wi-Fi router, Eve is still sitting comfortably right between two encrypted tunnels, reading every word of Maya's twelve-dollar iced oat latte order, editing the receipt amount, and sealing it right back up. The paint-mixing math solved secrecy from a passive listener, yet it never solved identity. Talking privately to a stranger in a ski mask is still a disaster. So before we touch another lock, Maya needs an answer to one simple question. When CafePay answers across open airport Wi-Fi, who actually vouches that this server is really CafePay and not Eve wearing a clever disguise?",
+      "durationInSeconds": 53.1,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "Chapter 05 · Identity & PKI",
+          "headline": "Who vouches for CafePay's identity?",
+          "accentWord": "vouches",
+          "subline": "X.509 certificates, the three-tier trust chain, and public Certificate Transparency logs stop Eve's fake server.",
+          "timestampTag": "PKI & CT"
+        }
+      }
+    },
+    {
+      "id": "ch05_s02",
+      "atmosphere": "grid_dots",
+      "transitionIn": "slide_left",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Let us break the naive fix first. Suppose CafePay simply writes an X-five-oh-nine certificate — a digital passport binding its domain name to its public key — and signs that passport itself. Seconds later, Eve mints a forged self-signed certificate claiming she is cafepay dot com, slaps it onto the router, and smiles. Anyone can vouch for themselves, so self-signing fails immediately. That is why Maya's phone operating system ships with a curated trust store containing offline Root Certificate Authorities, locked safely inside physical vaults away from the live internet. Instead of exposing the Root key daily, that Root signs an Intermediate Certificate Authority, and the Intermediate signs CafePay's everyday leaf certificate. CafePay then proves live ownership by signing the handshake transcript with its matching private key. When Maya's phone rejects Eve's fake, Eve hits a bright red authority error. Wait — what if a rogue authority secretly misissues a real-looking certificate for CafePay? Public Certificate Transparency logs fix that too, demanding an append-only Signed Certificate Timestamp, called an S-C-T, before Maya's phone ever trusts the leaf.",
+      "durationInSeconds": 74.9,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "CertificateChainScene",
+          "props": {},
+          "beats": [
+            {
+              "id": "ch05_b1",
+              "triggerPhrase": "forged self-signed certificate",
+              "atSec": 15.5,
+              "label": "Break it: Eve sends a forged self-signed certificate",
+              "sublabel": "Anyone can vouch for themselves — rejected immediately",
+              "status": "danger"
+            },
+            {
+              "id": "ch05_b2",
+              "triggerPhrase": "Root Certificate Authorities",
+              "atSec": 32.4,
+              "label": "OS Trust Store anchors offline Root CAs",
+              "sublabel": "Pre-installed roots stay offline away from everyday traffic",
+              "status": "accent"
+            },
+            {
+              "id": "ch05_b3",
+              "triggerPhrase": "Intermediate Certificate Authority",
+              "atSec": 42.4,
+              "label": "Root -> Intermediate -> Leaf X.509 chain verified",
+              "sublabel": "Server proves live ownership by signing the handshake transcript",
+              "status": "success"
+            },
+            {
+              "id": "ch05_b4",
+              "triggerPhrase": "Signed Certificate Timestamp",
+              "atSec": 68.9,
+              "label": "Public CT log stamps an append-only SCT receipt",
+              "sublabel": "Missing SCT proof blocks silent rogue issuance",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch05_s03",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Zoom into how Certificate Transparency keeps even trusted authorities honest. Suppose a rogue authority somewhere gets compromised and quietly stamps a counterfeit certificate for cafepay dot com. Under the old web, nobody noticed until real money disappeared. Today, before a leaf certificate counts as valid, the issuing authority submits it to public append-only Certificate Transparency logs. Those logs work like a permanent cryptographic ledger where entries can only be added, never erased or secretly rewritten after the fact. Once the certificate is recorded, the log hands back a cryptographic receipt called an S-C-T — proof that the whole world can audit that issuance right now. CafePay's real security team monitors those logs and spots any bogus domain entry within hours. Meanwhile, Maya's phone demands valid S-C-T receipts right inside the handshake. Without public proof stamped on the ledger, even a perfectly signed fake certificate gets stopped dead at the airport gate.",
+      "durationInSeconds": 64,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "Certificate Transparency catches rogue CAs",
+          "accentWord": "catches",
+          "nodes": [
+            {
+              "id": "rogue_ca",
+              "label": "Rogue CA",
+              "sublabel": "Fake cafepay.com",
+              "x": 260,
+              "y": 250,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "ch05_s03_b1",
+              "dangerBeatId": "ch05_s03_b1"
+            },
+            {
+              "id": "ca_issuer",
+              "label": "Trusted CA",
+              "sublabel": "Valid Issuance",
+              "x": 260,
+              "y": 520,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "ch05_s03_b2"
+            },
+            {
+              "id": "ct_log",
+              "label": "CT Public Log",
+              "sublabel": "Append-Only Ledger",
+              "x": 620,
+              "y": 385,
+              "shape": "cylinder",
+              "initialState": "idle",
+              "revealBeatId": "ch05_s03_b2"
+            },
+            {
+              "id": "sct_receipt",
+              "label": "SCT Receipt",
+              "sublabel": "Signed Timestamp",
+              "x": 980,
+              "y": 385,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "ch05_s03_b3",
+              "fixBeatId": "ch05_s03_b3"
+            },
+            {
+              "id": "maya_phone",
+              "label": "Maya's Phone",
+              "sublabel": "Demands Valid SCT",
+              "x": 1340,
+              "y": 385,
+              "shape": "box",
+              "initialState": "idle",
+              "revealBeatId": "ch05_s03_b4",
+              "fixBeatId": "ch05_s03_b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e_rogue_ct",
+              "from": "rogue_ca",
+              "to": "ct_log",
+              "label": "Exposed Fake",
+              "animated": true,
+              "revealBeatId": "ch05_s03_b1",
+              "status": "danger"
+            },
+            {
+              "id": "e_ca_ct",
+              "from": "ca_issuer",
+              "to": "ct_log",
+              "label": "Submit Cert",
+              "animated": true,
+              "revealBeatId": "ch05_s03_b2",
+              "status": "active"
+            },
+            {
+              "id": "e_ct_sct",
+              "from": "ct_log",
+              "to": "sct_receipt",
+              "label": "Audit Stamp",
+              "animated": true,
+              "revealBeatId": "ch05_s03_b3",
+              "status": "success"
+            },
+            {
+              "id": "e_sct_maya",
+              "from": "sct_receipt",
+              "to": "maya_phone",
+              "label": "SCT Proof",
+              "animated": true,
+              "revealBeatId": "ch05_s03_b4",
+              "status": "success"
+            }
+          ],
+          "beats": [
+            {
+              "id": "ch05_s03_b1",
+              "triggerPhrase": "rogue authority somewhere",
+              "atSec": 5,
+              "label": "Attack: compromised CA stamps a fake cert",
+              "focusNodeId": "rogue_ca",
+              "status": "danger"
+            },
+            {
+              "id": "ch05_s03_b2",
+              "triggerPhrase": "append-only Certificate Transparency",
+              "atSec": 21.8,
+              "label": "Public CT log records every issuance permanently",
+              "focusNodeId": "ct_log",
+              "status": "accent"
+            },
+            {
+              "id": "ch05_s03_b3",
+              "triggerPhrase": "cryptographic receipt called",
+              "atSec": 37,
+              "label": "Log issues signed SCT timestamp receipt",
+              "focusNodeId": "sct_receipt",
+              "status": "success"
+            },
+            {
+              "id": "ch05_s03_b4",
+              "triggerPhrase": "valid S-C-T receipts",
+              "atSec": 52.1,
+              "label": "Maya's browser rejects certs missing SCTs",
+              "focusNodeId": "maya_phone",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

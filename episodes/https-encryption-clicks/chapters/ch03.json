@@ -1,0 +1,218 @@
+{
+  "chapterIndex": 3,
+  "chapterTitle": "Diffie-Hellman & Forward Secrecy",
+  "scenes": [
+    {
+      "id": "ch03_s01",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Here is the riddle that broke Maya's brain at Gate B14. Imagine Eve is sitting quietly on Free Airport Wi-Fi recording every single byte Maya and CafePay ever exchange. Can two total strangers agree on one identical secret key right in front of Eve without sending the secret itself? It sounds like magic, yet two researchers named Whitfield Diffie and Martin Hellman solved it with one-way math that behaves just like stirring paint. Even better, suppose Eve keeps those recorded Wi-Fi packets on a hard drive for five years, waiting to hack CafePay later. If the key were permanent, one future leak would unlock every single old latte. So modern connections add a second clever twist: mix a brand-new key per visit, then destroy it.",
+      "durationInSeconds": 53.1,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "CHAPTER 03 · DIFFIE-HELLMAN & ECDHE",
+          "headline": "Mixing Secrets in Plain Sight",
+          "accentWord": "Plain Sight",
+          "subline": "Two strangers derive the exact same key openly — then shred it when Maya finishes checkout.",
+          "timestampTag": "06:16"
+        }
+      }
+    },
+    {
+      "id": "ch03_s02",
+      "atmosphere": "grid_dots",
+      "transitionIn": "slide_left",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Picture four glass beakers lined up on our whiteboard. First, Maya and CafePay loudly agree on one shared starting color right over airport Wi-Fi: bright yellow. Eve writes down yellow in her notebook, and nobody cares. Next, each side picks a private color and never tells a single soul. Maya pours secret red into yellow and stirs up orange. CafePay pours secret blue into yellow and stirs up teal. Now comes the genius swap. Maya sends her orange mixture straight across Free Airport Wi-Fi, while CafePay sends teal right back the other way. Eve intercepts both jars, staring closely at yellow, orange, and teal. Because stirring paint is effortless forward and brutally hard to un-mix backward, Eve cannot recover Maya's hidden red or CafePay's hidden blue. Finally, Maya pours her hidden red into CafePay's teal, and CafePay pours its hidden blue into Maya's orange. Yellow plus red plus blue produces the exact same muddy brown secret key on both ends. Passive Eve gets completely locked out without that final brown key ever crossing the open air.",
+      "durationInSeconds": 74.5,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "DiffieHellmanBeakersScene",
+          "props": {
+            "chapter": 3,
+            "publicColor": "Yellow",
+            "mayaSecret": "Red",
+            "serverSecret": "Blue",
+            "group": "X25519"
+          },
+          "beats": [
+            {
+              "id": "ch03_s02_b1",
+              "triggerPhrase": "shared starting color",
+              "atSec": 7.1,
+              "label": "Shared public base color: Yellow",
+              "sublabel": "Public parameters are safe for Eve to read openly",
+              "status": "neutral"
+            },
+            {
+              "id": "ch03_s02_b2",
+              "triggerPhrase": "private color and",
+              "atSec": 17.2,
+              "label": "Private secrets stay off the wire",
+              "sublabel": "Maya mixes Red → Orange; CafePay mixes Blue → Teal",
+              "status": "accent"
+            },
+            {
+              "id": "ch03_s02_b3",
+              "triggerPhrase": "the genius swap",
+              "atSec": 29.8,
+              "label": "Swap Orange and Teal on open Wi-Fi",
+              "sublabel": "One-way math prevents Eve from un-mixing either secret",
+              "status": "danger"
+            },
+            {
+              "id": "ch03_s02_b4",
+              "triggerPhrase": "same muddy brown",
+              "atSec": 63.9,
+              "label": "Identical final secret key derived!",
+              "sublabel": "The shared key itself never travels across the network",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch03_s03",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Real browsers swap paint buckets using sleek elliptic-curve math rather than giant prime numbers, most commonly a fast curve called X-two-five-five-one-nine. And in T-L-S one point three, that key exchange is strictly ephemeral, meaning every single visit spins up a brand-new disposable pair of keys. Walk the full four-step loop on our canvas. Step one: Maya and CafePay each generate brand-new temporary private secrets inside memory right before the latte order. Step two: they swap only their public mixtures openly across the airport router and derive the matching session key. Step three: that fresh key drives super-fast A-E-S to encrypt the twelve-dollar checkout. Step four: the very instant Maya gets her receipt, both sides shred those temporary secrets straight out of memory. Even if Eve steals CafePay's main server key next year, all her saved airport recordings stay permanently dark forever. That remarkable shield is called forward secrecy.",
+      "durationInSeconds": 62.7,
+      "visual": {
+        "kind": "living_canvas",
+        "data": {
+          "title": "Ephemeral X25519 lifecycle (Forward Secrecy)",
+          "accentWord": "Forward Secrecy",
+          "nodes": [
+            {
+              "id": "generate",
+              "label": "1. Generate",
+              "sublabel": "Fresh X25519 pair",
+              "x": 430,
+              "y": 260,
+              "shape": "box",
+              "initialState": "active",
+              "revealBeatId": "ch03_s03_b1"
+            },
+            {
+              "id": "mix",
+              "label": "2. Mix Shares",
+              "sublabel": "ECDHE public swap",
+              "x": 1170,
+              "y": 260,
+              "shape": "box",
+              "initialState": "active",
+              "revealBeatId": "ch03_s03_b2"
+            },
+            {
+              "id": "encrypt",
+              "label": "3. Encrypt $12",
+              "sublabel": "Fast AES session key",
+              "x": 1170,
+              "y": 520,
+              "shape": "box",
+              "initialState": "success",
+              "revealBeatId": "ch03_s03_b3"
+            },
+            {
+              "id": "shred",
+              "label": "4. Shred Keys",
+              "sublabel": "Wiped from RAM",
+              "x": 430,
+              "y": 520,
+              "shape": "pill",
+              "initialState": "idle",
+              "revealBeatId": "ch03_s03_b4",
+              "fixBeatId": "ch03_s03_b4"
+            }
+          ],
+          "edges": [
+            {
+              "id": "e_gen_mix",
+              "from": "generate",
+              "to": "mix",
+              "label": "public share",
+              "animated": true,
+              "revealBeatId": "ch03_s03_b2",
+              "status": "active"
+            },
+            {
+              "id": "e_mix_enc",
+              "from": "mix",
+              "to": "encrypt",
+              "label": "shared secret",
+              "animated": true,
+              "revealBeatId": "ch03_s03_b3",
+              "status": "success"
+            },
+            {
+              "id": "e_enc_shred",
+              "from": "encrypt",
+              "to": "shred",
+              "label": "checkout done",
+              "animated": true,
+              "revealBeatId": "ch03_s03_b4",
+              "status": "danger"
+            },
+            {
+              "id": "e_shred_gen",
+              "from": "shred",
+              "to": "generate",
+              "label": "next session",
+              "animated": true,
+              "revealBeatId": "ch03_s03_b4",
+              "status": "normal"
+            }
+          ],
+          "beats": [
+            {
+              "id": "ch03_s03_b1",
+              "triggerPhrase": "brand-new temporary private",
+              "atSec": 25.2,
+              "label": "1. Generate fresh X25519 keys",
+              "focusNodeId": "generate",
+              "status": "accent"
+            },
+            {
+              "id": "ch03_s03_b2",
+              "triggerPhrase": "swap only their",
+              "atSec": 31.1,
+              "label": "2. Exchange public shares openly",
+              "focusNodeId": "mix",
+              "status": "accent"
+            },
+            {
+              "id": "ch03_s03_b3",
+              "triggerPhrase": "drives super-fast",
+              "atSec": 39.9,
+              "label": "3. Encrypt the $12 checkout",
+              "focusNodeId": "encrypt",
+              "status": "success"
+            },
+            {
+              "id": "ch03_s03_b4",
+              "triggerPhrase": "shred those temporary",
+              "atSec": 47.9,
+              "label": "4. Shred keys → Forward Secrecy",
+              "focusNodeId": "shred",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

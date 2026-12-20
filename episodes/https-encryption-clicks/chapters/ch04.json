@@ -1,0 +1,162 @@
+{
+  "chapterIndex": 4,
+  "chapterTitle": "The Man-in-the-Middle Split",
+  "scenes": [
+    {
+      "id": "ch04_s01",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "For about ten glorious seconds at Gate B14, Maya genuinely feels unstoppable. Her phone is no longer broadcasting plain postcards. It is no longer mailing a secret key across open air. It just ran Diffie-Hellman over Free Airport Wi-Fi, mixed a disposable shared secret that vanishes after checkout, and snapped a neat green padlock over her twelve-dollar oat latte. Against a quiet eavesdropper who only sits back and watches packets roll by, that design truly works. There is just one fatal assumption hiding right underneath the math. Maya imagined Eve silently taking notes in the back row. On public Wi-Fi, Eve does not just watch the router. Eve controls the entire router. And now she is about to split Diffie-Hellman right down the middle.",
+      "durationInSeconds": 52.7,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "CHAPTER 04 · ACTIVE INTERCEPTION",
+          "headline": "The Man-in-the-Middle Split",
+          "accentWord": "Split",
+          "subline": "Eve defeats naive Diffie-Hellman by standing in the center and running two separate locked tunnels.",
+          "timestampTag": "09:27"
+        }
+      }
+    },
+    {
+      "id": "ch04_s02",
+      "atmosphere": "grid_dots",
+      "transitionIn": "slide_left",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Watch Eve dismantle unauthenticated Diffie-Hellman without breaking a single equation. When Maya sends her orange mixture toward CafePay dot com, Eve catches it right at the airport router and drops it in her pocket. She never passes it onward. Instead, Eve pretends to be CafePay and hands Maya her own fake teal mixture. Meanwhile, on the far side, Eve pretends to be Maya and completes a totally different color mix with the real CafePay server. Look closely at our whiteboard now. There is no single private tunnel anywhere here. Eve just built two completely separate locked tunnels: Key A linking Maya to Eve, and Key B linking Eve to CafePay. Both screens happily display a reassuring green padlock. Maya encrypts her twelve-dollar latte under Key A and sends it off across the airport. Eve unlocks it cleanly inside her laptop, rewrites twelve dollars into twelve hundred dollars, locks the forged order under Key B, and forwards it onward to CafePay. Zero math was ever cracked, yet Maya still got completely robbed.",
+      "durationInSeconds": 72.4,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "MitmExchangeAttackScene",
+          "props": {
+            "chapter": 4,
+            "tunnelLeft": "KEY A (Maya ↔ Eve)",
+            "tunnelRight": "KEY B (Eve ↔ CafePay)",
+            "tamperedAmount": "$1,200.00"
+          },
+          "beats": [
+            {
+              "id": "ch04_s02_b1",
+              "triggerPhrase": "catches it right",
+              "atSec": 8.8,
+              "label": "Eve intercepts Maya's public share",
+              "sublabel": "Active router attacker drops the real message mid-flight",
+              "status": "danger"
+            },
+            {
+              "id": "ch04_s02_b2",
+              "triggerPhrase": "two completely separate",
+              "atSec": 38.7,
+              "label": "Two locked tunnels: Key A and Key B",
+              "sublabel": "Maya locks with Eve; Eve re-locks with the real CafePay",
+              "status": "danger"
+            },
+            {
+              "id": "ch04_s02_b3",
+              "triggerPhrase": "unlocks it cleanly",
+              "atSec": 56.3,
+              "label": "Eve decrypts and edits $12 → $1,200",
+              "sublabel": "Not a single equation broke — Eve just stood in the middle",
+              "status": "danger"
+            },
+            {
+              "id": "ch04_s02_b4",
+              "triggerPhrase": "zero math was",
+              "atSec": 67.2,
+              "label": "Need proof of WHO holds the other key",
+              "sublabel": "Secrecy without verified identity locks you in with Eve",
+              "status": "accent"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch04_s03",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Pause and let that lesson burn into memory, because most people deeply misunderstand what a green padlock actually promises. Diffie-Hellman is brilliant at one job: hiding your paint mixture from a quiet listener watching the wire. What it completely ignores is identity. There is no face, no passport, and no official signature attached to the beaker arriving over airport Wi-Fi. Anyone sitting right between you and your coffee shop can cheerfully offer to mix paint with both sides at once. And the result is darkly funny: your phone proudly builds an unbreakable encrypted vault directly with the attacker sitting right behind you. Encryption without identity just locks you inside a soundproof room with Eve. So before Maya pours a single drop of color, her phone needs an answer to a brand-new question: how can she prove beyond a shadow of a doubt who actually owns CafePay dot com?",
+      "durationInSeconds": 62.7,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "THE MISSING PIECE",
+          "lines": [
+            {
+              "text": "Diffie-Hellman stops passive listeners.",
+              "accentWord": "passive",
+              "size": "large",
+              "tone": "success",
+              "beatId": "ch04_s03_b1"
+            },
+            {
+              "text": "It never checks who holds the other beaker.",
+              "accentWord": "never checks",
+              "size": "medium",
+              "tone": "muted",
+              "beatId": "ch04_s03_b2"
+            },
+            {
+              "text": "Encryption without identity locks you in with Eve.",
+              "accentWord": "identity",
+              "size": "hero",
+              "tone": "danger",
+              "beatId": "ch04_s03_b3"
+            },
+            {
+              "text": "Next: prove who truly owns CafePay.com.",
+              "accentWord": "prove",
+              "size": "medium",
+              "tone": "accent",
+              "beatId": "ch04_s03_b4"
+            }
+          ],
+          "footerNote": "LESSON: A PADLOCK MEANS NOTHING UNTIL YOU VERIFY WHO HANDED YOU THE KEY",
+          "beats": [
+            {
+              "id": "ch04_s03_b1",
+              "triggerPhrase": "hiding your paint",
+              "atSec": 10.5,
+              "label": "Secrecy against passive eavesdropping",
+              "status": "success"
+            },
+            {
+              "id": "ch04_s03_b2",
+              "triggerPhrase": "completely ignores is",
+              "atSec": 16,
+              "label": "Zero identity check on key exchange",
+              "status": "neutral"
+            },
+            {
+              "id": "ch04_s03_b3",
+              "triggerPhrase": "encryption without identity",
+              "atSec": 42.9,
+              "label": "Locked inside a vault with Eve",
+              "status": "danger"
+            },
+            {
+              "id": "ch04_s03_b4",
+              "triggerPhrase": "prove beyond a",
+              "atSec": 56.7,
+              "label": "Next question: verifiable ownership",
+              "status": "accent"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "chapterIndex": 6,
+  "chapterTitle": "AES-GCM: Stopping Silent Tampering",
+  "scenes": [
+    {
+      "id": "ch06_s01",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Maya finally feels like she is winning. Diffie-Hellman defeated passive eavesdropping on the open airport Wi-Fi. The X-five-oh-nine certificate chain and public transparency logs shut down Eve's fake CafePay server cold. Her twelve-dollar payment now rides inside super-fast A-E-S ciphertext that looks like total random gibberish. Surely we are completely done, right? Hold on. Eve still owns the middle of the wire. She cannot read the payment and she cannot fake CafePay's digital signature. So she reaches for a quieter, nastier weapon. Even when you cannot read a locked box, you can still reach out, dent a corner, and forward it onward. What happens if Eve flips just one random bit inside Maya's encrypted payment packet and lets the router send it straight to CafePay?",
+      "durationInSeconds": 53.1,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "Chapter 06 · AEAD Integrity",
+          "headline": "Flip one bit, break the whole seal",
+          "accentWord": "one",
+          "subline": "Fast encryption alone hides words, not silent edits. AES-GCM binds ciphertext to a 128-bit tamper tag.",
+          "timestampTag": "AES-128-GCM"
+        }
+      }
+    },
+    {
+      "id": "ch06_s02",
+      "atmosphere": "grid_dots",
+      "transitionIn": "slide_left",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Watch Eve break plain confidentiality first. Old unauthenticated encryption hides the readable characters inside a packet, yet leaves those bytes completely oblivious to silent modification in transit. So while Maya's encrypted payment flies across the airport router, Eve flips one single blind bit — changing a zero into a one — hoping to corrupt the total or trigger a weird glitch. That is why T-L-S one point three bans legacy unauthenticated modes and mandates A-E-A-D, meaning Authenticated Encryption with Associated Data. Its workhorse cipher is A-E-S with G-C-M, short for Galois Counter Mode. Alongside the encrypted bytes, Maya's phone computes a compact one-twenty-eight-bit authentication tag covering both the ciphertext and the unencrypted packet headers. When the altered packet lands, CafePay runs that exact same tag calculation locally. One flipped bit scrambles the expected tag completely, so the check fails instantaneously. Zero silent edits sneak past, zero garbled twelve-dollar charges ever hit the ledger, and the tampered packet gets dropped on the floor immediately. A-E-S keeps secrets; G-C-M catches tampering in the very same pass.",
+      "durationInSeconds": 73.7,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "AesGcmTamperTagScene",
+          "props": {},
+          "beats": [
+            {
+              "id": "ch06_b1",
+              "triggerPhrase": "one single blind",
+              "atSec": 16.4,
+              "label": "Break it: Eve flips 1 blind bit inside encrypted ciphertext",
+              "sublabel": "Plain encryption hides words, not silent bit edits",
+              "status": "danger"
+            },
+            {
+              "id": "ch06_b2",
+              "triggerPhrase": "one-twenty-eight-bit authentication tag",
+              "atSec": 42.9,
+              "label": "CafePay recomputes the 128-bit GCM authentication tag",
+              "sublabel": "Single changed bit produces a completely mismatched tag",
+              "status": "accent"
+            },
+            {
+              "id": "ch06_b3",
+              "triggerPhrase": "tampered packet gets",
+              "atSec": 65.1,
+              "label": "Tag mismatch — packet dropped before decryption",
+              "sublabel": "Zero garbled charges or silent edits reach CafePay's ledger",
+              "status": "success"
+            },
+            {
+              "id": "ch06_b4",
+              "triggerPhrase": "very same pass",
+              "atSec": 71.8,
+              "label": "AEAD = AES confidentiality + GCM integrity in one pass",
+              "sublabel": "Hardware AES-NI + CLMUL run at gigabytes per second",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch06_s03",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "At this point a sharp listener always asks a fair question. Could Eve simply flip that bit, then guess a replacement G-C-M tag that happens to match? Let us put real math on the whiteboard. A standard G-C-M authentication tag is sixteen bytes long, which equals one hundred twenty-eight bits. That creates two to the power of one hundred twenty-eight distinct tags — roughly three point four followed by thirty-eight zeros. Even if Eve owned a sci-fi rig firing one trillion guesses every single second, she would check only about three times ten to the nineteenth tags per year. At that absurd speed, landing just one lucky forged packet would take around ten to the nineteenth years — hundreds of millions of times longer than the universe has existed. Better yet, T-L-S one point three aborts the session on the very first bad tag, slamming the door shut immediately.",
+      "durationInSeconds": 63.2,
+      "visual": {
+        "kind": "data_story",
+        "data": {
+          "variant": "worked_math",
+          "title": "Why Eve cannot forge a 128-bit GCM tag",
+          "accentWord": "cannot",
+          "subtitle": "RFC 8446 mandates AEAD tags and tears down the connection on the very first mismatch",
+          "mathSteps": [
+            {
+              "expression": "16 bytes × 8 bits per byte",
+              "result": "128 bits",
+              "note": "Standard AES-GCM authentication tag size",
+              "beatId": "ch06_s03_b1"
+            },
+            {
+              "expression": "2^128 possible tag values",
+              "result": "3.4 × 10^38",
+              "note": "Search space Eve must guess blindly",
+              "beatId": "ch06_s03_b2"
+            },
+            {
+              "expression": "10^12 tries/sec × 31,536,000 sec/yr",
+              "result": "3.15 × 10^19/yr",
+              "note": "Even at 1 trillion guesses every single second",
+              "beatId": "ch06_s03_b3"
+            },
+            {
+              "expression": "Average time for 1 lucky forgery",
+              "result": "~10^19 years",
+              "note": "Plus TLS 1.3 kills the session on bad tag #1",
+              "beatId": "ch06_s03_b4"
+            }
+          ],
+          "beats": [
+            {
+              "id": "ch06_s03_b1",
+              "triggerPhrase": "sixteen bytes long",
+              "atSec": 17.2,
+              "label": "16-byte authentication tag = 128 bits",
+              "status": "accent"
+            },
+            {
+              "id": "ch06_s03_b2",
+              "triggerPhrase": "thirty-eight zeros",
+              "atSec": 29,
+              "label": "3.4 × 10^38 possible GCM tags",
+              "status": "accent"
+            },
+            {
+              "id": "ch06_s03_b3",
+              "triggerPhrase": "one trillion guesses",
+              "atSec": 33.2,
+              "label": "1 trillion tries/sec still barely scratches the surface",
+              "status": "danger"
+            },
+            {
+              "id": "ch06_s03_b4",
+              "triggerPhrase": "first bad tag",
+              "atSec": 59.2,
+              "label": "Session aborts on the very first bad tag",
+              "status": "success"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

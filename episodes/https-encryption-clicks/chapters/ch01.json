@@ -1,0 +1,162 @@
+{
+  "chapterIndex": 1,
+  "chapterTitle": "Plain HTTP: Postcards at the Airport",
+  "scenes": [
+    {
+      "id": "ch01_s01",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "Maya is standing at Gate B14, rushing for a delayed flight and craving a twelve-dollar iced oat latte. Her phone drops to one bar of signal, so she taps an open network called Free Airport Wi-Fi and opens CafePay dot com. She picks her saved Visa ending in four-two-four-two and hits pay. Everything looks completely calm. There is no warning banner, no broken icon, and no flashing alarm on the glass. Yet three rows behind her, leaning beside a charging pillar with an ordinary laptop, sits Eve. Over the next twenty-five minutes, every single defense we draw on this whiteboard will earn its place only after Eve breaks the design right before it. First, watch what plain H-T-T-P sends through the open air.",
+      "durationInSeconds": 52.2,
+      "visual": {
+        "kind": "milestone_card",
+        "data": {
+          "kicker": "CHAPTER 01 · PLAIN HTTP",
+          "headline": "Postcards at Gate B14",
+          "accentWord": "Postcards",
+          "subline": "Maya buys a $12 iced oat latte on FREE_AIRPORT_WIFI — while Eve sits three rows behind her.",
+          "timestampTag": "00:00"
+        }
+      }
+    },
+    {
+      "id": "ch01_s02",
+      "atmosphere": "grid_dots",
+      "transitionIn": "slide_left",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "When Maya taps that blue pay button, her phone opens a plain H-T-T-P connection on port eighty and pushes a POST request toward CafePay dot com. Notice the big surprise: there is no locked wrapper around that message at all. Every single method, header, cookie, and form field leaves her phone as readable text. Inside the body sit the exact characters amount equals twelve dollars, card equals four-two-four-two. That request hops straight into the Free Airport Wi-Fi router, where Eve is quietly watching traffic pass through. Because plain H-T-T-P has zero privacy, Eve reads Maya's card digits just like a postcard lying face up on a coffee table. Worse, Eve is not limited to peeking. Before forwarding the packet onward to CafePay, she edits amount from twelve dollars to twelve hundred dollars and swaps in her own payout account. CafePay receives a totally normal form, verifies nothing extra, charges twelve hundred dollars, and prints a cheerful confirmation receipt. Maya ordered one small iced oat latte and accidentally funded Eve's entire weekend.",
+      "durationInSeconds": 72.4,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "HttpPlaintextLeakScene",
+          "props": {
+            "chapter": 1,
+            "network": "FREE_AIRPORT_WIFI",
+            "originalAmount": "$12.00",
+            "tamperedAmount": "$1,200.00"
+          },
+          "beats": [
+            {
+              "id": "ch01_s02_b1",
+              "triggerPhrase": "plain H-T-T-P connection",
+              "atSec": 4.6,
+              "label": "Maya sends POST /pay in plaintext",
+              "sublabel": "Readable UTF-8 text leaves Maya's phone on port 80",
+              "status": "neutral"
+            },
+            {
+              "id": "ch01_s02_b2",
+              "triggerPhrase": "quietly watching traffic",
+              "atSec": 34,
+              "label": "Eve reads card 4242 on the router",
+              "sublabel": "Open Wi-Fi exposes every header, cookie, and body byte",
+              "status": "danger"
+            },
+            {
+              "id": "ch01_s02_b3",
+              "triggerPhrase": "edits amount from",
+              "atSec": 51.7,
+              "label": "Eve rewrites $12 to $1,200",
+              "sublabel": "Nothing stops an attacker from modifying plaintext in flight",
+              "status": "danger"
+            },
+            {
+              "id": "ch01_s02_b4",
+              "triggerPhrase": "charges twelve hundred",
+              "atSec": 62.2,
+              "label": "CafePay accepts the forged charge",
+              "sublabel": "Maya gets billed $1,200 for one iced oat latte",
+              "status": "danger"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch01_s03",
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": {
+        "startScale": 1,
+        "endScale": 1.03
+      },
+      "narration": "So why does plain H-T-T-P collapse the second you leave your living room? Because the public internet was never one private wire running directly from your thumb to a coffee shop server. Your coffee order bounces across hotel hotspots, airport access points, coffee shop routers, and stranger-owned switches along the entire route. On open Wi-Fi, anyone sharing that radio channel can silently collect every unscrambled frame floating past. That gives an eavesdropper two devastating superpowers at the exact same moment. First comes passive theft: stealing passwords, session cookies, and credit card numbers without leaving a single trace behind. Second comes active rewriting: catching your message mid-flight, altering the numbers inside, and forwarding the counterfeit onward as if you typed it yourself. Plain H-T-T-P fails because it blindly trusts every hop in the middle. So our very first repair feels painfully obvious: scramble Maya's postcard before it ever leaves her phone.",
+      "durationInSeconds": 63.6,
+      "visual": {
+        "kind": "kinetic_statement",
+        "data": {
+          "kicker": "WHY PLAIN HTTP FAILS",
+          "lines": [
+            {
+              "text": "HTTP sends readable postcards across shared hops.",
+              "accentWord": "postcards",
+              "size": "large",
+              "tone": "ink",
+              "beatId": "ch01_s03_b1"
+            },
+            {
+              "text": "Open Wi-Fi hands every frame to nearby listeners.",
+              "accentWord": "every frame",
+              "size": "medium",
+              "tone": "muted",
+              "beatId": "ch01_s03_b2"
+            },
+            {
+              "text": "Passive theft steals cards, cookies, and passwords.",
+              "accentWord": "Passive theft",
+              "size": "medium",
+              "tone": "danger",
+              "beatId": "ch01_s03_b3"
+            },
+            {
+              "text": "Active rewriting swaps $12 into $1,200 mid-flight.",
+              "accentWord": "$1,200",
+              "size": "large",
+              "tone": "danger",
+              "beatId": "ch01_s03_b4"
+            }
+          ],
+          "footerNote": "FIRST INSTINCT: SCRAMBLE THE MESSAGE BEFORE IT EVER LEAVES MAYA'S PHONE",
+          "beats": [
+            {
+              "id": "ch01_s03_b1",
+              "triggerPhrase": "one private wire",
+              "atSec": 8,
+              "label": "Multi-hop public internet",
+              "status": "neutral"
+            },
+            {
+              "id": "ch01_s03_b2",
+              "triggerPhrase": "collect every unscrambled",
+              "atSec": 26.1,
+              "label": "Shared radio channel exposure",
+              "status": "accent"
+            },
+            {
+              "id": "ch01_s03_b3",
+              "triggerPhrase": "passive theft",
+              "atSec": 34.5,
+              "label": "Zero-trace credential theft",
+              "status": "danger"
+            },
+            {
+              "id": "ch01_s03_b4",
+              "triggerPhrase": "active rewriting",
+              "atSec": 42,
+              "label": "Mid-flight tampering",
+              "status": "danger"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
