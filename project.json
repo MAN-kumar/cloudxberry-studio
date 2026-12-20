@@ -2,7 +2,7 @@
   "name": "cloudxberry-studio-v2",
   "compositionId": "ExplainerVideo",
   "entryPoint": "src/index.ts",
-  "activeEpisode": "episodes/animals-hidden-senses",
+  "activeEpisode": "episodes/ai-agent-double-charge-fix",
   "blueprintPath": "src/data/blueprint.json",
   "outputDir": "out",
   "rawVideoPath": "out/raw_video.mp4",

@@ -12,6 +12,13 @@ import { BatEcholocationCaveScene } from './BatEcholocationCaveScene';
 import { CuttlefishSkinWaveScene } from './CuttlefishSkinWaveScene';
 import { SeaTurtleMagneticsScene } from './SeaTurtleMagneticsScene';
 import { SharedWorldsFinaleScene } from './SharedWorldsFinaleScene';
+import { SlackApprovalHookScene, FullCircleFinaleScene } from './SlackApprovalHookScene';
+import { AgentNaiveLoopScene, AmbiguousTimeoutScene } from './AgentLoopSimulatorScene';
+import { IdempotencyStateMachineScene } from './IdempotencyStateMachineScene';
+import { LlmKeyDriftTwistScene, DeterministicKeyFunnelScene } from './LlmKeyDriftTwistScene';
+import { OutboxCdcFlowScene } from './OutboxCdcFlowScene';
+import { FencingTokenGateScene } from './FencingTokenGateScene';
+import { SafetyCircuitBreakerScene } from './SafetyCircuitBreakerScene';
 
 export interface CustomSceneComponentProps {
   scene: SceneSpecV2;
@@ -33,4 +40,14 @@ export const CUSTOM_SCENE_REGISTRY: Record<string, React.FC<CustomSceneComponent
   CuttlefishSkinWaveScene,
   SeaTurtleMagneticsScene,
   SharedWorldsFinaleScene,
+  SlackApprovalHookScene,
+  AgentNaiveLoopScene,
+  AmbiguousTimeoutScene,
+  IdempotencyStateMachineScene,
+  LlmKeyDriftTwistScene,
+  DeterministicKeyFunnelScene,
+  OutboxCdcFlowScene,
+  FencingTokenGateScene,
+  SafetyCircuitBreakerScene,
+  FullCircleFinaleScene,
 };

@@ -1,0 +1,356 @@
+{
+  "chapterIndex": 1,
+  "chapterTitle": "How an Autonomous AI Agent Almost Double-Charged 10,000 Customers",
+  "scenes": [
+    {
+      "id": "agent_s01_hook",
+      "moodOverride": {
+        "canvas": "#0C111B",
+        "surface": "#151D2E",
+        "surfaceBorder": "#2A3750",
+        "ink": "#F8FAFC",
+        "muted": "#94A3B8",
+        "accent": "#38BDF8",
+        "secondary": "#818CF8",
+        "danger": "#F43F5E",
+        "success": "#10B981",
+        "isDark": true,
+        "vignette": 0.35
+      },
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": { "startScale": 1.0, "endScale": 1.04 },
+      "narration": "It was two fourteen in the morning when a single button almost cost my company four point nine million dollars. On my laptop sat a crisp Slack message from our new autonomous billing agent, Nova. Ten thousand annual renewals were queued for Friday morning, worth four hundred ninety dollars each. My head of finance, Devon, had green-lit the rollout after staging passed without a single glitch. I almost tapped approve and went straight back to sleep. Instead, I opened the shadow-replay logs for one quick sanity check. Within thirty seconds, a red toast flashed across my screen. One network timeout during our dry run had just charged the same simulated customer twice. Multiply that silent bug across ten thousand real accounts, and Friday morning would have turned into a catastrophe. Here is exactly what happened, and the five-layer architecture that stopped it.",
+      "durationInSeconds": 58.8,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "SlackApprovalHookScene",
+          "props": {},
+          "beats": [
+            { "id": "b1", "triggerPhrase": "two fourteen in", "atSec": 1.2, "label": "02:14 AM — Slack Approval Arrived", "sublabel": "Batch #884 queued for Friday morning" },
+            { "id": "b2", "triggerPhrase": "four point nine", "atSec": 4.5, "label": "$4.9M Exposure on the Line", "sublabel": "10,000 annual renewals × $490.00" },
+            { "id": "b3", "triggerPhrase": "tapped approve", "atSec": 21.0, "label": "One Click Away From Shipping", "sublabel": "Shadow-replay logs checked before approving" },
+            { "id": "b4", "triggerPhrase": "red toast flashed", "atSec": 31.0, "label": "Shadow Alert: Duplicate Charge", "sublabel": "Customer #4,182 charged twice on timeout" },
+            { "id": "b5", "triggerPhrase": "five-layer architecture", "atSec": 52.0, "label": "Five Shields That Stopped It", "sublabel": "Idempotency, deterministic key, outbox, fencing, breaker" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "agent_s02_naive_loop",
+      "moodOverride": {
+        "canvas": "#0C111B",
+        "surface": "#151D2E",
+        "surfaceBorder": "#2A3750",
+        "ink": "#F8FAFC",
+        "muted": "#94A3B8",
+        "accent": "#38BDF8",
+        "secondary": "#818CF8",
+        "danger": "#F43F5E",
+        "success": "#10B981",
+        "isDark": true,
+        "vignette": 0.35
+      },
+      "atmosphere": "grid_dots",
+      "transitionIn": "dip_black",
+      "camera": { "startScale": 1.0, "endScale": 1.03, "startX": -10, "endX": 10 },
+      "narration": "To understand how a smart agent breaks billing, look at the four-step loop Nova originally ran. Step one, fetch overdue invoices from our Postgres database. Step two, pass the invoice history to a language model and ask whether retrying the payment makes sense. Step three, call the payment processor tool to charge the card. Step four, write the receipt back into our local ledger. In staging, with ten clean test accounts and zero latency spikes, every single step turned green in under a second. That is the dangerous illusion of small tests. On a spotless local network, happy-path code looks indistinguishable from resilient code. Nobody notices that step three talks to an outside bank over an unreliable internet pipe, and step four happens in a completely separate call afterward. When traffic climbs from ten invoices to ten thousand, rare hiccups become guaranteed events.",
+      "durationInSeconds": 62.1,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "AgentNaiveLoopScene",
+          "props": {},
+          "beats": [
+            { "id": "b1", "triggerPhrase": "four-step loop", "atSec": 4.2, "label": "Four-Step Linear Workflow", "sublabel": "Fetch, LLM reason, charge bank, update DB" },
+            { "id": "b2", "triggerPhrase": "language model", "atSec": 12.6, "label": "Step 2: LLM Decides Retry", "sublabel": "Probabilistic reasoning meets billing" },
+            { "id": "b3", "triggerPhrase": "step three", "atSec": 18.8, "label": "Step 3: External Bank Call", "sublabel": "Crosses an unreliable public internet pipe" },
+            { "id": "b4", "triggerPhrase": "ten clean test", "atSec": 28.4, "label": "Staging Illusion: 10/10 Green", "sublabel": "Small spotless tests hide rare timeouts" },
+            { "id": "b5", "triggerPhrase": "guaranteed events", "atSec": 56.0, "label": "Scale Turns Rare Into Certain", "sublabel": "At 10,000 invoices, hiccups always happen" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "agent_s03_timeout_trap",
+      "moodOverride": {
+        "canvas": "#100B11",
+        "surface": "#1B121D",
+        "surfaceBorder": "#3B2235",
+        "ink": "#F8FAFC",
+        "muted": "#A899AA",
+        "accent": "#F59E0B",
+        "secondary": "#38BDF8",
+        "danger": "#F43F5E",
+        "success": "#10B981",
+        "isDark": true,
+        "vignette": 0.4
+      },
+      "atmosphere": "none",
+      "transitionIn": "fade",
+      "camera": { "startScale": 1.0, "endScale": 1.05 },
+      "narration": "Now zoom all the way into customer four thousand one hundred eighty-two. Let us call him Sam. Sam is on an annual plan worth four hundred ninety dollars. Nova sends a charge request across the network to our payment processor. The bank receives it, approves the card, and pulls four hundred ninety dollars out of Sam's account. Then a tiny router hiccup drops the confirmation packet before it reaches Nova. From Nova's perspective, waiting ten seconds with silence feels identical to a request that never left the building. So Nova does what every helpful retry loop does: it sends the charge again. The bank gladly pulls a second four hundred ninety dollars. Sam wakes up to a nine hundred eighty dollar overdraft alert and zero patience for our excuse. In distributed systems, a timeout never means no. It always means maybe.",
+      "durationInSeconds": 61.3,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "AmbiguousTimeoutScene",
+          "props": {},
+          "beats": [
+            { "id": "b1", "triggerPhrase": "call him Sam", "atSec": 5.2, "label": "Customer #4,182: Sam", "sublabel": "Annual renewal invoice for $490.00" },
+            { "id": "b2", "triggerPhrase": "pulls four hundred", "atSec": 17.0, "label": "Charge #1 Succeeds at Bank", "sublabel": "$490.00 debited silently on remote side" },
+            { "id": "b3", "triggerPhrase": "drops the confirmation", "atSec": 23.8, "label": "Confirmation Packet Lost", "sublabel": "10.0s timeout masks the real outcome" },
+            { "id": "b4", "triggerPhrase": "sends the charge", "atSec": 36.5, "label": "Nova Retries Blindly", "sublabel": "Second identical charge crosses the wire" },
+            { "id": "b5", "triggerPhrase": "nine hundred eighty", "atSec": 45.2, "label": "Sam Charged Twice ($980)", "sublabel": "A timeout never means no — only maybe" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "agent_s04_idempotency",
+      "moodOverride": {
+        "canvas": "#0B121D",
+        "surface": "#131F31",
+        "surfaceBorder": "#253A57",
+        "ink": "#F8FAFC",
+        "muted": "#94A3B8",
+        "accent": "#38BDF8",
+        "secondary": "#818CF8",
+        "danger": "#F43F5E",
+        "success": "#10B981",
+        "isDark": true,
+        "vignette": 0.35
+      },
+      "atmosphere": "grid_dots",
+      "transitionIn": "dip_black",
+      "camera": { "startScale": 1.0, "endScale": 1.03 },
+      "narration": "Shield number one is the gold standard of payment engineering: atomic idempotency keys. Before touching a card, the caller attaches one unique key representing the intent to charge Sam. On the server side, we never run a lazy check-then-insert query, because two simultaneous retries can sneak through the gap between read and write. Instead, we rely on a database unique constraint and an atomic insert with on conflict do nothing. The key moves cleanly through three states: absent, started while in flight, and completed with the saved receipt. If a duplicate arrives while the first call is still running, the server returns a four oh nine conflict instead of charging again. Once finished, any retry within twenty-four hours simply replays the exact original receipt byte for byte. If the request amount mutates mid-flight, a saved request fingerprint rejects it immediately. In our first replay, Sam gets charged once.",
+      "durationInSeconds": 64.2,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "IdempotencyStateMachineScene",
+          "props": {},
+          "beats": [
+            { "id": "b1", "triggerPhrase": "Shield number one", "atSec": 0.8, "label": "Shield 01: Atomic Idempotency", "sublabel": "One unique key per logical payment intent" },
+            { "id": "b2", "triggerPhrase": "on conflict do", "atSec": 21.8, "label": "UNIQUE + ON CONFLICT DO NOTHING", "sublabel": "Closes the SELECT-then-INSERT race window" },
+            { "id": "b3", "triggerPhrase": "three states", "atSec": 29.0, "label": "ABSENT -> STARTED -> COMPLETED", "sublabel": "Strict lifecycle inside PostgreSQL" },
+            { "id": "b4", "triggerPhrase": "four oh nine", "atSec": 39.2, "label": "In-Flight Duplicate -> HTTP 409", "sublabel": "Concurrent retry backs off safely" },
+            { "id": "b5", "triggerPhrase": "twenty-four hours", "atSec": 48.0, "label": "24h Exact Receipt Replay", "sublabel": "Fingerprint check stops mutated retries" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "agent_s05_key_drift",
+      "moodOverride": {
+        "canvas": "#120A0E",
+        "surface": "#201118",
+        "surfaceBorder": "#432130",
+        "ink": "#F8FAFC",
+        "muted": "#B097A0",
+        "accent": "#F59E0B",
+        "secondary": "#38BDF8",
+        "danger": "#F43F5E",
+        "success": "#10B981",
+        "isDark": true,
+        "vignette": 0.42
+      },
+      "atmosphere": "none",
+      "transitionIn": "dip_black",
+      "camera": { "startScale": 1.0, "endScale": 1.06 },
+      "narration": "At three oh eight in the morning, Devon messaged asking if we were finally safe. I wish I had said yes. Instead, I killed Nova's container halfway through a shadow test and let it restart. That is when I caught the bug that almost ruins every AI agent team on earth. A normal HTTP client retries by resending the exact same bytes and the exact same UUID. An autonomous language model does not think like a dumb retry wrapper. When Nova woke up from the crash, it re-read the invoice history, decided to try again, generated a brand-new random UUID, and politely changed the memo field to retry attempt two. To our payment server, both keys looked completely unique, and both fingerprints looked brand new. Our shiny idempotency shield sat wide open while the agent happily charged Sam twice. Non-deterministic brains break client-side keys.",
+      "durationInSeconds": 63.8,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "LlmKeyDriftTwistScene",
+          "props": {},
+          "beats": [
+            { "id": "b1", "triggerPhrase": "three oh eight", "atSec": 1.0, "label": "03:08 AM — False Relief", "sublabel": "One more crash test before approving" },
+            { "id": "b2", "triggerPhrase": "killed Nova's container", "atSec": 8.6, "label": "Container Killed Mid-Flight", "sublabel": "Agent wakes up and re-evaluates history" },
+            { "id": "b3", "triggerPhrase": "normal HTTP client", "atSec": 18.0, "label": "Classic SDK Replays Identical UUID", "sublabel": "Blocked cleanly by Shield 01" },
+            { "id": "b4", "triggerPhrase": "brand-new random", "atSec": 36.2, "label": "LLM Key Drift Detected!", "sublabel": "New uuid_c40b + mutated memo field" },
+            { "id": "b5", "triggerPhrase": "happily charged Sam", "atSec": 53.5, "label": "Naive Shield Bypassed (2x Charge)", "sublabel": "Non-deterministic agents break client UUIDs" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "agent_s06_determ_key",
+      "moodOverride": {
+        "canvas": "#0B131F",
+        "surface": "#132135",
+        "surfaceBorder": "#253D5E",
+        "ink": "#F8FAFC",
+        "muted": "#94A3B8",
+        "accent": "#38BDF8",
+        "secondary": "#818CF8",
+        "danger": "#F43F5E",
+        "success": "#10B981",
+        "isDark": true,
+        "vignette": 0.35
+      },
+      "atmosphere": "grid_dots",
+      "transitionIn": "dip_black",
+      "camera": { "startScale": 1.04, "endScale": 1.0 },
+      "narration": "Shield number two fixes that flaw permanently: never let a language model invent its own idempotency key. You strip key generation out of the prompt and move it straight inside the deterministic tool runtime. Whenever Nova requests a charge, the runtime ignores any random UUID or creative memo text the model wrote. Instead, it hashes strictly immutable business facts: the tenant ID, the invoice ID, the billing cycle, and the action version using SHA two fifty-six. Now Nova can crash five times, rewrite its reasoning in three different paragraphs, or swap models overnight. As long as it targets Sam's twenty twenty-six annual renewal, the runtime produces the exact same locked key down to the final bit. Randomness stays on the creative side of the wall; money stays strictly deterministic.",
+      "durationInSeconds": 57.6,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "DeterministicKeyFunnelScene",
+          "props": {},
+          "beats": [
+            { "id": "b1", "triggerPhrase": "Shield number two", "atSec": 0.8, "label": "Shield 02: Deterministic Runtime", "sublabel": "Remove key generation from LLM prompts" },
+            { "id": "b2", "triggerPhrase": "strip key generation", "atSec": 8.6, "label": "Hard Runtime Boundary Wall", "sublabel": "Strips random UUIDs and free-form memos" },
+            { "id": "b3", "triggerPhrase": "hashes strictly immutable", "atSec": 22.8, "label": "SHA-256 of Business Facts", "sublabel": "tenant_42 : inv_4182 : 2026-annual : v1" },
+            { "id": "b4", "triggerPhrase": "crash five times", "atSec": 35.5, "label": "5 Crashes -> 1 Identical Hash", "sublabel": "Every retry outputs k_8f3d91c2a7" },
+            { "id": "b5", "triggerPhrase": "money stays strictly", "atSec": 51.0, "label": "Creativity Separated From Money", "sublabel": "Zero key drift across model restarts" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "agent_s07_outbox",
+      "moodOverride": {
+        "canvas": "#0A111B",
+        "surface": "#141D2F",
+        "surfaceBorder": "#29395C",
+        "ink": "#F8FAFC",
+        "muted": "#94A3B8",
+        "accent": "#818CF8",
+        "secondary": "#38BDF8",
+        "danger": "#F43F5E",
+        "success": "#10B981",
+        "isDark": true,
+        "vignette": 0.35
+      },
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": { "startScale": 1.0, "endScale": 1.03, "startX": -12, "endX": 12 },
+      "narration": "Now ask the next uncomfortable question. What if our server records intent, calls the bank successfully, and dies before marking Sam's invoice paid inside Postgres? That classic failure is called a dual write. Two separate systems cannot magically commit together without heavy, fragile locking. Shield number three eliminates the gap with the transactional outbox pattern. Inside one single Postgres ACID transaction, we mark the invoice pending and insert a charge intent row into an outbox table at the exact same instant. Either both rows save together, or neither exists. Then a change-data-capture worker like Debezium tails Postgres's write-ahead log and reliably streams every outbox intent onto our execution queue. It guarantees at-least-once delivery—and because shields one and two already locked the key, every downstream retry lands safely.",
+      "durationInSeconds": 59.7,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "OutboxCdcFlowScene",
+          "props": {},
+          "beats": [
+            { "id": "b1", "triggerPhrase": "dual write", "atSec": 12.2, "label": "Dual Write Blind Spot", "sublabel": "Bank paid while local DB stays unpaid" },
+            { "id": "b2", "triggerPhrase": "Shield number three", "atSec": 21.6, "label": "Shield 03: Transactional Outbox", "sublabel": "Atomic local boundary eliminates the gap" },
+            { "id": "b3", "triggerPhrase": "exact same instant", "atSec": 31.8, "label": "One Postgres ACID Transaction", "sublabel": "invoices + outbox commit or roll back together" },
+            { "id": "b4", "triggerPhrase": "Debezium tails", "atSec": 42.2, "label": "Debezium WAL Streaming", "sublabel": "Reliably feeds queue at-least-once" },
+            { "id": "b5", "triggerPhrase": "every downstream retry", "atSec": 53.0, "label": "Effectively-Once Pipeline", "sublabel": "At-least-once delivery + locked sink keys" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "agent_s08_fencing",
+      "moodOverride": {
+        "canvas": "#0B111C",
+        "surface": "#141D2E",
+        "surfaceBorder": "#293852",
+        "ink": "#F8FAFC",
+        "muted": "#94A3B8",
+        "accent": "#38BDF8",
+        "secondary": "#818CF8",
+        "danger": "#F43F5E",
+        "success": "#10B981",
+        "isDark": true,
+        "vignette": 0.35
+      },
+      "atmosphere": "none",
+      "transitionIn": "dip_black",
+      "camera": { "startScale": 1.0, "endScale": 1.04 },
+      "narration": "Even a clean queue still has one sneaky ghost lurking inside it: the zombie worker. Imagine Worker A grabs Sam's outbox job with a lock lease, then freezes for fourteen seconds during a garbage-collection pause. Seeing silence, the orchestrator assumes Worker A is dead and assigns Invoice four thousand one hundred eighty-two to Worker B. Worker B completes the job quickly. Then suddenly Worker A wakes up, still convinced it owns the lock, and tries to execute the stale work. Shield number four slams the door using fencing tokens. Every time a job is reassigned, our coordinator increments a monotonically rising epoch number—one, then two, then three. The downstream gate stores the highest epoch it has ever seen. When zombie Worker A arrives waving token one, the gate sees two already recorded and rejects it instantly.",
+      "durationInSeconds": 59.3,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "FencingTokenGateScene",
+          "props": {},
+          "beats": [
+            { "id": "b1", "triggerPhrase": "zombie worker", "atSec": 4.4, "label": "Shield 04: Zombie Worker Threat", "sublabel": "Delayed lock holder wakes up late" },
+            { "id": "b2", "triggerPhrase": "freezes for fourteen", "atSec": 12.0, "label": "Worker A Paused 14s (GC)", "sublabel": "Holds stale lease epoch = 1" },
+            { "id": "b3", "triggerPhrase": "assigns Invoice", "atSec": 21.8, "label": "Worker B Assigned (Epoch 2)", "sublabel": "Completes charge & bumps gate max to 2" },
+            { "id": "b4", "triggerPhrase": "wakes up", "atSec": 33.0, "label": "Zombie A Resumes Execution", "sublabel": "Tries to commit stale token = 1" },
+            { "id": "b5", "triggerPhrase": "rejects it instantly", "atSec": 53.0, "label": "Blocked: 1 < 2 at Gatekeeper", "sublabel": "Stale writes neutralized mathematically" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "agent_s09_breaker",
+      "moodOverride": {
+        "canvas": "#0C121D",
+        "surface": "#162033",
+        "surfaceBorder": "#2A3A57",
+        "ink": "#F8FAFC",
+        "muted": "#94A3B8",
+        "accent": "#F59E0B",
+        "secondary": "#38BDF8",
+        "danger": "#F43F5E",
+        "success": "#10B981",
+        "isDark": true,
+        "vignette": 0.35
+      },
+      "atmosphere": "grid_dots",
+      "transitionIn": "fade",
+      "camera": { "startScale": 1.0, "endScale": 1.03 },
+      "narration": "Technical correctness handles individual invoices; shield number five protects the whole business when reality invents a surprise we never imagined. We wrap Nova inside three hard blast-radius walls. First, a circuit breaker watches live timeout and error rates. If five-xx responses cross five percent over sixty seconds, the breaker snaps open automatically instead of chewing through all ten thousand customers. Second, a zero-tolerance duplicate detector pauses the entire batch the instant even one conflicting charge attempt appears. Third, a financial policy gate enforces human-in-the-loop approval for any autonomous run exceeding ten thousand dollars, backed by scoped read-only dry runs first. Remember: an AI agent should earn autonomy one bounded batch at a time, never hold the keys to the whole treasury unattended.",
+      "durationInSeconds": 54.3,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "SafetyCircuitBreakerScene",
+          "props": {},
+          "beats": [
+            { "id": "b1", "triggerPhrase": "shield number five", "atSec": 3.0, "label": "Shield 05: Blast-Radius Controls", "sublabel": "Protects the whole treasury from unknowns" },
+            { "id": "b2", "triggerPhrase": "circuit breaker watches", "atSec": 12.2, "label": "5% Error Circuit Breaker", "sublabel": "Snaps OPEN automatically before scaling harm" },
+            { "id": "b3", "triggerPhrase": "duplicate detector", "atSec": 26.8, "label": "Zero-Tolerance Conflict Cap", "sublabel": "One duplicate anomaly halts entire batch" },
+            { "id": "b4", "triggerPhrase": "human-in-the-loop", "atSec": 36.5, "label": "$10,000+ Human Approval Gate", "sublabel": "Scoped read-only dry run before release" },
+            { "id": "b5", "triggerPhrase": "earn autonomy", "atSec": 47.0, "label": "Bounded Autonomy Wins", "sublabel": "Agents never hold unattended treasury keys" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "agent_s10_finale",
+      "moodOverride": {
+        "canvas": "#0A121B",
+        "surface": "#12202E",
+        "surfaceBorder": "#223D54",
+        "ink": "#F8FAFC",
+        "muted": "#94A3B8",
+        "accent": "#10B981",
+        "secondary": "#38BDF8",
+        "danger": "#F43F5E",
+        "success": "#10B981",
+        "isDark": true,
+        "vignette": 0.35
+      },
+      "atmosphere": "stars",
+      "transitionIn": "dip_black",
+      "camera": { "startScale": 1.04, "endScale": 1.0 },
+      "narration": "Three hours later, as pale morning light crept through my window, I finally clicked approve on batch eight eighty-four. Ten thousand renewals flowed straight through all five shields. Three hundred twelve network timeouts hit during peak morning traffic. Fourteen crashed workers restarted mid-flight. Every single retry replayed safely, zero zombie calls slipped through, and zero customers were double-charged. Sam paid four hundred ninety dollars once, got his receipt, and never even noticed the storm beneath the surface. Autonomous agents are incredible teammates—as long as your architecture assumes they will crash, retry, and surprise you. Now I am curious: if you woke up to that two fourteen AM approve button, which single guardrail would you refuse to ship without? Tell me down in the comments.",
+      "durationInSeconds": 54.7,
+      "visual": {
+        "kind": "custom_tsx",
+        "data": {
+          "componentName": "FullCircleFinaleScene",
+          "props": {},
+          "beats": [
+            { "id": "b1", "triggerPhrase": "finally clicked approve", "atSec": 5.5, "label": "Batch #884 Approved Safely", "sublabel": "10,000 renewals processed cleanly" },
+            { "id": "b2", "triggerPhrase": "three hundred twelve", "atSec": 14.8, "label": "312 Timeouts & 14 Crashes Absorbed", "sublabel": "0 double charges · $0.00 leaked" },
+            { "id": "b3", "triggerPhrase": "paid four hundred", "atSec": 26.8, "label": "Sam Charged $490.00 Once", "sublabel": "Never noticed the storm underneath" },
+            { "id": "b4", "triggerPhrase": "assumes they will", "atSec": 36.5, "label": "All 5 Shields Active in Prod", "sublabel": "Design for crashes, retries, and drift" },
+            { "id": "b5", "triggerPhrase": "single guardrail would", "atSec": 46.0, "label": "Viewer Question", "sublabel": "Which guardrail is non-negotiable for you?" }
+          ]
+        }
+      }
+    }
+  ]
+}
