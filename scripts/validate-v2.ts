@@ -1,9 +1,12 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import type { EpisodeBlueprint, VisualMode } from '../src/types/episode';
+import { CUSTOM_SCENE_REGISTRY } from '../src/scenes/registry';
 
 const VALID_MODES = new Set<VisualMode>([
   'living_canvas',
+  'whiteboard_evolution',
+  'narrative_system_story',
   'cinematic_story',
   'sleep_lecture',
   'editorial_hybrid',
@@ -44,6 +47,14 @@ function main(): void {
 
   if (!bp.meta || !VALID_MODES.has(bp.meta.mode)) {
     errors.push(`Invalid meta.mode: "${bp.meta?.mode}"`);
+  }
+
+  if (!bp.meta?.voice?.trim()) {
+    errors.push('meta.voice must specify a valid Kokoro voice ID (e.g. am_adam, bm_george, af_heart)');
+  }
+
+  if (bp.meta?.mode === 'sleep_lecture' && bp.meta.showCaptions === true) {
+    warnings.push('sleep_lecture mode usually sets showCaptions: false for a calm screen');
   }
 
   if (!Array.isArray(bp.scenes) || bp.scenes.length === 0) {
@@ -100,12 +111,21 @@ function main(): void {
             }
           }
         }
+
+        if (scene.visual.kind === 'custom_tsx') {
+          const compName = scene.visual.data.componentName;
+          if (!compName || !Object.prototype.hasOwnProperty.call(CUSTOM_SCENE_REGISTRY, compName)) {
+            errors.push(
+              `${tag}: custom_tsx componentName "${compName}" is not registered in src/scenes/registry.ts`,
+            );
+          }
+        }
       }
     });
 
     if (errors.length === 0) {
       console.log(
-        `[OK] v2 Blueprint valid: ${bp.scenes.length} scenes | ${totalWords} words | ${(
+        `[OK] v2.1 Blueprint valid: ${bp.scenes.length} scenes | ${totalWords} words | ${(
           totalSec / 60
         ).toFixed(2)} min | mode=${bp.meta.mode}`,
       );

@@ -1,6 +1,6 @@
 {
   "name": "cloudxberry-studio-v2",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "private": true,
   "scripts": {
     "studio": "remotion studio src/index.ts",
@@ -15,12 +15,16 @@
     "one-click:fast": "node scripts/one-click.mjs --skip-qa"
   },
   "dependencies": {
+    "@remotion/noise": "4.0.286",
+    "@remotion/paths": "4.0.286",
+    "@remotion/shapes": "4.0.286",
+    "lucide-react": "^0.469.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "remotion": "^4.0.286"
+    "remotion": "4.0.286"
   },
   "devDependencies": {
-    "@remotion/cli": "^4.0.286",
+    "@remotion/cli": "4.0.286",
     "@types/node": "^22.10.0",
     "@types/react": "^18.3.1",
     "tsx": "^4.19.2",

@@ -1,5 +1,7 @@
 export type VisualMode =
   | 'living_canvas'
+  | 'whiteboard_evolution'
+  | 'narrative_system_story'
   | 'cinematic_story'
   | 'sleep_lecture'
   | 'editorial_hybrid';

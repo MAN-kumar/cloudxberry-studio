@@ -28,7 +28,7 @@ jobs:
         run: |
           node scripts/test-5hr-plan.mjs --write-blueprint
           npm run validate
-      - name: Verify 16-batch parallel audio plan + compact 15s boundary audio
+      - name: Verify 16-batch parallel audio plan and compact 15s boundary audio
         run: |
           node scripts/ci-plan-pipeline.mjs --stage=audio --audio-batches=16
           mkdir -p out
@@ -114,7 +114,7 @@ jobs:
           pattern: stress-chunk-*
           path: out/chunks
           merge-multiple: true
-      - name: Assemble 5-hr boundary sample + procedural soft_rain bed
+      - name: Assemble 5-hr boundary sample and procedural soft_rain bed
         run: node scripts/ci-assemble.mjs
       - name: Upload 5-Hour Boundary Proof Clip
         uses: actions/upload-artifact@v4
